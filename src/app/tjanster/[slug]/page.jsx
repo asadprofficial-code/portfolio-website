@@ -73,7 +73,7 @@ export default async function ServicePage({ params }) {
         title={s.h1}
         tagline={s.tagline}
         description={s.intro}
-        primary={{ href: "/kontakta-oss", label: "Kontakta oss" }}
+        primary={s.primaryCta || { href: "/kontakta-oss", label: "Kontakta oss" }}
         secondary={{ href: "#sa-fungerar-det", label: "Så fungerar det" }}
       />
 
@@ -98,7 +98,7 @@ export default async function ServicePage({ params }) {
           cta={{ href: "/kontakta-oss", label: "Få ett förslag" }} muted={i % 2 === 1} />
       ))}
       <CenteredText title={s.centeredTitle} body={s.centeredBody} />
-      <ProjectsDark title={`Projekt där vi har arbetat med ${s.name === "SEO" ? "SEO" : "webbdesign"}`} />
+      <ProjectsDark title={`Projekt där vi har arbetat med ${s.projectsLabel || s.name}`} />
       <RelatedServices current={s.slug} />
 
       <section className="bg-white pb-20">
@@ -107,13 +107,13 @@ export default async function ServicePage({ params }) {
 
       <section id="kontakt" className="scroll-mt-20 bg-[#f8f7fc] py-20">
         <div className="container-site mx-auto max-w-3xl">
-          <h2 className="h2">Berätta om ert projekt</h2>
-          <p className="lead mt-3">Skicka några rader så återkommer vi inom en arbetsdag med ett förslag.</p>
+          <h2 className="h2">{s.formTitle || "Berätta om ert projekt"}</h2>
+          <p className="lead mt-3">{s.formLead || "Skicka några rader så återkommer vi inom en arbetsdag med ett förslag."}</p>
           <div className="mt-6"><ContactForm defaultService={s.slug} /></div>
         </div>
       </section>
 
-      <SupportBand title={`Hjälp med ${s.name === "SEO" ? "SEO" : "er hemsida"}?`} />
+      <SupportBand title={s.supportTitle || `Hjälp med ${s.name}?`} />
     </>
   );
 }

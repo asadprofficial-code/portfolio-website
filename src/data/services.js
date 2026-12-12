@@ -7,13 +7,15 @@ export const SERVICES = [
     name: "SEO",
     short: "SEO-analys, sökordsanalys, teknisk SEO, innehåll och länkar – med månadsrapport.",
     image: "/img/seo-dashboard.webp",
-    metaTitle: "SEO-tjänster för småföretag i hela Sverige",
+    metaTitle: "SEO-byrå för småföretag – syns på Google",
+    projectsLabel: "SEO",
+    supportTitle: "Hjälp med SEO?",
     metaDescription:
-      "SEO för småföretag i hela Sverige: SEO-analys, sökordsanalys, teknisk SEO, innehåll och länkbygge. Tydlig offert och en rapport varje månad.",
-    h1: "SEO-tjänster för småföretag",
+      "SEO-byrå för småföretag i hela Sverige: SEO-analys, teknisk SEO, innehåll och länkar. Tydliga priser, skriftlig offert och månadsrapport.",
+    h1: "SEO-byrå för småföretag",
     tagline: "Sökmotoroptimering som ska ge fler kunder – inte bara bättre placeringar.",
     intro:
-      "Vi hjälper småföretag i hela Sverige att synas på Google och i AI-sök. Arbetet följer en fast ordning – analys, sökord, teknik, innehåll och länkar – och ni ser resultatet i en rapport varje månad.",
+      "Vi är en SEO-byrå som hjälper småföretag i hela Sverige att synas på Google och i AI-sök. Arbetet följer en fast ordning – analys, sökord, teknik, innehåll och länkar – och ni ser resultatet i en rapport varje månad.",
     bullets: [
       "SEO-analys som visar vad som stoppar sajten och vad som ska göras först.",
       "Sökord som matchar det era kunder faktiskt söker efter, med en sida per sökord.",
@@ -58,11 +60,12 @@ export const SERVICES = [
     centeredBody: "Teknisk SEO, innehåll, lokal synlighet och länkar hänger ihop. När samma team gör allt blir det inga glapp mellan analys och genomförande.",
     sections: [
       {
-        h2: "Vad är SEO och varför behöver ett småföretag det?",
+        h2: "Vad gör en SEO-byrå – och varför behöver ett småföretag det?",
         body: [
           "SEO (sökmotoroptimering) betyder att man gör en webbplats lättare att hitta i Googles vanliga sökresultat – de träffar som inte är annonser. Den som klickar på ett organiskt resultat kostar er ingenting per klick, och besökaren letar redan efter det ni säljer.",
           "För ett mindre företag är det ofta den billigaste vägen till nya kunder över tid. Annonser slutar ge trafik den dag budgeten tar slut. En sida som rankar fortsätter att ta emot besökare så länge den håller måttet.",
           "Arbetet brukar delas i två delar: det som görs på den egna sajten (teknik, struktur och innehåll) och det som händer utanför den (länkar och omnämnanden från andra webbplatser).",
+          "En SEO-byrå tar hand om båda delarna. Målet är inte en bra ranking i sig, utan att rätt personer hittar er när de jämför, väljer leverantör eller vill boka. Därför börjar vi med era affärsmål och arbetar baklänges: vilka tjänster ska ge mest intäkter, vilka sökningar leder dit och vilka sidor behöver bli bättre.",
         ],
       },
       {
@@ -77,24 +80,14 @@ export const SERVICES = [
           "Löpande arbete: nya texter, förbättringar och länkar, med en rapport och ett videomöte varje månad.",
         ],
         after: [
-          "Eftersom vi även bygger webbplatser gör vi de tekniska ändringarna själva. Ni behöver inte skicka vidare en lista till någon annan utvecklare.",
+          "Eftersom vi även [bygger webbplatser](/tjanster/webbdesign) gör vi de tekniska ändringarna själva. Ni behöver inte skicka vidare en lista till någon annan utvecklare.",
         ],
       },
       {
-        h2: "SEO-analys – det här tittar vi på",
+        h2: "SEO-analys – första steget",
         body: [
-          "Analysen är första steget och kan också köpas separat, till exempel om ni vill ha en second opinion på det SEO-arbete som redan görs. Vi går igenom:",
-        ],
-        bullets: [
-          "Hastighet och mobilvy – hur snabbt sidorna laddar och hur de fungerar i telefonen.",
-          "Indexering – om Google hittar rätt sidor via sitemap, robots.txt och canonical-taggar.",
-          "Fel och omdirigeringar – trasiga länkar, 404-sidor och kedjor av omdirigeringar.",
-          "Sökord – vilka ord ni rankar på i dag och vilka era konkurrenter tar som ni saknar.",
-          "Innehåll – tunna sidor, dubbletter och sidor som tävlar om samma sökord.",
-          "Länkar – vilka sajter som länkar till er och om något ser riskabelt ut.",
-        ],
-        after: [
-          "Ni får en lista där varje åtgärd är sorterad efter effekt och arbetsinsats, plus en ärlig bedömning av vad som är rimligt att nå och när.",
+          "Alla uppdrag börjar med en SEO-analys: en genomgång av teknik, indexering, sökord, innehåll och länkar, jämfört med de företag som syns före er i dag. Ni får en prioriterad åtgärdslista där varje åtgärd är sorterad efter effekt och arbetsinsats.",
+          "Analysen kan också köpas separat. Läs mer om vad som ingår, eller beställ en gratis SEO-check, på sidan om [SEO-analys](/tjanster/seo-analys).",
         ],
       },
       {
@@ -154,8 +147,11 @@ export const SERVICES = [
         ],
       },
       {
-        h2: "Vad kostar SEO?",
-        body: ["Priset beror på hur stor sajten är, hur hård konkurrensen är i er bransch och hur mycket som ska göras varje månad. Vi erbjuder tre upplägg:"],
+        h2: "Vad kostar en SEO-byrå?",
+        body: [
+          "Priset beror på hur stor sajten är, hur hård konkurrensen är i er bransch och hur mycket som ska göras varje månad. Som riktmärke ligger månadsavtal hos svenska SEO-byråer ofta mellan 3 000 och 15 000 kr i månaden eller mer, och konsulter som tar timpris tar ofta mellan 600 och 1 500 kr i timmen.",
+          "Vi erbjuder tre upplägg:",
+        ],
         table: {
           head: ["Upplägg", "Vad det innebär", "Passar när"],
           rows: [
@@ -181,12 +177,16 @@ export const SERVICES = [
         ],
       },
       {
-        h2: "Vad kan ingen SEO-leverantör garantera?",
-        body: ["Var försiktig med den som lovar för mycket. Det här kan ingen garantera:"],
+        h2: "Så väljer du rätt SEO-byrå – 6 varningssignaler",
+        body: ["De flesta SEO-byråer är seriösa, men några lovar mer än de kan hålla. Var försiktig om byrån:"],
+        ordered: true,
         bullets: [
-          "En förstaplats i Google på ett visst datum.",
-          "Ett exakt antal besökare eller kunder.",
-          "Att en placering ligger kvar för alltid – Google och konkurrenterna förändras.",
+          "Garanterar förstaplatsen på Google eller ett exakt antal besökare. Ingen kan styra Googles algoritm, och placeringar förändras när Google och konkurrenterna förändras.",
+          "Inte förklarar vad som görs. Varje åtgärd ska synas i en rapport – transparens är grundkravet.",
+          "Saknar referenser. Be om exempel på liknande uppdrag och prata gärna med en tidigare kund.",
+          "Vill äga era konton och er data. Search Console, Analytics och innehållet ska tillhöra er, även om ni slutar samarbeta.",
+          "Kräver lång bindningstid direkt. En rimlig byrå låter resultaten tala för sig.",
+          "Inte har ett tydligt scope. Offerten ska säga exakt vad som ingår varje månad.",
         ],
         after: [
           "Det vi kan lova är ett tydligt arbetssätt, realistiska mål och rapporter som visar exakt vad som har gjorts och vad det har gett.",
@@ -201,14 +201,144 @@ export const SERVICES = [
       },
     ],
     faq: [
-      { q: "Vad kostar SEO för ett småföretag?", a: "Det beror på sajtens storlek och konkurrensen i er bransch. Efter en kort genomgång får ni en skriftlig offert för analysen eller för löpande SEO." },
+      { q: "Vad kostar SEO för ett småföretag?", a: "Det beror på sajtens storlek och konkurrensen i er bransch. Månadsavtal hos svenska SEO-byråer ligger ofta mellan 3 000 och 15 000 kr i månaden eller mer. Efter en kort genomgång får ni vår skriftliga offert för analysen eller för löpande SEO." },
       { q: "Hur lång tid tar det innan vi syns bättre på Google?", a: "Tekniska förbättringar kan märkas efter några veckor. Nytt innehåll tar oftast några månader. Vi mäter från dag ett så att ni ser utvecklingen." },
       { q: "Kan ni garantera en förstaplats?", a: "Nej, det kan ingen ärligt lova. Vi lovar ett tydligt arbetssätt och rapporter som visar vad som har gjorts och vilken effekt det har haft." },
       { q: "Arbetar ni med företag i hela Sverige?", a: "Ja. Vi arbetar på distans och har möten via video, så det spelar ingen roll var i Sverige ni finns." },
       { q: "Kan vi köpa bara en SEO-analys?", a: "Ja. Analysen kan köpas separat. Ni får en prioriterad åtgärdslista som ni kan genomföra själva eller låta oss göra." },
       { q: "Gör ni lokal SEO och Google Företagsprofil?", a: "Ja. Vi optimerar er profil, ser till att uppgifterna stämmer överallt och bygger sidor för det område där era kunder finns." },
       { q: "Vilka plattformar arbetar ni med?", a: "Främst WordPress, Shopify och Next.js, men SEO-analysen fungerar för alla plattformar." },
+      { q: "Vad är skillnaden mellan SEO och Google Ads?", a: "Google Ads ger besökare så länge ni betalar per klick. SEO bygger organisk synlighet som fortsätter ge trafik utan klickkostnad, men tar längre tid att bygga upp. Många företag kombinerar båda." },
       { q: "Är det bindningstid?", a: "Vi rekommenderar att ge SEO några månader, men villkoren står tydligt i offerten innan ni bestämmer er." },
+    ],
+  },
+  {
+    slug: "seo-analys",
+    name: "SEO-analys",
+    short: "Gratis SEO-check eller komplett SEO-analys med prioriterad åtgärdslista.",
+    image: "/img/seo-dashboard.webp",
+    metaTitle: "SEO-analys av hemsidan – gratis SEO-check",
+    projectsLabel: "SEO",
+    supportTitle: "Vill ni veta var er sajt står?",
+    primaryCta: { href: "#kontakt", label: "Få en gratis SEO-check" },
+    formTitle: "Få en gratis SEO-check",
+    formLead: "Skicka er webbadress och berätta vad ni vill synas på. Vi tittar på sajten och mejlar de viktigaste förbättringarna inom en arbetsdag – det kostar ingenting och ni binder er inte till något.",
+    metaDescription:
+      "Testa din hemsidas SEO gratis. Vi kontrollerar indexering, hastighet, sökord och länkar och skickar en prioriterad åtgärdslista inom en arbetsdag.",
+    h1: "SEO-analys av din hemsida",
+    tagline: "Gratis SEO-check eller komplett analys av er sökmotoroptimering – med en plan för vad som ska göras först.",
+    intro:
+      "Vill du veta varför din hemsida inte syns på Google? Skicka webbadressen så gör vi en gratis SEO-check och mejlar en kort, prioriterad åtgärdslista inom en arbetsdag. Behöver du gå djupare gör vi en komplett SEO-analys med teknisk revision, sökord och konkurrentanalys.",
+    bullets: [
+      "Gratis SEO-check av startsidan och de viktigaste sidorna.",
+      "Indexering, laddningstid, Core Web Vitals och mobilvänlighet.",
+      "Sökord och sökintention – vad ni rankar på och vad ni borde ranka på.",
+      "Titlar, metadata, interna länkar och bakåtlänkar.",
+      "Prioriterad åtgärdslista på svenska, sorterad efter effekt.",
+    ],
+    heroImage: "/img/seo-dashboard.webp",
+    techTitle: "Verktygen vi använder i analysen",
+    techIntro: "Vi kombinerar data från verktygen med en manuell genomgång – och prioriterar efter era affärsmål.",
+    tech: [
+      { name: "Search Console", text: "Indexering, klick och visningar" },
+      { name: "PageSpeed", text: "Laddningstid och Core Web Vitals" },
+      { name: "Lighthouse", text: "Prestanda och tillgänglighet" },
+      { name: "Semrush", text: "Sökord och konkurrenter" },
+      { name: "Analytics 4", text: "Besök och konverteringar" },
+    ],
+    whyTitle: "Därför gör vi analysen manuellt",
+    whyImage: "/img/web-dev-workspace.webp",
+    why: [
+      "Automatiska verktyg ger långa listor – vi säger vad som är viktigast för just er.",
+      "Allt förklaras på svenska, utan onödig jargong.",
+      "Ni får veta vad ni kan göra själva och vad som kräver hjälp.",
+      "Ingen inloggning behövs för den gratis checken.",
+      "Inget säljtryck – åtgärdslistan är er att använda hur ni vill.",
+    ],
+    stepsTitle: "Så går SEO-analysen till",
+    steps: [
+      { title: "Skicka webbadressen", text: "Berätta gärna vad ni vill synas på och vilka konkurrenter ni ser." },
+      { title: "Vi analyserar", text: "Data från Search Console, PageSpeed Insights och våra SEO-verktyg plus en manuell genomgång." },
+      { title: "Prioriterad plan", text: "Ni får veta vad som är viktigast först. Genomförandet tar vi i en separat offert om ni vill." },
+    ],
+    alts: [
+      { image: "/img/content-writing-workspace.webp", title: "En hälsokontroll för er webbplats", body: "Analysen visar vad som hindrar och vad som hjälper sidorna att synas högt på Google – och jämför med de sajter som ligger före er i sökresultaten." },
+      { image: "/img/ecommerce-dashboard.webp", title: "Fungerar för alla plattformar", body: "WordPress, Shopify, WooCommerce, Wix eller egen kod – analysen fungerar oavsett vad sajten är byggd i.", reverse: true },
+      { image: "/img/about-hero.webp", title: "Från analys till genomförande", body: "Vill ni ha hjälp efteråt gör vi åtgärderna själva, eftersom vi både bygger webbplatser och arbetar med SEO." },
+    ],
+    centeredTitle: "Vet vad som ska göras – innan ni lägger pengar på det",
+    centeredBody: "En bra SEO-analys sparar tid och pengar, eftersom ni börjar med de åtgärder som faktiskt påverkar synligheten.",
+    sections: [
+      {
+        h2: "Vad är en SEO-analys?",
+        body: [
+          "En SEO-analys är en hälsokontroll av din webbplats. Vi går igenom allt som påverkar hur Google hittar, förstår och rankar dina sidor, och jämför med de sajter som ligger före dig i sökresultaten.",
+          "Resultatet är inte en lång lista med fel, utan en prioriterad åtgärdslista: vad du ska göra först för att få mer organisk trafik, och varför.",
+        ],
+      },
+      {
+        h2: "Det här kontrollerar vi",
+        bullets: [
+          "Indexering – kan Google hitta och spara alla viktiga sidor? Vi kontrollerar robots.txt, sitemap, noindex och omdirigeringar.",
+          "Teknisk hälsa och laddningstid – Core Web Vitals, laddningstid och mobilvänlighet.",
+          "Sökord och sökintention – vilka sökord sidorna rankar på i dag och vilka de borde ranka på.",
+          "Titlar, metadata och innehåll – saknade eller dubbla titlar, svaga metabeskrivningar och tunna sidor.",
+          "Interna länkar – hänger sidorna ihop så att både Google och besökaren hittar de viktigaste sidorna?",
+          "Bakåtlänkar och auktoritet – vilka sajter som länkar till er och om något i länkprofilen är en risk.",
+          "Lokal synlighet – Google Business Profile och att företagsuppgifterna stämmer överallt.",
+          "Konkurrentanalys – var luckorna finns jämfört med de sajter som rankar högst.",
+        ],
+      },
+      {
+        h2: "Vanliga problem vi hittar",
+        body: ["Varje webbplats är olika, men vissa problem dyker upp om och om igen:"],
+        bullets: [
+          "Sidor som inte är indexerade, ofta på grund av en inställning som blev kvar från utvecklingen.",
+          "Två sidor som tävlar om samma sökord, så att båda rankar sämre.",
+          "Tunna tjänstesidor med några rader text som inte svarar på kundens frågor.",
+          "Stora bildfiler som gör sidan långsam i mobilen.",
+          "Titlar som bara innehåller företagsnamnet och varken berättar för Google eller besökaren vad sidan handlar om.",
+          "Gamla adresser utan omdirigeringar efter ett byte av hemsida, så att värdet från gamla sidor och länkar försvinner.",
+        ],
+        after: ["Det positiva är att många av de här felen går snabbt att rätta när man väl vet om dem."],
+      },
+      {
+        h2: "Gratis SEO-check eller komplett SEO-analys?",
+        table: {
+          head: ["", "Gratis SEO-check", "Komplett SEO-analys"],
+          rows: [
+            ["Omfattning", "Startsidan och de viktigaste sidorna", "Hela webbplatsen"],
+            ["Teknik", "Indexering, hastighet, mobil", "Fullständig teknisk revision"],
+            ["Sökord", "Snabb kontroll av huvudsökord", "Sökordsanalys med sökvolym och konkurrens"],
+            ["Konkurrenter", "–", "Jämförelse med de fem som rankar högst"],
+            ["Leverans", "Kort åtgärdslista via e-post", "Rapport med prioriterad plan och genomgång via video"],
+            ["Pris", "Gratis", "Fast pris i offert"],
+          ],
+        },
+      },
+      {
+        h2: "Testa själv: gratis verktyg",
+        body: ["Vill ni börja på egen hand finns det bra gratis verktyg från Google:"],
+        bullets: [
+          "Google Search Console visar vilka sidor som är indexerade, vilka sökningar som ger visningar och klick, och eventuella fel.",
+          "PageSpeed Insights mäter laddningstid och Core Web Vitals för både mobil och dator.",
+        ],
+        after: ["Verktygen ger mycket data, men de säger inte vad som är viktigast för just ert företag. Där gör en manuell analys skillnad – vi prioriterar utifrån era affärsmål, inte utifrån en automatisk poäng."],
+      },
+      {
+        h2: "Vad kostar en SEO-analys?",
+        body: [
+          "Den gratis SEO-checken kostar ingenting. En komplett SEO-analys är ett projekt med fast pris som beror på hur stor webbplatsen är och hur många sökord och konkurrenter vi ska gå igenom. Ni får alltid priset i en skriftlig offert innan vi börjar.",
+          "Vill ni sedan ha hjälp löpande kan analysen bli starten på ett samarbete med vår [SEO-byrå](/tjanster/seo).",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Hur lång tid tar en SEO-analys?", a: "Den gratis checken får ni inom en arbetsdag. En komplett analys tar längre tid och beror på webbplatsens storlek – ni får en tidsplan i offerten." },
+      { q: "Vad får jag i rapporten?", a: "En prioriterad åtgärdslista med det som hindrar sidorna från att ranka, förklarat på svenska, och vad ni bör göra först." },
+      { q: "Är den gratis SEO-checken verkligen gratis?", a: "Ja. Ni betalar ingenting och binder er inte till något." },
+      { q: "Behöver ni inloggning till vår webbplats?", a: "Inte för den gratis checken. För en komplett analys är läsbehörighet till Google Search Console och Google Analytics till stor hjälp, men ni behåller alltid kontrollen över era konton." },
+      { q: "Vad händer efter analysen?", a: "Ni kan genomföra åtgärderna själva, med er egen webbyrå eller med oss. Det är ert val." },
     ],
   },
   {
@@ -216,13 +346,15 @@ export const SERVICES = [
     name: "Webbdesign",
     short: "Hemsidor, WordPress-sajter, landningssidor och webbutiker för småföretag.",
     image: "/img/web-dev-workspace.webp",
-    metaTitle: "Webbdesign för småföretag – hemsida som syns i Google",
+    metaTitle: "Hemsida för företag – webbdesign som syns i Google",
+    projectsLabel: "webbdesign och utveckling",
+    supportTitle: "Hjälp med er hemsida?",
     metaDescription:
-      "Webbdesign för småföretag i hela Sverige: hemsida, WordPress-sajt, landningssida eller webbutik. Mobilanpassat, snabbt och byggt för Google – med tydlig offert.",
-    h1: "Webbdesign för småföretag",
+      "Hemsida för företag med SEO från start: WordPress, Shopify, WooCommerce eller Next.js. Mobilanpassat och snabbt – tydlig offert och ni äger allt.",
+    h1: "Hemsida för företag – webbdesign och utveckling",
     tagline: "En hemsida som ser proffsig ut, laddar snabbt och ger förfrågningar.",
     intro:
-      "Vi designar och bygger hemsidor för småföretag i hela Sverige – från en enkel företagssajt till en webbutik. Ni får en skriftlig offert innan vi börjar och en sajt som är byggd för att synas i Google.",
+      "Vi designar och bygger hemsidor för företag i hela Sverige – från en enkel företagssajt till webbutiker i Shopify och WooCommerce och skräddarsydda sajter i Next.js. Ni får en skriftlig offert innan vi börjar och en sajt som är byggd för att synas i Google.",
     bullets: [
       "Design som passar ert varumärke och är lika tydlig på telefonen som på datorn.",
       "Snabb laddning och ren kod som gör det lättare att ranka.",
@@ -274,6 +406,39 @@ export const SERVICES = [
         ],
       },
       {
+        h2: "Bygga hemsidan själv eller anlita en webbyrå?",
+        body: [
+          "Det första många företagare funderar på är om de ska bygga hemsidan själva med en hemsidebyggare eller ta hjälp. Båda vägarna kan vara rätt – det beror på vad sajten ska klara av.",
+        ],
+        table: {
+          head: ["", "Hemsidebyggare (t.ex. Wix, Webnode, one.com)", "WordPress som ni bygger själva", "Webbyrå bygger åt er"],
+          rows: [
+            ["Kostnad att komma igång", "Från några hundralappar i månaden", "Programvaran är gratis, men domän och webbhotell köps separat", "Byråbyggda hemsidor kostar ofta mellan 25 000 och 350 000 kr"],
+            ["Er egen tid", "Mycket", "Mest", "Lite"],
+            ["SEO", "Grundläggande", "Bra, om den sätts upp rätt", "Byggs in från start"],
+            ["Flexibilitet", "Begränsad till verktygets funktioner", "Mycket stor med teman och plugins", "Byggs efter era behov"],
+            ["Ägande", "Sajten bor kvar hos verktyget", "Ni äger allt", "Hos oss äger ni allt"],
+          ],
+        },
+        after: [
+          "Räkna på totalkostnaden över två till tre år, inte bara på vad det kostar att bygga. Licenser, webbhotell, underhåll och den tid ni själva lägger ner blir ofta större än själva byggkostnaden.",
+          "En hemsidebyggare kan räcka om ni precis har startat och behöver en enkel sida med kontaktuppgifter. En webbyrå passar när hemsidan ska vara en del av försäljningen – när ni vill synas på Google för era tjänster, få in förfrågningar varje vecka eller sälja produkter.",
+        ],
+      },
+      {
+        h2: "Vad gör en bra hemsida för företag?",
+        body: ["Oavsett hur sajten byggs finns det några saker som skiljer en hemsida som ger affärer från en som bara finns:"],
+        ordered: true,
+        bullets: [
+          "Den säger direkt vad ni gör och för vem – besökaren ska förstå på några sekunder om hon har kommit rätt.",
+          "Varje tjänst har en egen sida, så att både kunden och Google hittar rätt.",
+          "Den fungerar i mobilen, där de flesta besökare finns.",
+          "Den laddar snabbt, så att besökare inte lämnar innan de har sett erbjudandet.",
+          "Den bygger förtroende med riktiga bilder, tydliga kontaktuppgifter, kundomdömen och exempel på tidigare arbete.",
+          "Det är lätt att ta nästa steg – ett tydligt formulär, telefonnummer eller en bokningsknapp på varje sida.",
+        ],
+      },
+      {
         h2: "Det här kan vi bygga åt er",
         body: ["Vi bygger det som passar er verksamhet och budget:"],
         table: {
@@ -286,6 +451,29 @@ export const SERVICES = [
             ["Ny design av befintlig sajt", "En sajt som känns gammal, är långsam eller inte ger några kontakter"],
           ],
         },
+      },
+      {
+        h2: "Plattform: WordPress, Shopify, WooCommerce eller Next.js?",
+        body: ["Vi bygger på flera plattformar och väljer efter vad ni behöver – inte efter vad som är enklast för oss:"],
+        bullets: [
+          "WordPress passar de flesta tjänsteföretag. Det är ett flexibelt CMS som ni kan uppdatera själva.",
+          "WooCommerce gör en WordPress-sajt till en webbutik, bra när ni vill ha hemsida och butik i samma system.",
+          "Shopify passar när försäljningen står i centrum och ni vill ha en stabil e-handel med betalningar och lager på ett ställe.",
+          "Next.js och React passar när ni vill ha en mycket snabb, skräddarsydd sajt eller egna funktioner och integrationer.",
+        ],
+      },
+      {
+        h2: "Exempel: så kan sidstrukturen se ut",
+        body: ["Så här kan en enkel men stark struktur se ut för ett tjänsteföretag, till exempel en elektriker eller en redovisningsbyrå:"],
+        bullets: [
+          "Startsida – vem ni är, vad ni gör, var ni verkar och en tydlig knapp för att kontakta er.",
+          "En sida per tjänst – vad tjänsten innebär, hur det går till, ungefärligt pris och vanliga frågor.",
+          "Om oss – människorna bakom företaget, erfarenhet och arbetssätt.",
+          "Referenser – genomförda uppdrag och kundomdömen, med kundens tillstånd.",
+          "Kontakt – formulär, telefon, e-post och vilka områden ni täcker.",
+          "Blogg eller guider – svar på frågor som kunderna ställer innan de köper, med länkar till rätt tjänstesida.",
+        ],
+        after: ["Strukturen gör det lätt att växa: en ny tjänst blir en ny sida, utan att resten av sajten behöver göras om."],
       },
       {
         h2: "Varför är hemsidan så viktig?",
@@ -311,13 +499,14 @@ export const SERVICES = [
         h2: "Byggd för att synas i Google och AI-sök",
         body: [
           "Det är mycket billigare att bygga rätt från början än att rätta till det i efterhand. Därför får varje sida en tydlig rubrikstruktur, titel och metabeskrivning, snabb laddning, en sitemap och strukturerad data.",
-          "Byter ni från en gammal sajt flyttar vi med de gamla adresserna med omdirigeringar, så att ni inte tappar den trafik ni redan har. Vill ni sedan växa vidare kan vi fortsätta med löpande SEO.",
+          "Byter ni från en gammal sajt flyttar vi med de gamla adresserna med omdirigeringar, så att ni inte tappar den trafik ni redan har. Vill ni sedan växa vidare kan vi fortsätta med [löpande SEO](/tjanster/seo).",
         ],
       },
       {
         h2: "Vad kostar en hemsida?",
         body: [
           "Priset beror främst på hur många sidor sajten ska ha och vilka funktioner som behövs. Bokning, inloggning, avancerade formulär och kopplingar till andra system tar mest tid. En webbutik blir oftast dyrare än en vanlig hemsida, eftersom betalning, frakt och produkter ska sättas upp.",
+          "Som jämförelse kostar enkla hemsidebyggare från några hundralappar i månaden, medan byråbyggda hemsidor ofta ligger mellan 25 000 och 350 000 kr.",
           "Efter första mötet får ni en skriftlig offert. Vill ni lägga till något längre fram får ni en ny offert innan vi gör det.",
         ],
       },
@@ -340,6 +529,17 @@ export const SERVICES = [
         ],
       },
       {
+        h2: "Vanliga misstag när företag bygger hemsida",
+        bullets: [
+          "Designen kommer före innehållet. En snygg mall fylld med texter som skrivs i sista stund ger sällan resultat – börja med budskapet.",
+          "SEO läggs till i efterhand. Att rätta struktur, adresser och rubriker efter lansering tar mer tid än att göra rätt från början.",
+          "Ingen tänker på mobilen. Sajten testas på en stor skärm men används mest i telefonen.",
+          "Gammal sajt stängs utan omdirigeringar. Då försvinner sidor som redan hade placeringar och länkar.",
+          "Ingen äger uppdateringen. En hemsida som inte uppdateras på flera år tappar både förtroende och synlighet.",
+        ],
+        after: ["Vill ni veta hur er nuvarande sajt står sig innan ni bygger nytt? Börja med en [gratis SEO-analys](/tjanster/seo-analys)."],
+      },
+      {
         h2: "Underhåll och support efter lansering",
         body: [
           "En hemsida behöver skötas. Plugins och system behöver uppdateras, säkerhetskopior tas och små ändringar göras. Annars blir sajten långsammare och mer sårbar för varje månad.",
@@ -360,7 +560,9 @@ export const SERVICES = [
       },
     ],
     faq: [
-      { q: "Vad kostar en hemsida för ett småföretag?", a: "Det beror på antal sidor och funktioner. Efter ett kort videomöte får ni en skriftlig offert." },
+      { q: "Vad kostar en hemsida för ett företag?", a: "Det beror på antal sidor och funktioner. Byråbyggda hemsidor kostar ofta mellan 25 000 och 350 000 kr. Efter ett kort videomöte får ni vår skriftliga offert." },
+      { q: "Är WordPress bra för SEO?", a: "Ja, om sajten byggs rätt. WordPress ger full kontroll över titlar, metadata, adresser och struktur, och vi sätter upp den tekniska grunden från start." },
+      { q: "Kan ni skriva texterna?", a: "Ja. Vi skriver texter som är anpassade både för era kunder och för Google, och ni godkänner allt innan publicering." },
       { q: "Hur snabbt kan en ny hemsida vara klar?", a: "En mindre företagssajt tar oftast några veckor. En webbutik eller en större sajt tar längre tid. Tidsplanen står i förslaget." },
       { q: "Kan vi uppdatera hemsidan själva?", a: "Ja. Vi bygger så att ni kan ändra texter och bilder själva, och vi visar hur det går till vid lanseringen." },
       { q: "Bygger ni webbutiker?", a: "Ja, i Shopify eller WooCommerce, med betalning, frakt och produktsidor som är anpassade för Google." },
