@@ -4,8 +4,8 @@ import { SERVICES } from "@/data/services";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata = {
-  title: "Tjänster – SEO och webbdesign för småföretag",
-  description: "SEO och webbdesign för småföretag i hela Sverige: SEO-analys, löpande SEO, hemsidor, landningssidor och webbutiker – med tydlig offert.",
+  title: "Tjänster – SEO, hemsidor och webbutveckling",
+  description: "SEO-byrå och webbyrå för småföretag: SEO-analys, löpande SEO, hemsidor, webbutiker i Shopify och WooCommerce och webbutveckling – med tydlig offert.",
   alternates: { canonical: "/tjanster" },
 };
 

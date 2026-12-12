@@ -39,32 +39,35 @@ const FEATURES = [
 ];
 
 const CARDS = [
-  { t: "SEO-analys", d: "Teknik, innehåll, sökord och länkar granskas – ni får en prioriterad åtgärdslista.", img: "/img/seo-dashboard.webp", href: "/tjanster/seo#seo-analys-det-har-tittar-vi-pa" },
+  { t: "SEO-analys", d: "Teknik, innehåll, sökord och länkar granskas – börja med en gratis SEO-check.", img: "/img/seo-dashboard.webp", href: "/tjanster/seo-analys" },
   { t: "Teknisk SEO", d: "Laddtid, indexering, struktur och schema som gör sajten lätt för Google att förstå.", img: "/img/web-dev-workspace.webp", href: "/tjanster/seo#teknisk-seo-det-har-ingar" },
   { t: "Lokal SEO", d: "Google Företagsprofil, omdömen och sidor för området där era kunder finns.", img: "/img/about-hero.webp", href: "/tjanster/seo#lokal-seo-och-google-foretagsprofil" },
-  { t: "Hemsida för småföretag", d: "En tydlig sajt som visar vad ni gör och gör det enkelt att ta kontakt.", img: "/img/homepage-hero.webp", href: "/tjanster/webbdesign#det-har-kan-vi-bygga-at-er" },
+  { t: "Hemsida för företag", d: "En tydlig sajt som visar vad ni gör och gör det enkelt att ta kontakt.", img: "/img/homepage-hero.webp", href: "/tjanster/webbdesign" },
   { t: "WordPress-hemsida", d: "En sajt ni kan uppdatera själva, med SEO-grunden på plats från början.", img: "/img/content-writing-workspace.webp", href: "/tjanster/webbdesign#det-har-kan-vi-bygga-at-er" },
-  { t: "Webbutik", d: "Försäljning online i Shopify eller WooCommerce, med betalning och frakt.", img: "/img/shopify-dashboard.webp", href: "/tjanster/webbdesign#det-har-kan-vi-bygga-at-er" },
+  { t: "Webbutik och utveckling", d: "Webbutiker i Shopify och WooCommerce och skräddarsydda sajter i Next.js och React.", img: "/img/shopify-dashboard.webp", href: "/tjanster/webbdesign#plattform-wordpress-shopify-woocommerce-eller-next-js" },
 ];
 
 const HOME_SECTIONS = [
   {
-    h2: "Vad gör en byrå för SEO och webbdesign?",
+    h2: "Vad gör en webbyrå och SEO-byrå?",
     body: [
-      "En byrå för SEO och webbdesign hjälper företag att få en hemsida som både ser bra ut och hittas i Google. Det handlar om två saker som hänger ihop: att bygga sajten rätt från början och att sedan arbeta löpande så att den klättrar i sökresultaten.",
+      "En webbyrå som också arbetar med SEO hjälper företag att få en hemsida som både ser bra ut och hittas i Google. Det handlar om två saker som hänger ihop: att bygga sajten rätt från början och att sedan arbeta löpande så att den klättrar i sökresultaten.",
       "För ett småföretag betyder det oftast färre leverantörer att hålla reda på. Samma team planerar sidorna, bygger dem och följer upp vilka sökord som ger besökare och förfrågningar.",
+      "När webbyrån och SEO-byrån är två olika företag hamnar viktiga saker ofta mellan stolarna: webbyrån bygger en snygg sajt som är svår att ranka, och SEO-byrån kan inte ändra i koden. Hos oss sitter design, utveckling och sökmotoroptimering i samma team, så tekniska förbättringar blir gjorda direkt.",
     ],
   },
   {
     h2: "Våra tjänster",
-    body: ["Vi arbetar med två huvudområden:"],
+    body: ["Vi hjälper till med allt från första analysen till en färdig sajt och löpande synlighet:"],
     table: {
       head: ["Tjänst", "Det här ingår"],
       rows: [
-        ["SEO", "SEO-analys, sökordsanalys, teknisk SEO, innehåll, länkbygge, lokal SEO och månadsrapport"],
-        ["Webbdesign", "Hemsida för småföretag, WordPress-hemsida, landningssida, webbutik och underhåll"],
+        ["SEO-byrå", "Sökordsanalys, teknisk SEO, innehåll, länkbygge, lokal SEO och månadsrapport"],
+        ["SEO-analys", "Gratis SEO-check eller komplett analys med prioriterad åtgärdslista"],
+        ["Hemsida och webbutveckling", "Hemsidor i WordPress, webbutiker i Shopify och WooCommerce, skräddarsydda sajter i Next.js och React, landningssidor och underhåll"],
       ],
     },
+    after: ["Läs mer om vår [SEO-byrå](/tjanster/seo), [hemsida för företag](/tjanster/webbdesign) eller börja med en [gratis SEO-analys](/tjanster/seo-analys)."],
   },
   {
     h2: "Varför behöver ett småföretag synas på Google?",
@@ -88,7 +91,8 @@ const HOME_SECTIONS = [
   {
     h2: "Vad kostar SEO och en ny hemsida?",
     body: [
-      "Priset beror på hur stor sajten är, vilka funktioner som behövs och hur hård konkurrensen är i er bransch. Efter en kort genomgång får ni en skriftlig offert, så att ni vet kostnaden innan något arbete börjar.",
+      "Priset beror på hur stor sajten är, vilka funktioner som behövs och hur hård konkurrensen är i er bransch. På den svenska marknaden brukar löpande SEO landa kring 3 000–15 000 kr per månad, medan en hemsida byggd av en byrå ofta hamnar i spannet 25 000–350 000 kr.",
+      "Efter en kort genomgång får ni en skriftlig offert, så att ni vet kostnaden innan något arbete börjar.",
     ],
   },
   {
@@ -109,7 +113,8 @@ const TECH = [
 ];
 
 const FAQ = [
-  { q: "Vad gör ni?", a: "Vi arbetar med SEO och webbdesign för småföretag: SEO-analyser, löpande SEO, nya hemsidor, webbutiker och underhåll." },
+  { q: "Vad gör ni?", a: "Vi är en webbyrå och SEO-byrå för småföretag: SEO-analyser, löpande SEO, nya hemsidor, webbutiker i Shopify och WooCommerce, webbutveckling och underhåll." },
+  { q: "Vad är en webbyrå?", a: "En webbyrå hjälper företag att planera, designa och bygga hemsidor och webbutiker. Många webbyråer, som vi, arbetar även med sökmotoroptimering så att sajten syns på Google." },
   { q: "Var finns ni?", a: `${SITE.location} Alla möten sker via video, och vi svarar på svenska och engelska.` },
   { q: "Vad kostar det?", a: "Det beror på omfattningen. Efter en kort genomgång får ni en skriftlig offert innan arbetet börjar." },
   { q: "Kan ni förbättra en hemsida som redan finns?", a: "Ja. Vi tar över och förbättrar befintliga hemsidor och webbutiker och börjar alltid med en genomgång av det som finns." },
@@ -131,12 +136,12 @@ export default function HomePage() {
       {/* 1. Ljus centrerad hero */}
       <section className="bg-[#f8f7fc] pb-20 pt-20 sm:pt-28">
         <div className="container-site hero-anim text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink-muted">{SITE.name} · SEO och webbdesign</p>
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink-muted">{SITE.name} · Webbyrå och SEO-byrå</p>
           <h1 className="mx-auto mt-6 max-w-4xl text-[44px] font-extrabold leading-[0.95] tracking-[-0.055em] sm:text-[80px]">
-            SEO och webbdesign för småföretag i hela Sverige
+            Webbyrå och SEO-byrå för småföretag i hela Sverige
           </h1>
           <p className="lead mx-auto mt-7 max-w-2xl">
-            Vi bygger hemsidor som syns i Google och hjälper småföretag att få fler kunder med SEO. Ni pratar direkt med dem som gör jobbet och får en skriftlig offert innan vi börjar.
+            Vi bygger hemsidor och webbutiker som syns på Google och hjälper småföretag att få fler kunder med SEO. Ni pratar direkt med dem som gör jobbet och får en skriftlig offert innan vi börjar.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <Link href="/kontakta-oss" className="btn bg-ink text-white hover:bg-brand">Boka ett kort videomöte</Link>
@@ -152,7 +157,7 @@ export default function HomePage() {
       <section className="bg-white py-24">
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.3fr]">
           <div>
-            <p className="eyebrow">SEO + webbdesign</p>
+            <p className="eyebrow">SEO + webb</p>
             <h2 className="h2 mt-3">Allt ni behöver för att synas, samlat på ett ställe.</h2>
             <p className="lead mt-4">Från en ny hemsida till löpande SEO – med samma kontaktperson hela vägen.</p>
             <Link href="/tjanster" className="mt-6 inline-block font-bold text-brand">Alla tjänster →</Link>
@@ -258,7 +263,7 @@ export default function HomePage() {
       {/* 11. FAQ */}
       <section className="bg-white py-24">
         <div className="container-site mx-auto max-w-3xl">
-          <h2 className="h2 text-center">Vanliga frågor om SEO och webbdesign</h2>
+          <h2 className="h2 text-center">Vanliga frågor om webbyrå och SEO</h2>
           <FaqList items={FAQ} title="" />
         </div>
       </section>

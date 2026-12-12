@@ -1,4 +1,15 @@
 // Samma sektionsformat som Techknights tjänstesidor: body, bullets (ordered), table, after.
+// Interna länkar i texten skrivs som [länktext](/sökväg) och blir en Next.js-länk.
+import Link from "next/link";
+
+export function Rich({ text }) {
+  const parts = String(text).split(/(\[[^\]]+\]\(\/[^)]*\))/g);
+  return parts.map((p, i) => {
+    const m = p.match(/^\[([^\]]+)\]\((\/[^)]*)\)$/);
+    return m ? <Link key={i} href={m[2]} className="font-semibold text-brand underline underline-offset-2">{m[1]}</Link> : p;
+  });
+}
+
 export const slugify = (t) =>
   t.toLowerCase().replace(/[åä]/g, "a").replace(/ö/g, "o").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
@@ -10,14 +21,14 @@ export default function RichSection({ sec }) {
     <section className="mt-14 scroll-mt-24" id={slugify(sec.h2)}>
       <h2 className="h2">{sec.h2}</h2>
       <div className="prose-site mt-5">
-        {asList(sec.body).map((p) => <p key={p}>{p}</p>)}
+        {asList(sec.body).map((p) => <p key={p}><Rich text={p} /></p>)}
       </div>
       {sec.bullets?.length > 0 && (
         <List className={`mt-2 space-y-3 ${sec.ordered ? "list-none" : ""}`}>
           {sec.bullets.map((b, i) => (
             <li key={b} className="flex gap-3 leading-relaxed text-ink-muted">
               <span className="mt-0.5 shrink-0 font-bold text-brand">{sec.ordered ? `${i + 1}.` : "✓"}</span>
-              <span>{b}</span>
+              <span><Rich text={b} /></span>
             </li>
           ))}
         </List>
@@ -39,7 +50,7 @@ export default function RichSection({ sec }) {
         </div>
       )}
       {asList(sec.after).length > 0 && (
-        <div className="prose-site mt-5">{asList(sec.after).map((p) => <p key={p}>{p}</p>)}</div>
+        <div className="prose-site mt-5">{asList(sec.after).map((p) => <p key={p}><Rich text={p} /></p>)}</div>
       )}
     </section>
   );

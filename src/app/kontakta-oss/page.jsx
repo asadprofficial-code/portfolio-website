@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata = {
   title: "Kontakta oss – få ett förslag och en offert",
-  description: "Berätta om ert projekt så återkommer vi inom en arbetsdag med ett förslag. Vi arbetar med SEO och webbdesign för småföretag i hela Sverige.",
+  description: "Berätta om ert projekt så återkommer vi inom en arbetsdag med ett förslag. Vi är en webbyrå och SEO-byrå för småföretag i hela Sverige.",
   alternates: { canonical: "/kontakta-oss" },
 };
 

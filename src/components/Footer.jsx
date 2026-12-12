@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container-site grid gap-10 py-16 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="text-xl font-extrabold">{SITE.name}<span className="text-[#a78bfa]">.</span></p>
-          <p className="mt-3 text-sm leading-relaxed text-white/60">SEO och webbdesign för småföretag i hela Sverige. {SITE.location}</p>
+          <p className="mt-3 text-sm leading-relaxed text-white/60">Webbyrå och SEO-byrå för småföretag i hela Sverige. {SITE.location}</p>
         </div>
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">Tjänster</p>

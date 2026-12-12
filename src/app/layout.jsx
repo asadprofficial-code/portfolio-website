@@ -15,11 +15,11 @@ export const viewport = { themeColor: "#110d1f" };
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "SEO och webbdesign för småföretag i hela Sverige | ASAD",
+    default: "Webbyrå och SEO-byrå för småföretag i hela Sverige | ASAD",
     template: `%s | ${SITE.name}`,
   },
   description:
-    "SEO och webbdesign för småföretag i hela Sverige. Hemsidor som syns i Google, tydlig offert efter genomgång och direktkontakt med dem som gör jobbet.",
+    "Webbyrå och SEO-byrå för småföretag i hela Sverige. Hemsidor som syns på Google, tydlig offert och direktkontakt med dem som gör jobbet.",
   applicationName: SITE.name,
   openGraph: { type: "website", locale: "sv_SE", siteName: SITE.name, images: [absoluteUrl("/img/homepage-hero.webp")] },
   twitter: { card: "summary_large_image" },
@@ -38,7 +38,7 @@ const organizationSchema = [
     url: absoluteUrl("/"),
     logo: absoluteUrl("/icon.svg"),
     email: SITE.email,
-    description: "SEO och webbdesign för småföretag i hela Sverige.",
+    description: "Webbyrå och SEO-byrå för småföretag i hela Sverige: SEO, hemsidor, webbutveckling och e-handel.",
     sameAs: [SITE.linkedin, SITE.fiverr].filter(Boolean),
     areaServed: { "@type": "Country", name: "Sverige" },
     knowsLanguage: ["sv", "en"],
