@@ -20,9 +20,9 @@ const redirects = async () => [
   { source: "/blog.html", destination: "/", permanent: true },
   { source: "/kontakt", destination: "/kontakta-oss", permanent: true },
   // Tjänstesidor som slagits ihop till SEO och Webbdesign
-  { source: "/tjanster/shopify-utveckling", destination: "/tjanster/webbdesign", permanent: true },
+  { source: "/tjanster/shopify-utveckling", destination: "/tjanster/e-handel", permanent: true },
   { source: "/tjanster/webbutveckling", destination: "/tjanster/webbdesign", permanent: true },
-  { source: "/tjanster/e-handelsoptimering", destination: "/tjanster/webbdesign", permanent: true },
+  { source: "/tjanster/e-handelsoptimering", destination: "/tjanster/e-handel", permanent: true },
   { source: "/tjanster/innehall", destination: "/tjanster/seo", permanent: true },
   { source: "/tjanster/sociala-medier", destination: "/tjanster", permanent: true },
 ];

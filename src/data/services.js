@@ -67,6 +67,7 @@ export const SERVICES = [
           "Arbetet brukar delas i två delar: det som görs på den egna sajten (teknik, struktur och innehåll) och det som händer utanför den (länkar och omnämnanden från andra webbplatser).",
           "En SEO-byrå tar hand om båda delarna. Målet är inte en bra ranking i sig, utan att rätt personer hittar er när de jämför, väljer leverantör eller vill boka. Därför börjar vi med era affärsmål och arbetar baklänges: vilka tjänster ska ge mest intäkter, vilka sökningar leder dit och vilka sidor behöver bli bättre.",
         ],
+        after: ["Vill ni först förstå grunderna? Läs vår [guide till sökmotoroptimering](/guide/sokmotoroptimering)."],
       },
       {
         h2: "Hur går ett SEO-uppdrag till?",
@@ -146,6 +147,7 @@ export const SERVICES = [
           "Upplägget skiljer sig beroende på vad ni säljer. En webbutik behöver kategorisidor och produktsidor som rankar, och en teknisk grund som klarar filter och många produkter. Ett tjänsteföretag behöver tydliga sidor per tjänst och ofta lokal synlighet.",
           "För B2B kan sökord med mycket få sökningar vara de mest värdefulla, eftersom en enda ny kund kan vara värd mycket. Vi anpassar planen efter det.",
         ],
+        after: ["Behöver ni en ny butik som är byggd för att synas? Läs om vår [webbyrå för e-handel](/tjanster/e-handel)."],
       },
       {
         h2: "Vad kostar en SEO-byrå?",
@@ -276,6 +278,7 @@ export const SERVICES = [
           "En SEO-analys är en hälsokontroll av din webbplats. Vi går igenom allt som påverkar hur Google hittar, förstår och rankar dina sidor, och jämför med de sajter som ligger före dig i sökresultaten.",
           "Resultatet är inte en lång lista med fel, utan en prioriterad åtgärdslista: vad du ska göra först för att få mer organisk trafik, och varför.",
         ],
+        after: ["Vill du veta hur en analys går till steg för steg? Läs vår [guide till sökmotoroptimering](/guide/sokmotoroptimering)."],
       },
       {
         h2: "Vad kontrollerar vi i en SEO-analys?",
@@ -462,6 +465,7 @@ export const SERVICES = [
           "Shopify passar när försäljningen står i centrum och ni vill ha en stabil e-handel med betalningar och lager på ett ställe.",
           "Next.js och React passar när ni vill ha en mycket snabb, skräddarsydd sajt eller egna funktioner och integrationer.",
         ],
+        after: ["Ska ni sälja på nätet? Läs mer om hur vi bygger [webbutiker i Shopify och WooCommerce](/tjanster/e-handel)."],
       },
       {
         h2: "Hur kan sidstrukturen se ut?",
@@ -571,6 +575,163 @@ export const SERVICES = [
       { q: "Ingår SEO när ni bygger en hemsida?", a: "Den tekniska SEO-grunden ingår alltid: rubriker, metadata, sitemap, laddtid och omdirigeringar från gamla adresser. Löpande SEO kan läggas till." },
       { q: "Ingår underhåll efter lansering?", a: "Det kan läggas till som ett månadsavtal med uppdateringar, säkerhetskopior och ändringar." },
       { q: "Arbetar ni med företag i hela Sverige?", a: "Ja. Vi arbetar på distans och har alla möten via video." },
+    ],
+  },
+  {
+    slug: "e-handel",
+    name: "E-handel",
+    short: "Webbutiker i Shopify och WooCommerce, med betalning, frakt och SEO från start.",
+    image: "/img/shopify-dashboard.webp",
+    metaTitle: "Webbyrå för e-handel: Shopify och WooCommerce",
+    projectsLabel: "e-handel",
+    supportTitle: "Hjälp med er webbutik?",
+    metaDescription:
+      "Webbyrå för e-handel: vi bygger webbutiker i Shopify och WooCommerce med Klarna, frakt och SEO från start. Skriftlig offert och ni äger butiken.",
+    h1: "Webbyrå för e-handel och webbutiker",
+    tagline: "En webbutik som är lätt att handla i, enkel att sköta och byggd för att synas på Google.",
+    intro:
+      "Vi bygger webbutiker för småföretag i hela Sverige, i Shopify eller WooCommerce. Ni får betalning, frakt, produktsidor och SEO på plats från start, en skriftlig offert innan vi börjar och en butik som ni äger och kan sköta själva.",
+    bullets: [
+      "Webbutik i Shopify eller WooCommerce, beroende på vad ni behöver.",
+      "Betalning med kort, Klarna och andra vanliga betalsätt i Sverige.",
+      "Frakt, moms, villkor och ångerrätt uppsatta enligt svenska regler.",
+      "Produkt- och kategorisidor som är byggda för att synas på Google.",
+      "Genomgång av hur ni lägger in produkter och hanterar ordrar själva.",
+    ],
+    heroImage: "/img/shopify-dashboard.webp",
+    techTitle: "Vilka plattformar bygger vi webbutiker i?",
+    techIntro: "Vi väljer plattform efter sortiment, budget och vem som ska sköta butiken.",
+    tech: [
+      { name: "Shopify", text: "Webbutik med allt inbyggt" },
+      { name: "WooCommerce", text: "E-handel i WordPress" },
+      { name: "Klarna", text: "Faktura och delbetalning" },
+      { name: "Search Console", text: "Synlighet på Google" },
+      { name: "Analytics 4", text: "Köp och konvertering" },
+    ],
+    whyTitle: "Varför väljer småföretag oss för sin webbutik?",
+    whyImage: "/img/ecommerce-dashboard.webp",
+    why: [
+      "Offert och tidsplan skriftligt innan vi börjar.",
+      "SEO för produkter och kategorier ingår från start.",
+      "Ni äger butiken, domänen och all kunddata.",
+      "Ni lär er sköta produkter och ordrar själva.",
+    ],
+    stepsTitle: "Hur kommer ni igång med er webbutik?",
+    steps: [
+      { title: "Videomöte", text: "Vi går igenom sortiment, kunder, betalsätt och frakt." },
+      { title: "Förslag och design", text: "Ni får val av plattform, offert och en design att godkänna." },
+      { title: "Bygge och lansering", text: "Vi bygger i en testmiljö, testar köp från början till slut och lanserar." },
+    ],
+    alts: [
+      { image: "/img/shopify-dashboard.webp", title: "Rätt plattform från början", body: "Ett litet sortiment som ska ut snabbt passar ofta i Shopify. En butik som redan har en WordPress-sajt eller behöver mycket egen anpassning passar ofta i WooCommerce. Vi förklarar skillnaden innan ni bestämmer er." },
+      { image: "/img/ecommerce-dashboard.webp", title: "Byggd för att sälja och synas", body: "Tydliga produktsidor, en enkel kassa och kategorier som matchar det kunderna söker efter ger både fler köp och bättre placeringar på Google.", reverse: true },
+    ],
+    centeredTitle: "Webbutik och SEO på ett ställe",
+    centeredBody: "När samma team bygger butiken och arbetar med SEO behöver ni inte samordna flera leverantörer. Butiken är redo att synas på Google från första dagen.",
+    sections: [
+      {
+        h2: "Vad gör en webbyrå för e-handel?",
+        body: [
+          "En webbyrå för e-handel planerar, designar och bygger er webbutik och ser till att allt runt omkring fungerar: betalning, frakt, moms, villkor och kopplingar till andra system. Målet är en butik där kunden hittar rätt produkt och kan betala utan krångel.",
+          "Vi tar också hand om grunden för SEO, eftersom en butik som inte syns på Google behöver betala för varje besök via annonser. Kategorier, produktsidor och tekniska inställningar byggs så att Google kan läsa och visa dem.",
+        ],
+      },
+      {
+        h2: "Shopify eller WooCommerce, vilken plattform passar er?",
+        body: ["Båda fungerar bra för svenska småföretag. Skillnaden ligger i hur mycket ni vill sköta själva och hur mycket butiken behöver anpassas:"],
+        table: {
+          head: ["", "Shopify", "WooCommerce"],
+          rows: [
+            ["Kostnad", "Månadsavgift till Shopify, hosting ingår", "Tillägget är gratis, webbhotell och tillägg köps separat"],
+            ["Drift och säkerhet", "Shopify sköter servrar och uppdateringar", "Ni eller vi sköter uppdateringar och säkerhetskopior"],
+            ["Anpassning", "Stor genom appar och teman", "Mycket stor, allt i WordPress går att ändra"],
+            ["Passar när", "Ni vill komma igång snabbt och sköta butiken enkelt", "Ni redan har WordPress eller behöver egna funktioner"],
+          ],
+        },
+        after: ["Är ni osäkra hjälper vi er att välja efter sortiment, budget och vem som ska sköta butiken. Läs också om hur vi bygger [hemsidor för företag](/tjanster/webbdesign)."],
+      },
+      {
+        h2: "Vad ingår när vi bygger er webbutik?",
+        body: ["Varje webbutik som vi bygger har samma grund:"],
+        bullets: [
+          "Design som visar era produkter tydligt, lika bra på telefonen som på datorn.",
+          "Produktsidor med bilder, pris, lagerstatus, leveranstid och en tydlig köpknapp.",
+          "Kategorier och filter som gör det lätt att hitta rätt produkt.",
+          "Kassa med kort, Klarna och de betalsätt era kunder förväntar sig.",
+          "Fraktalternativ, fraktpriser och leveransvillkor.",
+          "Köpvillkor, integritetspolicy och cookiebanner.",
+          "Grundläggande SEO: titlar, metabeskrivningar, strukturerad data för produkter och sitemap.",
+          "Analys av besök och köp i Google Analytics.",
+        ],
+      },
+      {
+        h2: "Vilka regler gäller för en webbutik i Sverige?",
+        body: [
+          "En svensk webbutik som säljer till konsumenter behöver följa några regler. Vi ser till att butiken är uppsatt efter dem, men ansvaret för villkoren ligger hos er som säljare.",
+        ],
+        bullets: [
+          "Ångerrätt: konsumenter har normalt 14 dagars ångerrätt vid köp på nätet, och det ska stå i villkoren.",
+          "Tydliga priser: totalpriset med moms och eventuella fraktkostnader ska visas innan kunden betalar.",
+          "Köpvillkor och kontaktuppgifter: vem som säljer, hur man reklamerar och hur man når er.",
+          "Personuppgifter: hur ni hanterar kunddata enligt GDPR.",
+          "Cookies: samtycke innan ni sätter cookies som inte är nödvändiga, till exempel för statistik och annonser.",
+        ],
+        after: ["Konsumentverket har mer information om vad som gäller vid handel på nätet."],
+      },
+      {
+        h2: "Hur får en webbutik fler besökare från Google?",
+        body: [
+          "De flesta webbutiker får sina bästa besökare från sökningar på kategorier och produkter, som ”vinterjacka dam” eller ”ekologiskt kaffe”. Därför börjar vi med att ta reda på vad era kunder söker efter och bygger kategorierna efter det.",
+          "Det här gör störst skillnad för en webbutik:",
+        ],
+        ordered: true,
+        bullets: [
+          "Kategorisidor med en kort, unik text som svarar på vad kunden letar efter.",
+          "Egna produkttexter i stället för tillverkarens text, som många andra butiker också använder.",
+          "Snabba sidor med komprimerade bilder, eftersom långsamma butiker tappar både köp och placeringar.",
+          "Strukturerad data för produkter, så att pris och lagerstatus kan visas direkt i sökresultaten.",
+          "Interna länkar mellan kategorier, produkter och guider.",
+        ],
+        after: ["Vill ni växa vidare efter lanseringen kan vi fortsätta med [SEO för er webbutik](/tjanster/seo). Vill ni först veta var butiken står i dag kan ni beställa en [gratis SEO-check](/tjanster/seo-analys)."],
+      },
+      {
+        h2: "Vad kostar en webbutik?",
+        body: [
+          "Priset beror på hur många produkter och kategorier butiken ska ha, vilken plattform ni väljer och vilka kopplingar som behövs, till exempel till lager, bokföring eller affärssystem. Flytt av produkter och kunder från en gammal butik tar också tid.",
+          "Utöver bygget tillkommer löpande kostnader: månadsavgift för Shopify eller webbhotell för WooCommerce, appar eller tillägg, avgifter för betalning och domän. Vi går igenom alla kostnader i offerten, så att ni vet vad butiken kostar att driva och inte bara att bygga.",
+        ],
+      },
+      {
+        h2: "Kan ni flytta vår befintliga webbutik?",
+        body: [
+          "Ja. Vi flyttar produkter, kategorier, kunder och ordrar där plattformen tillåter det, och sätter upp omdirigeringar från alla gamla adresser. Det gör att ni behåller de placeringar på Google som butiken redan har.",
+          "Före flytten listar vi alla sidor som får besök i dag, och efter flytten följer vi upp i Search Console att Google har hittat de nya adresserna.",
+        ],
+      },
+      {
+        h2: "Hur väljer ni rätt webbyrå för e-handel?",
+        body: ["Titta på det här innan ni bestämmer er:"],
+        ordered: true,
+        bullets: [
+          "Att byrån har byggt webbutiker tidigare och kan visa dem.",
+          "Att offerten säger vad som ingår, och vad butiken kostar att driva varje månad.",
+          "Att ni äger butiken, domänen och kunddata.",
+          "Att SEO för kategorier och produkter ingår från början.",
+          "Vad som händer efter lansering: support, uppdateringar och ändringar.",
+        ],
+        after: ["Se exempel på vårt arbete under [referenser](/referenser)."],
+      },
+    ],
+    faq: [
+      { q: "Ska vi välja Shopify eller WooCommerce?", a: "Shopify passar när ni vill komma igång snabbt och slippa sköta servrar. WooCommerce passar när ni redan har WordPress eller behöver mycket egen anpassning. Vi hjälper er att välja." },
+      { q: "Vad kostar det att bygga en webbutik?", a: "Det beror på antal produkter, plattform och kopplingar. Ni får en skriftlig offert efter första mötet, med både bygget och de löpande kostnaderna." },
+      { q: "Kan kunderna betala med Klarna?", a: "Ja. Klarna finns för både Shopify och WooCommerce, tillsammans med kortbetalning och andra vanliga betalsätt i Sverige." },
+      { q: "Kan vi lägga in produkter själva?", a: "Ja. Ni får en genomgång av hur ni lägger in produkter, ändrar priser och hanterar ordrar." },
+      { q: "Ingår SEO när ni bygger webbutiken?", a: "Ja. Titlar, metabeskrivningar, kategoristruktur, strukturerad data för produkter och sitemap ingår från början. Löpande SEO efter lansering är ett eget upplägg." },
+      { q: "Kan ni flytta vår gamla webbutik?", a: "Ja. Vi flyttar produkter och kategorier och sätter upp omdirigeringar från de gamla adresserna, så att ni behåller er synlighet på Google." },
+      { q: "Vem äger webbutiken när den är klar?", a: "Det gör ni: butiken, domänen, produkterna och all kunddata." },
+      { q: "Hur lång tid tar det att bygga en webbutik?", a: "En mindre webbutik brukar ta några veckor. En butik med många produkter eller kopplingar till andra system tar längre tid. Tidsplanen står i förslaget." },
+      { q: "Hjälper ni till med villkor och ångerrätt?", a: "Vi sätter upp sidor för köpvillkor, ångerrätt och integritet och visar vad som brukar ingå. Innehållet i villkoren är ert ansvar som säljare." },
     ],
   },
 ];
