@@ -77,6 +77,35 @@ export const CITY_PAGES = [
         ],
       },
       {
+        h2: "Vilka områden i Göteborg söker era kunder i?",
+        body: [
+          "Göteborgsregionen består av 13 kommuner, och kunderna söker ofta med den ort eller stadsdel där de bor. Den som bor i Mölnlycke skriver sällan Göteborg i sökrutan, utan Mölnlycke eller Härryda. Därför tar vi reda på vilka orter som ger er förfrågningar innan vi bygger några sidor.",
+          "Det här är områden som ofta finns med i sökningar i regionen:",
+        ],
+        bullets: [
+          "Stadsdelar i Göteborg: Centrum, Majorna, Linnéstaden, Haga, Hisingen, Frölunda, Örgryte och Angered.",
+          "Kommuner söder och öster om staden: Mölndal, Härryda, Kungsbacka, Partille och Lerum.",
+          "Kommuner norr om staden: Kungälv, Ale och Lilla Edet.",
+          "Kusten och öarna: Öckerö, Stenungsund och Tjörn.",
+        ],
+        after: [
+          "Vi bygger bara egna sidor för orter där ni har riktiga uppdrag, kunder eller referenser att visa. En sida som bara byter ut ortens namn hjälper varken Google eller kunden.",
+        ],
+      },
+      {
+        h2: "Vilka sökningar ger kunder i Göteborg?",
+        body: ["De flesta som letar efter en tjänst i Göteborg söker på något av de här sätten, och vi går igenom alla i sökordsanalysen:"],
+        bullets: [
+          "Tjänst och stad, som ”elektriker göteborg” eller ”redovisningsbyrå i göteborg”.",
+          "Tjänst och ort eller stadsdel, som ”tandläkare mölndal” eller ”frisör hisingen”.",
+          "Tjänst och ”nära mig”, där Google utgår från var personen befinner sig.",
+          "Frågor, som ”vad kostar en takläggare i göteborg”, som en tydlig sida kan svara på direkt.",
+        ],
+        after: [
+          "En del skriver göteborg utan prickar över ö. Google förstår oftast att det är samma sak, men vi kontrollerar hur sökresultaten ser ut för båda stavningarna innan vi väljer sökord.",
+        ],
+      },
+      {
         h2: "Vilka företag i Göteborg hjälper vi?",
         body: [
           "Vi arbetar främst med småföretag: tjänsteföretag som hantverkare, konsulter och kliniker, lokala butiker och webbutiker som säljer i hela Sverige.",
@@ -142,6 +171,16 @@ export const CITY_PAGES = [
         ],
         after: ["Läs gärna mer om hur vi bygger [hemsidor för företag](/tjanster/webbdesign) och om vår [webbyrå i Göteborg](/webbyra-goteborg)."],
       },
+      {
+        h2: "Arbetar ni även i andra städer?",
+        body: ["Ja. Vi hjälper företag i hela Sverige och har egna sidor för de städer där efterfrågan är störst:"],
+        bullets: [
+          "[SEO-byrå i Stockholm](/seo-byra-stockholm) för företag i Storstockholm.",
+          "[Webbyrå i Göteborg](/webbyra-goteborg) om ni behöver en ny hemsida som är byggd för att synas.",
+          "[SEO för hela Sverige](/tjanster/seo) om era kunder inte finns på en enda ort.",
+          "[Gratis SEO-check](/tjanster/seo-analys) om ni först vill se var sajten står i dag.",
+        ],
+      },
     ],
     faq: [
       { q: "Har ni kontor i Göteborg?", a: "Nej. Vi arbetar på distans och har möten via video. Det påverkar inte hur ert företag syns i Göteborg, eftersom Google rankar er sajt och er företagsprofil." },
@@ -150,6 +189,9 @@ export const CITY_PAGES = [
       { q: "Hjälper ni till med Google Företagsprofil?", a: "Ja. Vi går igenom kategori, tjänster, serviceområden, bilder och uppgifter och visar hur ni samlar omdömen från riktiga kunder." },
       { q: "Kan ni garantera en förstaplats i Göteborg?", a: "Nej, det kan ingen ärligt lova. Vi lovar ett tydligt arbetssätt och rapporter som visar vad som har gjorts och vad det har gett." },
       { q: "Kan vi börja med bara en analys?", a: "Ja. SEO-analysen kan köpas separat, och den gratis SEO-checken kostar ingenting." },
+      { q: "Behöver vi en egen sida för varje ort runt Göteborg?", a: "Nej. Börja med en stark sida per tjänst. Egna ortssidor lönar sig bara där ni har riktiga uppdrag och kunder, till exempel i Mölndal eller Kungsbacka." },
+      { q: "Vad behöver ni från oss för att komma igång?", a: "Tillgång till sajten, Search Console, Google Analytics och er Google Företagsprofil, och en lista över era tjänster och de orter där ni tar uppdrag." },
+      { q: "Fungerar SEO för företag som säljer till andra företag i Göteborg?", a: "Ja. Sökorden har ofta färre sökningar, men varje förfrågan kan vara värd mycket. Vi väljer sökord efter vad en ny kund är värd för er, inte bara efter antal sökningar." },
     ],
   },
   {
@@ -228,6 +270,36 @@ export const CITY_PAGES = [
         ],
       },
       {
+        h2: "Vilka delar av Stockholm söker era kunder i?",
+        body: [
+          "Stockholms län har 26 kommuner, och i Stockholms stad söker många med stadsdelen i stället för staden. Den som bor i Bromma skriver ofta ”bromma” i sökrutan, och den som bor i Täby skriver sällan Stockholm alls. Därför tar vi reda på vilka områden som ger er förfrågningar innan vi bygger några sidor.",
+          "Det här är områden som ofta finns med i sökningar i Storstockholm:",
+        ],
+        bullets: [
+          "Innerstaden: Södermalm, Kungsholmen, Vasastan, Östermalm och Norrmalm.",
+          "Västerort och söderort: Bromma, Vällingby, Hägersten, Älvsjö och Farsta.",
+          "Kommuner norr om staden: Solna, Sundbyberg, Danderyd, Täby, Sollentuna och Järfälla.",
+          "Kommuner öster och söder om staden: Nacka, Lidingö, Huddinge, Haninge och Södertälje.",
+        ],
+        after: [
+          "Vi bygger bara egna sidor för områden där ni har riktiga uppdrag, kunder eller referenser att visa. En sida som bara byter ut namnet på stadsdelen hjälper varken Google eller kunden.",
+        ],
+      },
+      {
+        h2: "Hur kan ett litet företag konkurrera på Google i Stockholm?",
+        body: [
+          "De bredaste sökorden i Stockholm, som bara tjänst och stad, är ofta upptagna av stora företag och byråer med många länkar. Ett litet företag vinner oftare på att vara bäst för en smalare sökning.",
+          "Det gör vi i praktiken så här:",
+        ],
+        ordered: true,
+        bullets: [
+          "Vi väljer sökord med en tydlig tjänst och ett avgränsat område, som ”badrumsrenovering bromma” i stället för bara ”badrum stockholm”.",
+          "Vi skriver sidor som svarar bättre på kundens frågor än det som rankar i dag, med pris, arbetssätt och exempel.",
+          "Vi ser till att Google Företagsprofilen är komplett, eftersom kartan ofta syns före de vanliga resultaten.",
+          "Vi skaffar omnämnanden från lokala kataloger, branschorganisationer och samarbetspartners i stället för att köpa länkar.",
+        ],
+      },
+      {
         h2: "Vilka företag i Stockholm hjälper vi?",
         body: [
           "Vi arbetar främst med småföretag: tjänsteföretag som hantverkare, konsulter, kliniker och salonger, lokala butiker och webbutiker som säljer i hela Sverige.",
@@ -293,6 +365,16 @@ export const CITY_PAGES = [
         ],
         after: ["Har ni kunder i västra Sverige också? Läs om vår [SEO-byrå i Göteborg](/seo-byra-goteborg)."],
       },
+      {
+        h2: "Arbetar ni även i andra städer?",
+        body: ["Ja. Vi hjälper företag i hela Sverige och har egna sidor för de städer där efterfrågan är störst:"],
+        bullets: [
+          "[SEO-byrå i Göteborg](/seo-byra-goteborg) för företag i Göteborgsregionen.",
+          "[Webbyrå i Göteborg](/webbyra-goteborg) om ni behöver en ny hemsida som är byggd för att synas.",
+          "[SEO för hela Sverige](/tjanster/seo) om era kunder inte finns på en enda ort.",
+          "[Gratis SEO-check](/tjanster/seo-analys) om ni först vill se var sajten står i dag.",
+        ],
+      },
     ],
     faq: [
       { q: "Har ni kontor i Stockholm?", a: "Nej. Vi arbetar på distans och har möten via video. Det påverkar inte hur ert företag syns i Stockholm, eftersom Google rankar er sajt och er företagsprofil." },
@@ -301,6 +383,9 @@ export const CITY_PAGES = [
       { q: "Hjälper ni till med Google Företagsprofil?", a: "Ja. Vi går igenom kategori, tjänster, serviceområden, bilder och uppgifter och visar hur ni samlar omdömen från riktiga kunder." },
       { q: "Kan ni garantera en förstaplats i Stockholm?", a: "Nej, det kan ingen ärligt lova. Vi lovar ett tydligt arbetssätt och rapporter som visar vad som har gjorts och vad det har gett." },
       { q: "Kan vi börja med bara en analys?", a: "Ja. SEO-analysen kan köpas separat, och den gratis SEO-checken kostar ingenting." },
+      { q: "Är det svårare att synas på Google i Stockholm?", a: "Ofta ja, eftersom fler företag konkurrerar om samma sökningar. Därför börjar vi med smalare sökord, som en tydlig tjänst i en viss stadsdel eller kommun." },
+      { q: "Vad behöver ni från oss för att komma igång?", a: "Tillgång till sajten, Search Console, Google Analytics och er Google Företagsprofil, och en lista över era tjänster och de områden där ni tar uppdrag." },
+      { q: "Behöver vi en egen sida för varje stadsdel?", a: "Nej. Börja med en stark sida per tjänst. Egna sidor för stadsdelar och kommuner lönar sig bara där ni har riktiga uppdrag och kunder att visa." },
     ],
   },
   {
@@ -365,6 +450,13 @@ export const CITY_PAGES = [
         ],
       },
       {
+        h2: "Vilka företag i Göteborg bygger vi hemsidor för?",
+        body: [
+          "Vi bygger främst för småföretag: hantverkare, konsulter, kliniker, salonger, lokala butiker och webbutiker som säljer i hela Sverige. Många har en äldre sajt som är långsam, svår att uppdatera eller inte syns på Google.",
+          "Göteborg har många företag som säljer till andra företag, inom till exempel industri, logistik och tjänster. För dem är hemsidan ofta det första en ny kund ser, och den behöver visa erfarenhet, referenser och en tydlig väg till kontakt.",
+        ],
+      },
+      {
         h2: "Vad ingår när vi bygger er hemsida?",
         body: ["Varje hemsida som vi bygger har samma grund:"],
         bullets: [
@@ -374,6 +466,25 @@ export const CITY_PAGES = [
           "Tydliga kontaktvägar: formulär, telefon och knappar på varje sida.",
           "Cookiebanner och integritetspolicy enligt GDPR.",
           "En genomgång av hur ni uppdaterar sajten själva.",
+        ],
+      },
+      {
+        h2: "Vad ska en hemsida för ett företag i Göteborg innehålla?",
+        body: ["Utöver grunden ovan finns det några saker som gör stor skillnad för ett företag som vill få kunder i Göteborgsregionen:"],
+        bullets: [
+          "En tydlig rad högst upp om vad ni gör och var, till exempel ”Elektriker i Göteborg, Mölndal och Partille”.",
+          "Kontaktuppgifter som stämmer med er Google Företagsprofil: namn, adress, telefon och öppettider.",
+          "En sida per tjänst, så att varje sida kan svara på en sak och synas för rätt sökning.",
+          "Egna sidor för orter där ni har riktiga uppdrag att visa, som Hisingen, Kungsbacka eller Kungälv.",
+          "Bilder från era egna jobb och omdömen från riktiga kunder, i stället för bildbanksbilder.",
+          "Strukturerad data som berättar för Google vilket område ni arbetar i.",
+        ],
+      },
+      {
+        h2: "Hur snabb behöver en hemsida vara?",
+        body: [
+          "Google mäter hur snabbt och stabilt en sida laddar med måtten Core Web Vitals. Riktvärdena är att det största innehållet ska visas inom 2,5 sekunder, att sidan ska svara på ett klick inom 200 millisekunder och att innehållet inte ska hoppa runt medan sidan laddar.",
+          "Vi bygger med komprimerade bilder, lite kod och snabb hosting, och testar varje sida i PageSpeed innan lansering. En snabb sajt ger bättre förutsättningar på Google, och färre besökare lämnar innan de har sett vad ni erbjuder.",
         ],
       },
       {
@@ -412,6 +523,19 @@ export const CITY_PAGES = [
         ],
       },
       {
+        h2: "Vad händer efter att hemsidan har lanserats?",
+        body: [
+          "En hemsida är inte färdig den dag den publiceras. Vi kontrollerar att Google kan hitta och läsa alla sidor, skickar in sitemap i Search Console och följer upp de första veckorna så att inget har gått förlorat vid en flytt.",
+          "Efter lanseringen kan ni välja hur mycket hjälp ni vill ha:",
+        ],
+        bullets: [
+          "Ni uppdaterar sajten själva, och hör av er när ni behöver hjälp med något större.",
+          "Vi sköter uppdateringar av plattform, tillägg och säkerhetskopior löpande.",
+          "Vi fortsätter med [SEO i Göteborg](/seo-byra-goteborg) så att sajten växer i sökresultaten.",
+        ],
+        after: ["Vad som ingår och vad det kostar står i offerten, så att ni vet det innan projektet börjar."],
+      },
+      {
         h2: "Måste webbyrån finnas i Göteborg?",
         body: [
           "Nej. En hemsida byggs och lanseras på nätet, och möten fungerar lika bra via video. Det viktiga är att byrån förstår er verksamhet och era kunder.",
@@ -431,6 +555,15 @@ export const CITY_PAGES = [
         ],
         after: ["Se exempel på vårt arbete under [referenser](/referenser)."],
       },
+      {
+        h2: "Arbetar ni även i andra städer?",
+        body: ["Ja. Vi bygger hemsidor och arbetar med SEO för företag i hela Sverige:"],
+        bullets: [
+          "[Hemsida för företag](/tjanster/webbdesign) om ni vill läsa mer om hur vi bygger, oavsett ort.",
+          "[SEO-byrå i Göteborg](/seo-byra-goteborg) om ni redan har en sajt och vill synas bättre.",
+          "[SEO-byrå i Stockholm](/seo-byra-stockholm) för företag i Storstockholm.",
+        ],
+      },
     ],
     faq: [
       { q: "Har ni kontor i Göteborg?", a: "Nej. Vi arbetar på distans och har möten via video, med samma kontaktperson genom hela projektet." },
@@ -439,6 +572,9 @@ export const CITY_PAGES = [
       { q: "Kan ni ta över eller flytta vår befintliga sajt?", a: "Ja. Vi flyttar innehållet och sätter upp omdirigeringar från de gamla adresserna, så att ni behåller den trafik ni har." },
       { q: "Vem äger hemsidan när den är klar?", a: "Det gör ni: sajten, domänen och allt innehåll." },
       { q: "Kan ni skriva texterna?", a: "Ja. Vi skriver texter som är anpassade både för era kunder och för Google, och ni godkänner allt innan publicering." },
+      { q: "Kan ni bygga en webbutik för ett företag i Göteborg?", a: "Ja. Vi bygger webbutiker i Shopify och WooCommerce, med betalning, frakt och produktsidor som är optimerade för Google." },
+      { q: "Ingår SEO när ni bygger hemsidan?", a: "Ja. Teknisk SEO, sidstruktur, titlar, metabeskrivningar, sitemap och strukturerad data ingår från början. Löpande SEO efter lansering är ett eget upplägg." },
+      { q: "Kan vi uppdatera hemsidan själva?", a: "Ja. Ni får en genomgång av hur ni ändrar texter, bilder och sidor, och vi finns kvar om ni behöver hjälp." },
     ],
   },
 ];
