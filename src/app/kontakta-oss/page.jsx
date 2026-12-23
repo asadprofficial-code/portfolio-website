@@ -4,7 +4,7 @@ import SectionHead from "@/components/sections/SectionHead";
 import { SITE } from "@/lib/site";
 
 export const metadata = {
-  title: "Kontakta oss – få ett förslag och en offert",
+  title: "Kontakta oss för ett förslag och en offert",
   description: "Berätta om ert projekt så återkommer vi inom en arbetsdag med ett förslag. Vi är en webbyrå och SEO-byrå för småföretag i hela Sverige.",
   alternates: { canonical: "/kontakta-oss" },
 };
@@ -52,7 +52,7 @@ export default function KontaktaOssPage() {
           <div className="space-y-4">
             <InfoCard title="E-post"><a className="text-brand hover:underline" href={`mailto:${SITE.email}`}>{SITE.email}</a></InfoCard>
             <InfoCard title="Svarstid">{SITE.responseTime}</InfoCard>
-            <InfoCard title="Möten">Via video – Google Meet eller Teams</InfoCard>
+            <InfoCard title="Möten">Via video i Google Meet eller Teams</InfoCard>
             <InfoCard title="Var">{SITE.location}</InfoCard>
             {SITE.bookingUrl && <a className="btn-primary w-full" href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer">Boka ett videomöte</a>}
           </div>

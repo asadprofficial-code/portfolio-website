@@ -33,13 +33,13 @@ function LineIcon({ name }) {
 
 const FEATURES = [
   { t: "SEO-analys", icon: "search", d: "Se vad som stoppar sajten och vad som ska göras först." },
-  { t: "Löpande SEO", icon: "chart", d: "Sökord, teknik, texter och länkar – med rapport varje månad." },
+  { t: "Löpande SEO", icon: "chart", d: "Sökord, teknik, texter och länkar, med rapport varje månad." },
   { t: "Ny hemsida", icon: "monitor", d: "Snabb, mobilanpassad och byggd för Google från start." },
   { t: "Underhåll", icon: "wrench", d: "Uppdateringar, säkerhetskopior och ändringar när ni behöver." },
 ];
 
 const CARDS = [
-  { t: "SEO-analys", d: "Teknik, innehåll, sökord och länkar granskas – börja med en gratis SEO-check.", img: "/img/seo-dashboard.webp", href: "/tjanster/seo-analys" },
+  { t: "SEO-analys", d: "Teknik, innehåll, sökord och länkar granskas. Börja med en gratis SEO-check.", img: "/img/seo-dashboard.webp", href: "/tjanster/seo-analys" },
   { t: "Teknisk SEO", d: "Laddtid, indexering, struktur och schema som gör sajten lätt för Google att förstå.", img: "/img/web-dev-workspace.webp", href: "/tjanster/seo#teknisk-seo-det-har-ingar" },
   { t: "Lokal SEO", d: "Google Företagsprofil, omdömen och sidor för området där era kunder finns.", img: "/img/about-hero.webp", href: "/tjanster/seo#lokal-seo-och-google-foretagsprofil" },
   { t: "Hemsida för företag", d: "En tydlig sajt som visar vad ni gör och gör det enkelt att ta kontakt.", img: "/img/homepage-hero.webp", href: "/tjanster/webbdesign" },
@@ -72,7 +72,7 @@ const HOME_SECTIONS = [
   {
     h2: "Varför behöver ett småföretag synas på Google?",
     body: [
-      "När någon behöver en tjänst börjar de flesta med en sökning. Företagen som syns överst får klicken – resten blir aldrig ens jämförda. En hemsida som inte rankar fungerar som ett visitkort i en låda.",
+      "När någon behöver en tjänst börjar de flesta med en sökning. Företagen som syns överst får klicken, och resten blir aldrig ens jämförda. En hemsida som inte rankar fungerar som ett visitkort i en låda.",
       "Med SEO kommer besökarna utan att ni betalar per klick. Det tar längre tid än annonser, men effekten finns kvar så länge sidorna håller måttet.",
     ],
   },
@@ -91,16 +91,16 @@ const HOME_SECTIONS = [
   {
     h2: "Vad kostar SEO och en ny hemsida?",
     body: [
-      "Priset beror på hur stor sajten är, vilka funktioner som behövs och hur hård konkurrensen är i er bransch. På den svenska marknaden brukar löpande SEO landa kring 3 000–15 000 kr per månad, medan en hemsida byggd av en byrå ofta hamnar i spannet 25 000–350 000 kr.",
+      "Priset beror på hur stor sajten är, vilka funktioner som behövs och hur hård konkurrensen är i er bransch. På den svenska marknaden brukar löpande SEO landa kring 3 000 till 15 000 kr per månad, medan en hemsida byggd av en byrå ofta hamnar i spannet 25 000 till 350 000 kr.",
       "Efter en kort genomgång får ni en skriftlig offert, så att ni vet kostnaden innan något arbete börjar.",
     ],
   },
   {
     h2: "Varför välja oss?",
     bullets: [
-      "Ni pratar direkt med dem som gör jobbet – ingen säljare emellan.",
+      "Ni pratar direkt med dem som gör jobbet, utan säljare emellan.",
       "Hemsida och SEO från samma team, utan glapp mellan leverantörer.",
-      "Inga löften om förstaplatser – bara ett tydligt arbetssätt och ärliga rapporter.",
+      "Inga löften om förstaplatser, bara ett tydligt arbetssätt och ärliga rapporter.",
       "Svar inom en arbetsdag och möten via video, var ni än finns i Sverige.",
     ],
   },
@@ -159,7 +159,7 @@ export default function HomePage() {
           <div>
             <p className="eyebrow">SEO + webb</p>
             <h2 className="h2 mt-3">Allt ni behöver för att synas, samlat på ett ställe.</h2>
-            <p className="lead mt-4">Från en ny hemsida till löpande SEO – med samma kontaktperson hela vägen.</p>
+            <p className="lead mt-4">Från en ny hemsida till löpande SEO, med samma kontaktperson hela vägen.</p>
             <Link href="/tjanster" className="mt-6 inline-block font-bold text-brand">Alla tjänster →</Link>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
@@ -206,7 +206,7 @@ export default function HomePage() {
       <section className="bg-white py-24">
         <div className="container-site">
           <p className="eyebrow">Tjänster</p>
-          <h2 className="h2 mt-3 max-w-2xl">Tjänster som täcker hela vägen till fler kunder.</h2>
+          <h3 className="h2 mt-3 max-w-2xl">Tjänster som täcker hela vägen till fler kunder</h3>
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {SERVICES.map((s) => (
               <Link key={s.slug} href={`/tjanster/${s.slug}`} className="group relative flex min-h-[340px] flex-col justify-end overflow-hidden rounded-3xl bg-ink">
@@ -227,7 +227,7 @@ export default function HomePage() {
       <section className="bg-[#f8f7fc] py-24">
         <div className="container-site">
           <p className="eyebrow">Alla tjänster</p>
-          <h2 className="h2 mt-3">Utforska alla våra tjänster.</h2>
+          <h3 className="h2 mt-3">Utforska alla våra tjänster</h3>
           <div className="mt-10 grid gap-x-10 gap-y-2 md:grid-cols-2">
             {SERVICES.map((s) =>
               s.sections.slice(1, 10).map((sec) => (
@@ -245,7 +245,7 @@ export default function HomePage() {
       <section className="bg-white py-24">
         <div className="container-site">
           <p className="eyebrow">Referenser</p>
-          <h2 className="h2 mt-3">Projekt vi har arbetat med.</h2>
+          <h2 className="h2 mt-3">Vilka projekt har vi arbetat med?</h2>
           <p className="lead mt-4 max-w-2xl">SEO för svenska företag och hemsidor och webbutiker åt kunder i flera länder.</p>
           <ProjectsFilter projects={VISIBLE_PROJECTS} />
         </div>
@@ -255,7 +255,7 @@ export default function HomePage() {
       <section className="bg-[#f8f7fc] py-24">
         <div className="container-site">
           <p className="eyebrow">Teknik</p>
-          <h2 className="h2 mt-3">Teknikerna vi bygger och mäter med.</h2>
+          <h2 className="h2 mt-3">Vilka tekniker bygger och mäter vi med?</h2>
           <TechTabs groups={TECH} />
         </div>
       </section>

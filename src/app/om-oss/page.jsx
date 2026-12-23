@@ -10,7 +10,7 @@ import SupportBand from "@/components/sections/SupportBand";
 import FaqList from "@/components/FaqList";
 
 export const metadata = {
-  title: "Om oss – SEO och webbdesign för småföretag",
+  title: "Om oss: SEO och webbdesign för småföretag",
   description: "Vi är en liten byrå som arbetar med SEO och webbdesign för småföretag i hela Sverige. Tydlig offert, direktkontakt och möten via video.",
   alternates: { canonical: "/om-oss" },
 };
@@ -26,19 +26,19 @@ const FACTS = [
 ];
 
 const TEAM = [
-  { name: "Asad Amin", role: "Grundare – webbdesign och innehåll", image: "/img/asad-amin.webp", text: "Bygger hemsidor och webbutiker och skriver texter som är anpassade för Google. Kundernas kontaktperson genom hela projektet." },
-  { name: "Aqsa", role: "Medgrundare – SEO", image: "/img/AQSA.webp", text: "Ansvarar för SEO-analyser, teknisk SEO och struktur – så att sajterna blir lätta för Google att förstå." },
+  { name: "Asad Amin", role: "Grundare, webbdesign och innehåll", image: "/img/asad-amin.webp", text: "Bygger hemsidor och webbutiker och skriver texter som är anpassade för Google. Kundernas kontaktperson genom hela projektet." },
+  { name: "Aqsa", role: "Medgrundare, SEO", image: "/img/AQSA.webp", text: "Ansvarar för SEO-analyser, teknisk SEO och struktur, så att sajterna blir lätta för Google att förstå." },
 ];
 
 const VALUES = [
   { t: "Ärlighet", d: "Vi lovar aldrig placeringar i Google. Vi lovar ett tydligt arbetssätt och visar vad som har gjorts." },
-  { t: "Tydlig offert", d: "Ni får en skriftlig offert innan vi börjar – inga överraskningar på fakturan." },
+  { t: "Tydlig offert", d: "Ni får en skriftlig offert innan vi börjar, så det blir inga överraskningar på fakturan." },
   { t: "Närhet", d: "Ni pratar direkt med dem som gör jobbet, inte via en säljare." },
 ];
 
 const FAQ = [
   { q: "Var finns ni?", a: `${SITE.location} Alla möten sker via video.` },
-  { q: "Vilka kunder arbetar ni med?", a: "Främst småföretag – tjänsteföretag, webbutiker och lokala verksamheter – i hela Sverige." },
+  { q: "Vilka kunder arbetar ni med?", a: "Främst småföretag i hela Sverige: tjänsteföretag, webbutiker och lokala verksamheter." },
   { q: "Hur snabbt svarar ni?", a: "Inom en arbetsdag, oftast med ett förslag på tid för ett kort videomöte." },
 ];
 
@@ -50,7 +50,7 @@ export default function OmOssPage() {
         crumbs={[{ href: "/", label: "Hem" }, { label: "Om oss" }]}
         title="Om oss"
         tagline="En liten byrå för SEO och webbdesign."
-        description="Vi hjälper småföretag i hela Sverige att synas på Google och få en hemsida som ger förfrågningar – med tydlig offert och direktkontakt."
+        description="Vi hjälper småföretag i hela Sverige att synas på Google och få en hemsida som ger förfrågningar, med tydlig offert och direktkontakt."
         primary={{ href: "/kontakta-oss", label: "Kontakta oss" }}
         secondary={{ href: "#fakta", label: "Fakta om oss" }}
         tall={false}
@@ -58,10 +58,10 @@ export default function OmOssPage() {
 
       <section className="bg-white py-24">
         <div className="container-site grid gap-10 lg:grid-cols-2">
-          <SectionHead eyebrow="Vilka vi är" title="Byråns arbetssätt med en frilansares närhet." />
+          <SectionHead eyebrow="Vilka vi är" title="Hur arbetar vi?" />
           <div className="prose-site">
             <p>Vi startade för att småföretag ofta hamnar mellan två stolar: stora byråer är för dyra, och billiga lösningar ger en hemsida som ingen hittar.</p>
-            <p>Hos oss får ni en tydlig process, en skriftlig offert och samma kontaktperson från första mötet till lansering – och efteråt om ni vill fortsätta med SEO.</p>
+            <p>Hos oss får ni en tydlig process, en skriftlig offert och samma kontaktperson från första mötet till lansering, och efteråt om ni vill fortsätta med SEO.</p>
           </div>
         </div>
       </section>
@@ -86,7 +86,7 @@ export default function OmOssPage() {
 
       <section className="bg-white py-24">
         <div className="container-site">
-          <SectionHead eyebrow="Vad vi gör" title="Tjänster som hjälper er växa." />
+          <SectionHead eyebrow="Vad vi gör" title="Vilka tjänster erbjuder vi?" />
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {SERVICES.map((s) => (
               <Link key={s.slug} href={`/tjanster/${s.slug}`} className="card transition-colors hover:border-brand">
@@ -103,7 +103,7 @@ export default function OmOssPage() {
 
       <section className="bg-white py-24">
         <div className="container-site">
-          <SectionHead eyebrow="Värderingar" title="Det vi tror på." />
+          <SectionHead eyebrow="Värderingar" title="Vad tror vi på?" />
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             {VALUES.map((v) => (
               <div key={v.t} className="card"><h3 className="text-lg font-bold">{v.t}</h3><p className="mt-2 text-ink-muted">{v.d}</p></div>
@@ -114,9 +114,9 @@ export default function OmOssPage() {
 
       <ImageText
         image="/img/web-dev-workspace.webp"
-        title="Varför välja oss."
+        title="Varför välja oss?"
         bullets={[
-          "Ett team för både hemsida och SEO – inga glapp mellan leverantörer.",
+          "Ett team för både hemsida och SEO, utan glapp mellan leverantörer.",
           "Offert och tidsplan skriftligt.",
           "Ni äger allt vi bygger.",
           "Rapporter på svenska som visar vad som har gjorts.",
@@ -127,7 +127,7 @@ export default function OmOssPage() {
 
       <section className="bg-white py-24">
         <div className="container-site">
-          <SectionHead eyebrow="Teamet" title="Personerna bakom arbetet." center />
+          <SectionHead eyebrow="Teamet" title="Vilka står bakom arbetet?" center />
           <div className="mx-auto mt-10 grid max-w-4xl gap-6 md:grid-cols-2">
             {TEAM.map((m) => (
               <article key={m.name} className="card text-center">
@@ -144,7 +144,7 @@ export default function OmOssPage() {
       </section>
 
       <section className="bg-white pb-20">
-        <div className="container-site mx-auto max-w-3xl"><FaqList items={FAQ} title="Har ni frågor? Vi har svar." /></div>
+        <div className="container-site mx-auto max-w-3xl"><FaqList items={FAQ} title="Vanliga frågor om oss" /></div>
       </section>
 
       <SupportBand title="Vill ni arbeta med oss?" />

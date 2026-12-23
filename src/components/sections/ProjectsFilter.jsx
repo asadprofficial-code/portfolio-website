@@ -22,7 +22,7 @@ export default function ProjectsFilter({ projects }) {
         {list.map((p) => (
           <article key={p.name} className="group overflow-hidden rounded-3xl border border-line bg-white">
             <div className="relative aspect-[16/10] bg-ink">
-              <Img src={p.image} alt={`${p.name} – ${p.type}`} fill sizes="(min-width:1024px) 360px, 100vw" className="object-cover" />
+              <Img src={p.image} alt={`${p.name}, ${p.type}`} fill sizes="(min-width:1024px) 360px, 100vw" className="object-cover" />
             </div>
             <div className="p-5">
               <p className="text-xs font-bold text-brand">{p.type}</p>

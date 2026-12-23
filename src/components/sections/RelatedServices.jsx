@@ -7,7 +7,7 @@ export default function RelatedServices({ current, title = "Fler tjänster" }) {
   return (
     <section className="bg-white py-20">
       <div className="container-site">
-        <h2 className="h2">{title}</h2>
+        <h3 className="h2">{title}</h3>
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {others.map((s) => (
             <Link key={s.slug} href={`/tjanster/${s.slug}`} className="card transition-colors hover:border-brand">

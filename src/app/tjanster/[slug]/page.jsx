@@ -94,7 +94,7 @@ export default async function ServicePage({ params }) {
       <ImageText image={s.whyImage} title={s.whyTitle} bullets={s.why} muted />
       <Steps id="sa-fungerar-det" title={s.stepsTitle} steps={s.steps} />
       {s.alts.map((a, i) => (
-        <ImageText key={a.title} image={a.image} title={a.title} body={a.body} reverse={a.reverse}
+        <ImageText key={a.title} level="h3" image={a.image} title={a.title} body={a.body} reverse={a.reverse}
           cta={{ href: "/kontakta-oss", label: "Få ett förslag" }} muted={i % 2 === 1} />
       ))}
       <CenteredText title={s.centeredTitle} body={s.centeredBody} />

@@ -3,7 +3,7 @@ import { VISIBLE_PROJECTS } from "@/data/projects";
 import CtaBand from "@/components/CtaBand";
 
 export const metadata = {
-  title: "Referenser – hemsidor, webbutiker och SEO",
+  title: "Referenser: hemsidor, webbutiker och SEO",
   description: "Se projekt vi har arbetat med: SEO för svenska företag som Techknight, Nytt Tak, Bilping och Rut Assistans samt hemsidor och webbutiker.",
   alternates: { canonical: "/referenser" },
 };
@@ -20,7 +20,7 @@ export default function ReferenserPage() {
         {VISIBLE_PROJECTS.map((p) => (
           <article key={p.name} className="card !p-0 overflow-hidden">
             <div className="relative aspect-[4/3]">
-              <Image src={p.image} alt={`${p.name} – ${p.type}`} fill sizes="(min-width:1024px) 360px, 100vw" className="object-cover" />
+              <Image src={p.image} alt={`${p.name}, ${p.type}`} fill sizes="(min-width:1024px) 360px, 100vw" className="object-cover" />
             </div>
             <div className="p-5">
               <p className="text-xs font-semibold text-brand">{p.type}</p>

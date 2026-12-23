@@ -104,7 +104,7 @@ export default function ContactForm({ defaultService = "" }) {
       const failed = !res.ok || data.success === "false" || data.success === false;
       if (failed) {
         if (/activat/i.test(data.message || "")) {
-          throw new Error("Formuläret väntar på aktivering. Mejla oss direkt så länge – vi svarar inom en arbetsdag.");
+          throw new Error("Formuläret väntar på aktivering. Mejla oss direkt så länge, vi svarar inom en arbetsdag.");
         }
         throw new Error(data.error || data.message || "Något gick fel. Försök igen eller mejla oss.");
       }
