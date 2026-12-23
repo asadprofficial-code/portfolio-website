@@ -1,5 +1,5 @@
-:HL["/portfolio-website/_next/static/chunks/0qnei9jiyo9hb.css","style"]
+:HL["/portfolio-website/_next/static/chunks/0qhu5qjvaf-zx.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"seo-byra-stockholm","h":96,"c":"$Q2"}]]
-0:{"b":"qKQhBgUDg1QN6rQ4Dzqx5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"YyTTxzSg0_3B31l9szSUi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
