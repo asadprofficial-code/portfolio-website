@@ -2,6 +2,7 @@ import { SERVICES } from "@/data/services";
 import { CITY_PAGES } from "@/data/cities";
 import { GUIDES } from "@/data/guides";
 import { EN_PAGES } from "@/data/en";
+import { EN_GUIDES } from "@/data/enGuides";
 import { hreflangFor } from "@/lib/i18n";
 import { absoluteUrl } from "@/lib/site";
 
@@ -23,7 +24,7 @@ export default function sitemap() {
     { path: "/integritetspolicy", priority: 0.2 },
   ];
   const sv = routes.map((r) => ({ url: absoluteUrl(r.path), lastModified: now, changeFrequency: "monthly", priority: r.priority }));
-  const en = EN_PAGES.map((p) => ({
+  const en = [...EN_PAGES, ...EN_GUIDES].map((p) => ({
     url: absoluteUrl(p.path), lastModified: now, changeFrequency: "monthly", priority: 0.8,
     alternates: { languages: hreflangFor(p.path) },
   }));

@@ -2,6 +2,227 @@
 // UK English (optimisation, GBP) for /en-gb/, Canadian English (optimization, colour, CAD) for /en-ca/.
 export const EN_PAGES = [
   {
+    path: "/en-gb",
+    hreflang: "en-GB",
+    ogLocale: "en_GB",
+    country: "United Kingdom",
+    serviceType: "Shopify SEO",
+    metaTitle: "Shopify SEO Agency for UK Online Shops",
+    metaDescription:
+      "Shopify SEO agency for UK online shops: audits, technical SEO, collection pages, migrations and content. UK English, quotes in GBP, monthly reports.",
+    h1: "Shopify SEO Agency for UK Brands",
+    tagline: "Full Shopify SEO for UK shops: technical, content and growth, handled by people who know the platform.",
+    intro:
+      "We are a small Shopify SEO agency working with UK online shops. We take care of the whole job: the technical set up of your store, the pages that should rank, migrations, content and reporting, so that more of your sales come from Google instead of paid ads.",
+    heroImage: "/img/shopify-dashboard.webp",
+    ctaLabel: "Get a free Shopify SEO check",
+    bullets: [
+      "Shopify SEO audits with a clear, prioritised plan.",
+      "Technical SEO for themes, apps, URLs and structured data.",
+      "Collection, product and blog content written for UK shoppers.",
+      "Safe migrations to Shopify from WooCommerce, Magento or another platform.",
+      "Monthly reporting on organic clicks, rankings and revenue.",
+    ],
+    sections: [
+      {
+        h2: "What does a Shopify SEO agency do?",
+        body: [
+          "A Shopify SEO agency grows the sales your shop gets from Google's organic results. In practice that means fixing what stops Google from crawling and ranking your store, building collection and product pages around what UK shoppers search for, and earning mentions from other websites so that Google trusts your brand.",
+          "The difference from a general SEO agency is focus. We only work on online shops, and most of them run on Shopify, so we know which theme settings, apps and URL patterns cause trouble and how to fix them without breaking the shop.",
+        ],
+      },
+      {
+        h2: "Which Shopify SEO services do we offer?",
+        table: {
+          head: ["Service", "What it covers", "Best for"],
+          rows: [
+            ["Shopify SEO audit", "Indexing, speed, duplicate URLs, structured data, content gaps", "Shops that want a clear plan first"],
+            ["Monthly Shopify SEO", "Fixes, new collection pages, content, links and reports", "Shops that want steady organic growth"],
+            ["Shopify migration SEO", "URL mapping, redirects and checks before and after launch", "Shops moving to Shopify"],
+            ["Shopify SEO consulting", "Hands-on advice for your team or developer", "Brands with in-house staff"],
+          ],
+        },
+        body: ["You can start with one service and add more later:"],
+        after: ["If you would rather work directly with one specialist on audits and advice, see our [Shopify SEO expert service](/en-gb/shopify-seo-expert)."],
+      },
+      {
+        h2: "How do we grow organic sales for a Shopify shop?",
+        ordered: true,
+        body: ["Every plan follows the same order, because the early steps make the later ones work:"],
+        bullets: [
+          "Fix the technical base: indexing, canonical URLs, speed and structured data.",
+          "Build the collection structure around real UK search demand.",
+          "Improve product pages with your own descriptions, delivery details and reviews.",
+          "Publish buying guides that answer questions and link to collections.",
+          "Earn links and mentions from UK publications, suppliers and partners.",
+          "Measure, report and adjust every month.",
+        ],
+      },
+      {
+        h2: "How do we handle a migration to Shopify without losing rankings?",
+        body: [
+          "Most ranking losses after a move to Shopify come from missing redirects. Shopify's URLs use fixed prefixes such as /products/ and /collections/, so nearly every old address changes.",
+          "Before launch we list every URL that gets traffic or links, map each one to its new Shopify address and set up 301 redirects. After launch we check Google Search Console every week until the new pages have taken over.",
+        ],
+      },
+      {
+        h2: "What makes a Shopify shop rank in the UK?",
+        bullets: [
+          "UK English on every page: optimisation, colour, jumper rather than sweater, where it matters.",
+          "Prices shown in GBP including VAT, as UK customers expect.",
+          "Clear UK delivery options, costs and returns on product and policy pages.",
+          "Product feeds in Google Merchant Center, so products can show in free listings.",
+          "Reviews and mentions from UK customers and websites.",
+        ],
+        body: ["Google shows UK searchers shops that look and work like UK shops. These signals help:"],
+      },
+      {
+        h2: "How much does a Shopify SEO agency cost in the UK?",
+        body: [
+          "The cost depends on the size of your catalogue, how much technical work your theme and apps need and how competitive your products are. Most clients start with a fixed price audit and then move to a monthly plan.",
+          "After a short call you get a written quote in GBP with exactly what is included. There are no long contracts, and you never pay for work you have not approved.",
+        ],
+      },
+      {
+        h2: "How do you choose the right Shopify SEO agency?",
+        ordered: true,
+        body: ["Ask any agency these questions before you sign:"],
+        bullets: [
+          "Can you show Shopify shops you have worked on and what changed?",
+          "Who will actually do the work, and how often will we speak?",
+          "What happens in the first three months, step by step?",
+          "Will we own all accounts, content and data?",
+          "How do you build links, and do you buy them?",
+        ],
+        after: ["Be careful with any agency that guarantees first place on Google or sells link packages instead of a plan for your shop."],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "A short video call about your shop, your products and your goals.",
+      "A Shopify SEO audit and a written quote in GBP.",
+      "Work starts with the changes that bring the biggest gains, with a report every month.",
+    ],
+    faq: [
+      { q: "What is a Shopify SEO agency?", a: "An agency that specialises in getting Shopify shops to rank on Google, covering technical SEO, collection and product pages, content, links and reporting." },
+      { q: "Do you work with UK Shopify shops?", a: "Yes. We write in UK English, quote in GBP and optimise for searches in the United Kingdom." },
+      { q: "How much does Shopify SEO cost in the UK?", a: "It depends on the size of the shop and the work needed. You get a written quote in GBP after a short call, usually starting with a fixed price audit." },
+      { q: "Can you help us move to Shopify without losing traffic?", a: "Yes. We map every old URL to its new address, set up 301 redirects and monitor Google Search Console after launch." },
+      { q: "Do you work with Shopify Plus?", a: "Yes. Shopify Plus shops have the same SEO basics, plus extra options for international stores and checkout that we take into account." },
+      { q: "How long does Shopify SEO take?", a: "Technical fixes can show within weeks. New collection pages and content usually take a few months to reach their position." },
+      { q: "Do you buy links?", a: "No. We earn links and mentions through content, partners and UK websites, which is safer for your shop." },
+      { q: "Can you guarantee first place on Google?", a: "No one can honestly promise that. We promise clear work, honest reporting and changes based on data." },
+    ],
+    contactTitle: "Get a free Shopify SEO check",
+    contactLead: "Email us your shop URL and the collections you most want to rank. We will reply within one working day with the most important fixes. It is free and there is no commitment.",
+    mailSubject: "Free Shopify SEO check (UK agency)",
+  },
+  {
+    path: "/en-us",
+    hreflang: "en-US",
+    ogLocale: "en_US",
+    country: "United States",
+    serviceType: "Shopify SEO",
+    metaTitle: "Shopify SEO Agency for US Online Stores",
+    metaDescription:
+      "Shopify SEO agency and company for US online stores: technical SEO, collection pages, content and migrations. Quotes in USD and monthly reporting.",
+    h1: "Shopify SEO Agency for US Online Stores",
+    tagline: "A focused Shopify SEO company for American stores that want more revenue from organic search.",
+    intro:
+      "We help US online stores on Shopify grow their organic traffic and sales. We fix technical issues, build collection and product pages around what American shoppers search for, plan safe migrations and report every month, so you always know what changed and why.",
+    heroImage: "/img/ecommerce-dashboard.webp",
+    ctaLabel: "Get a free Shopify SEO check",
+    bullets: [
+      "A Shopify SEO audit that ranks every fix by impact.",
+      "Technical SEO for themes, apps, duplicate URLs and product schema.",
+      "Collection and product pages built around US search demand.",
+      "Content that answers buyer questions and links to your collections.",
+      "Monthly reports on organic clicks, rankings and revenue in USD.",
+    ],
+    sections: [
+      {
+        h2: "Why work with a Shopify SEO company?",
+        body: [
+          "The US is the largest and most competitive Shopify market. Search results for many products are crowded with marketplaces, big retailers and review sites, so a store needs more than a well-designed theme to compete.",
+          "A Shopify SEO company knows where the platform holds stores back: fixed URL prefixes, duplicate product paths, variant parameters, heavy apps and incomplete structured data. Fixing these gives your content and links a fair chance to rank.",
+        ],
+      },
+      {
+        h2: "What does our Shopify SEO service include?",
+        ordered: true,
+        body: ["Every engagement is built from the same parts, weighted to what your store needs:"],
+        bullets: [
+          "Audit: indexing, crawl budget, Core Web Vitals, duplicate URLs and app scripts.",
+          "Keyword research: what US shoppers search for, by collection and product.",
+          "Technical SEO: canonical tags, redirects, robots.txt.liquid and structured data.",
+          "On-page work: collection introductions, product descriptions, titles and internal links.",
+          "Content: buying guides and comparison pages that send shoppers to collections.",
+          "Reporting: organic revenue, rankings and next steps every month.",
+        ],
+      },
+      {
+        h2: "How do you compete with Amazon and big retailers on Google?",
+        body: [
+          "You rarely beat Amazon on broad product terms. You can win on the searches where a specialist store is more useful: specific product types, materials, use cases, sizes and comparisons.",
+          "We look for those gaps in the search results, build collection pages that answer them better than a marketplace listing can, and support them with guides and reviews. That is where most growing Shopify stores find their first big organic wins.",
+        ],
+      },
+      {
+        h2: "What helps a Shopify store rank in the United States?",
+        body: ["These US signals make your store more relevant to American shoppers and to Google:"],
+        bullets: [
+          "US English spelling and wording, such as optimize and color.",
+          "Prices in USD, with sales tax handled clearly at checkout.",
+          "Shipping times and costs for US addresses, including free shipping thresholds if you offer them.",
+          "Shopify Markets set up correctly if you also sell to Canada or other countries.",
+          "Product data in Google Merchant Center for free listings on Google Shopping.",
+          "A clear privacy policy that covers state privacy laws where they apply to you.",
+        ],
+      },
+      {
+        h2: "Can you move our store to Shopify without losing traffic?",
+        body: [
+          "Yes, if the move is planned. Shopify changes almost every URL, so we list every page that gets traffic or backlinks, map each one to its new address and set up 301 redirects before launch.",
+          "After launch we track Google Search Console weekly, fix any missed redirects and confirm that rankings carry over.",
+        ],
+      },
+      {
+        h2: "How much does a Shopify SEO agency cost in the US?",
+        body: [
+          "Pricing depends on catalog size, the technical work your theme and apps need, and how competitive your niche is. Most stores start with a fixed-fee audit and continue with a monthly plan.",
+          "After a short call you get a written quote in USD with exactly what is included. There is no long contract, and you only pay for work you have approved.",
+        ],
+      },
+      {
+        h2: "How long does Shopify SEO take to show results?",
+        body: [
+          "Technical fixes can show results within a few weeks, once Google recrawls your pages. New collection pages and content usually take a few months, and longer in very competitive categories.",
+          "You can follow progress yourself in Google Search Console and Google Analytics from day one, and every monthly report explains what changed and what comes next.",
+        ],
+        after: ["Selling in the UK too? See our [Shopify SEO agency for UK shops](/en-gb). For a step-by-step list you can work through yourself, read our [Shopify SEO checklist](/en/guides/shopify-seo-checklist)."],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "A 30 minute video call about your store, your products and your goals.",
+      "A Shopify SEO audit and a written quote in USD.",
+      "We start with the highest impact fixes and report every month.",
+    ],
+    faq: [
+      { q: "What does a Shopify SEO agency do?", a: "It improves how a Shopify store ranks on Google through technical fixes, keyword research, collection and product optimization, content and links." },
+      { q: "Do you work with US Shopify stores?", a: "Yes. We write in US English, quote in USD and optimize for searches in the United States." },
+      { q: "How much does Shopify SEO cost?", a: "It depends on the store and the work needed. You get a written quote in USD after a short call, usually starting with a fixed-fee audit." },
+      { q: "Is Shopify good for SEO?", a: "Yes. Shopify handles hosting, sitemaps and many basics well. Most issues come from themes, apps, duplicate URLs and thin collection pages, and they can be fixed." },
+      { q: "Can a small Shopify store compete with Amazon?", a: "Not on every keyword, but often on specific product types, use cases and comparisons where a specialist store is more helpful than a marketplace." },
+      { q: "Do you help with Shopify migrations?", a: "Yes. We map old URLs, set up 301 redirects and monitor rankings after launch." },
+      { q: "How long before we see results?", a: "Technical fixes can show within weeks. Content and collection improvements usually take a few months." },
+      { q: "Can you guarantee first place on Google?", a: "No one can honestly promise that. We promise clear work, honest reporting and decisions based on data." },
+    ],
+    contactTitle: "Get a free Shopify SEO check",
+    contactLead: "Email us your store URL and the collections you most want to rank. We will reply within one working day with the most important fixes. It is free and there is no commitment.",
+    mailSubject: "Free Shopify SEO check (US)",
+  },
+  {
     path: "/en-gb/shopify-seo-expert",
     hreflang: "en-GB",
     ogLocale: "en_GB",
@@ -107,7 +328,7 @@ export const EN_PAGES = [
         h2: "How do we work with UK clients?",
         body: [
           "We work remotely with video calls and written updates, and reply within one working day. You keep ownership of your Shopify store, your Google accounts and all data. We only ask for the access the work needs, and we handle any customer data in line with UK GDPR.",
-          "Selling in Sweden as well? We also run a [Swedish e-commerce service](/tjanster/e-handel).",
+          "Need a team for ongoing work, content and migrations? See our [Shopify SEO agency for UK shops](/en-gb). Selling in Sweden as well? We also run a [Swedish e-commerce service](/tjanster/e-handel).",
         ],
       },
     ],

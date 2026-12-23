@@ -32,7 +32,7 @@ for f in "${!OLD[@]}"; do
   printf '<!DOCTYPE html><html lang="sv"><head><meta charset="utf-8"><title>Flyttad</title><link rel="canonical" href="%s"><meta http-equiv="refresh" content="0; url=%s"></head><body><a href="%s">Sidan har flyttat</a></body></html>\n' "$to" "$to" "$to" > "$ROOT/out/$f"
 done
 # Rätt lang-attribut i den statiska HTML:en för de engelska mapparna
-for pair in "en-gb:en-GB" "en-ca:en-CA"; do
+for pair in "en-gb:en-GB" "en-us:en-US" "en-ca:en-CA" "en:en"; do
   dir="${pair%%:*}"; lang="${pair##*:}"
   [ -d "$ROOT/out/$dir" ] && find "$ROOT/out/$dir" -name '*.html' -exec sed -i "s/<html lang=\"sv\"/<html lang=\"$lang\"/" {} +
 done
