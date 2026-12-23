@@ -10,6 +10,7 @@ export const GUIDES = [
     tagline: "En guide för företagare som vill förstå hur man syns på Google, och vad som faktiskt gör skillnad.",
     published: "2026-12-23",
     heroImage: "/img/seo-dashboard.webp",
+    ctaTitle: "Vill ni ha hjälp med SEO?",
     answer:
       "Sökmotoroptimering, eller SEO, är arbetet med att få en webbplats att synas högre i Googles vanliga sökresultat utan att betala för annonser. Det handlar om tre saker: att Google kan läsa sajten, att sidorna svarar bättre på sökningen än konkurrenternas, och att andra webbplatser litar på er.",
     sections: [
@@ -113,6 +114,7 @@ export const GUIDES = [
           "AI-tjänster hämtar sina svar från webbsidor som redan rankar och som är lätta att citera. Samma grund som för vanlig SEO gäller därför: sidor som Google kan läsa och som svarar tydligt på frågan.",
           "Det hjälper att börja varje avsnitt med ett kort, direkt svar, att använda frågor som rubriker och att skriva fakta som går att kontrollera, som priser, tider och steg.",
         ],
+        after: ["Stöter du på ord du inte känner igen? Se vår [SEO-ordlista](/ordlista)."],
       },
     ],
     faq: [
@@ -123,6 +125,119 @@ export const GUIDES = [
       { q: "Vilka verktyg behövs för SEO?", a: "Google Search Console och PageSpeed Insights är gratis och räcker långt. Betalverktyg som Semrush och Ahrefs hjälper med sökord och konkurrenter." },
       { q: "Är SEO bättre än Google Ads?", a: "De fyller olika behov. Annonser ger besök direkt, medan SEO bygger synlighet som håller över tid utan kostnad per klick." },
       { q: "Behöver ett litet företag SEO?", a: "Ja, om kunderna söker på Google efter det ni säljer. Ett litet företag vinner ofta på smala sökord, som en tjänst på en viss ort." },
+    ],
+  },
+  {
+    slug: "bygga-hemsida-foretag",
+    name: "Bygga hemsida för företag",
+    metaTitle: "Bygga hemsida för företag: guide steg för steg",
+    metaDescription:
+      "Så bygger du en hemsida för ditt företag: vad du behöver, hemsidebyggare, WordPress eller webbyrå, vilka sidor som behövs och hur sajten syns på Google.",
+    h1: "Hur bygger man en hemsida för sitt företag?",
+    tagline: "En guide för företagare som ska bygga sin första hemsida eller göra om den gamla.",
+    published: "2026-12-23",
+    heroImage: "/img/web-dev-workspace.webp",
+    ctaTitle: "Vill ni ha hjälp att bygga hemsidan?",
+    answer:
+      "För att bygga en hemsida för ett företag behöver du ett domännamn, ett verktyg att bygga i och innehåll: texter om vad ni gör, bilder och kontaktuppgifter. Du kan bygga själv i en hemsidebyggare eller WordPress, eller anlita en webbyrå. Det viktigaste är att sajten visar vad ni erbjuder, fungerar på mobilen och är byggd så att Google kan hitta den.",
+    sections: [
+      {
+        h2: "Vad behöver du innan du bygger hemsidan?",
+        body: ["Samla det här innan du börjar, så går bygget mycket snabbare:"],
+        bullets: [
+          "Ett domännamn, helst samma som företagsnamnet och med .se om ni säljer i Sverige.",
+          "Ett tydligt mål: ska hemsidan ge samtal, bokningar, offertförfrågningar eller köp?",
+          "En lista över era tjänster eller produkter, med en kort beskrivning av var och en.",
+          "Logotyp, färger och egna bilder från verksamheten.",
+          "Kontaktuppgifter, öppettider och de orter där ni tar uppdrag.",
+          "Några exempel på hemsidor som du gillar, och varför.",
+        ],
+      },
+      {
+        h2: "Ska du använda en hemsidebyggare, WordPress eller en webbyrå?",
+        body: [
+          "En hemsidebyggare som Wix eller Webnode är snabbast att komma igång med och kostar från några hundralappar i månaden, men du är begränsad till verktygets funktioner. WordPress är gratis att använda och mycket flexibelt, men domän och webbhotell köps separat och sajten behöver uppdateras löpande.",
+          "En webbyrå tar mest betalt men gör jobbet åt dig och bygger in SEO från början. Valet beror på hur mycket tid du har, hur mycket sajten ska klara och hur viktig den är för att få kunder. Läs mer om skillnaderna på sidan om [hemsida för företag](/tjanster/webbdesign).",
+        ],
+      },
+      {
+        h2: "Hur bygger man en hemsida steg för steg?",
+        body: ["Oavsett verktyg följer bygget ungefär samma steg:"],
+        ordered: true,
+        bullets: [
+          "Registrera domänen och välj verktyg eller webbhotell.",
+          "Planera sidorna: startsida, en sida per tjänst, om oss och kontakt.",
+          "Skriv texterna, med det kunderna söker efter som rubriker.",
+          "Välj ett tema eller en design som är lätt att läsa på mobilen.",
+          "Lägg in texter, bilder och kontaktformulär.",
+          "Fyll i titel och metabeskrivning för varje sida.",
+          "Testa sajten på mobil och dator, och kontrollera att formulären fungerar.",
+          "Publicera, anslut Google Search Console och skicka in sitemap.",
+        ],
+      },
+      {
+        h2: "Vilka sidor ska en hemsida för företag ha?",
+        body: ["De flesta småföretag klarar sig långt med de här sidorna:"],
+        bullets: [
+          "Startsida som på några sekunder visar vad ni gör, för vem och var.",
+          "En egen sida för varje tjänst eller produktkategori.",
+          "Om oss, med vilka ni är och varför kunden kan lita på er.",
+          "Referenser eller exempel på tidigare jobb.",
+          "Kontakt, med formulär, telefon, adress och öppettider.",
+          "Integritetspolicy som beskriver hur ni hanterar personuppgifter.",
+        ],
+        after: ["Fler sidor kan läggas till när verksamheten växer, till exempel egna sidor för orter där ni har många uppdrag."],
+      },
+      {
+        h2: "Hur skriver man texter som både säljer och syns på Google?",
+        body: [
+          "Börja varje sida med det viktigaste: vad ni erbjuder och vad kunden ska göra härnäst. Använd samma ord som kunderna använder när de söker, till exempel ”badrumsrenovering” i stället för ”våtrumsentreprenad” om det är det folk skriver.",
+          "Skriv rubriker som svarar på frågor kunden har, som vad det kostar, hur lång tid det tar och hur det går till. Ge varje sida ett eget huvudsökord, så att två sidor inte konkurrerar om samma sökning.",
+        ],
+      },
+      {
+        h2: "Vilka regler gäller för en företagshemsida?",
+        body: ["Några regler gäller nästan alla svenska företag som har en hemsida:"],
+        bullets: [
+          "GDPR: beskriv i en integritetspolicy vilka personuppgifter ni samlar in, till exempel via kontaktformuläret, och varför.",
+          "Cookies: be om samtycke innan ni sätter cookies som inte är nödvändiga, till exempel för statistik och annonser.",
+          "Tillgänglighet: sedan juni 2025 gäller krav på tillgänglighet för många e-handlar och digitala tjänster till konsumenter. Mikroföretag som säljer tjänster är i regel undantagna, men en sajt som alla kan använda är bra för alla.",
+        ],
+      },
+      {
+        h2: "Hur får man hemsidan att synas på Google?",
+        body: [
+          "Anslut sajten till Google Search Console så att du ser om sidorna är indexerade och vilka sökningar de syns för. Se till att sajten laddar snabbt på mobilen och att varje sida har en tydlig titel och rubrik.",
+          "Har ni lokala kunder är en komplett Google Företagsprofil lika viktig som själva hemsidan. Läs mer i vår [guide till sökmotoroptimering](/guide/sokmotoroptimering).",
+        ],
+      },
+      {
+        h2: "Vad kostar det att bygga en hemsida för företag?",
+        body: [
+          "Att bygga själv i en hemsidebyggare kostar från några hundralappar i månaden. Byråbyggda hemsidor kostar ofta mellan 25 000 och 350 000 kr, beroende på antal sidor och funktioner. Till det kommer löpande kostnader för domän, webbhotell och underhåll.",
+          "Se vad som påverkar priset på vår sida om [priser för SEO och hemsidor](/priser).",
+        ],
+      },
+      {
+        h2: "Vilka misstag är vanligast när man bygger hemsida?",
+        ordered: true,
+        body: ["De här misstagen ser vi oftast när vi tar över en sajt:"],
+        bullets: [
+          "Alla tjänster på en enda sida, så att ingen av dem syns på Google.",
+          "Ingen tydlig knapp eller uppmaning om vad besökaren ska göra.",
+          "Stora bilder som gör sajten långsam på mobilen.",
+          "Gamla adresser som tas bort utan omdirigering när sajten görs om.",
+          "Domän eller konton registrerade på någon annan än företaget.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Kan man bygga en hemsida för företag själv?", a: "Ja. Med en hemsidebyggare eller WordPress kan du bygga en enkel företagssajt själv. Det tar mer tid, och SEO behöver du sätta upp själv." },
+      { q: "Vad kostar det att bygga en hemsida?", a: "Från några hundralappar i månaden med en hemsidebyggare. Byråbyggda hemsidor kostar ofta mellan 25 000 och 350 000 kr." },
+      { q: "Hur lång tid tar det att bygga en hemsida?", a: "En enkel sajt kan byggas på några dagar. En byråbyggd företagssajt tar oftast några veckor, beroende på hur snabbt texter och bilder är klara." },
+      { q: "Vilken domän ska företaget ha?", a: "Helst företagsnamnet med .se om ni säljer i Sverige. Registrera domänen i företagets namn, inte på en anställd eller byrå." },
+      { q: "Behöver en företagshemsida en integritetspolicy?", a: "Ja, om ni samlar in personuppgifter, till exempel via ett kontaktformulär. Den ska beskriva vilka uppgifter ni sparar och varför." },
+      { q: "Hur får man en ny hemsida att synas på Google?", a: "Anslut Google Search Console, skicka in sitemap, ge varje sida en tydlig titel och skriv texter med de ord kunderna söker på." },
     ],
   },
 ];

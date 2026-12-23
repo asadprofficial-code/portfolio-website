@@ -13,6 +13,8 @@ export default function sitemap() {
     ...SERVICES.map((s) => ({ path: `/tjanster/${s.slug}`, priority: 0.8 })),
     ...CITY_PAGES.map((c) => ({ path: c.path, priority: 0.7 })),
     ...GUIDES.map((g) => ({ path: `/guide/${g.slug}`, priority: 0.6 })),
+    { path: "/priser", priority: 0.6 },
+    { path: "/ordlista", priority: 0.4 },
     { path: "/referenser", priority: 0.6 },
     { path: "/om-oss", priority: 0.5 },
     { path: "/kontakta-oss", priority: 0.7 },

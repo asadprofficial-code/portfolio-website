@@ -163,7 +163,7 @@ export const SERVICES = [
             ["Engångsinsats", "En avgränsad uppgift, till exempel teknisk SEO eller en flytt av sajten", "Ni har ett specifikt problem som ska lösas"],
           ],
         },
-        after: ["Efter en kort genomgång får ni en skriftlig offert. Ni betalar aldrig för arbete ni inte har godkänt."],
+        after: ["Efter en kort genomgång får ni en skriftlig offert. Ni betalar aldrig för arbete ni inte har godkänt. Se mer om vad som påverkar priset under [priser](/priser)."],
       },
       {
         h2: "Hur lång tid tar SEO?",
@@ -514,6 +514,7 @@ export const SERVICES = [
           "Som jämförelse kostar enkla hemsidebyggare från några hundralappar i månaden, medan byråbyggda hemsidor ofta ligger mellan 25 000 och 350 000 kr.",
           "Efter första mötet får ni en skriftlig offert. Vill ni lägga till något längre fram får ni en ny offert innan vi gör det.",
         ],
+        after: ["Se vad som påverkar priset under [priser](/priser), eller läs vår [guide till att bygga hemsida för företag](/guide/bygga-hemsida-foretag) om ni funderar på att bygga själva."],
       },
       {
         h2: "Hur lång tid tar ett hemsideprojekt?",
@@ -700,6 +701,7 @@ export const SERVICES = [
           "Priset beror på hur många produkter och kategorier butiken ska ha, vilken plattform ni väljer och vilka kopplingar som behövs, till exempel till lager, bokföring eller affärssystem. Flytt av produkter och kunder från en gammal butik tar också tid.",
           "Utöver bygget tillkommer löpande kostnader: månadsavgift för Shopify eller webbhotell för WooCommerce, appar eller tillägg, avgifter för betalning och domän. Vi går igenom alla kostnader i offerten, så att ni vet vad butiken kostar att driva och inte bara att bygga.",
         ],
+        after: ["Se mer om prisnivåer under [priser](/priser)."],
       },
       {
         h2: "Kan ni flytta vår befintliga webbutik?",

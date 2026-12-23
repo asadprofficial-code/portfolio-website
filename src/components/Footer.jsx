@@ -24,6 +24,9 @@ export default function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-white/75">
             <li><Link className="hover:text-white" href="/om-oss">Om oss</Link></li>
             <li><Link className="hover:text-white" href="/referenser">Referenser</Link></li>
+            <li><Link className="hover:text-white" href="/priser">Priser</Link></li>
+            <li><Link className="hover:text-white" href="/guide/sokmotoroptimering">Guide till SEO</Link></li>
+            <li><Link className="hover:text-white" href="/ordlista">SEO-ordlista</Link></li>
             <li><Link className="hover:text-white" href="/kontakta-oss">Kontakta oss</Link></li>
             <li><Link className="hover:text-white" href="/integritetspolicy">Integritetspolicy</Link></li>
           </ul>
