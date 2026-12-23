@@ -137,6 +137,7 @@ export const SERVICES = [
         body: [
           "Har ni kunder i ett visst område, som en ort, en kommun eller en region, är lokal SEO ofta det snabbaste sättet att få fler samtal. Det handlar om att synas i Google Maps och i kartrutan överst i sökresultatet.",
           "Vi går igenom och fyller i er Google Företagsprofil, ser till att namn, adress och telefonnummer är lika överallt, hjälper er att få fler omdömen och bygger sidor på sajten som beskriver ert område.",
+          "Läs mer om hur vi arbetar som [SEO-byrå i Göteborg](/seo-byra-goteborg) och som [SEO-byrå i Stockholm](/seo-byra-stockholm).",
         ],
       },
       {
@@ -556,7 +557,7 @@ export const SERVICES = [
           "Att SEO finns med från början och inte är ett dyrt tillägg.",
           "Vad som händer efter lansering: support, ändringar och uppdateringar.",
         ],
-        after: ["En bra leverantör förklarar varför den föreslår en viss lösning, inte bara hur den ser ut."],
+        after: ["En bra leverantör förklarar varför den föreslår en viss lösning, inte bara hur den ser ut.", "Har ni företaget i Västsverige? Läs om vår [webbyrå i Göteborg](/webbyra-goteborg)."],
       },
     ],
     faq: [

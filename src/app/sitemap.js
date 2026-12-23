@@ -1,4 +1,5 @@
 import { SERVICES } from "@/data/services";
+import { CITY_PAGES } from "@/data/cities";
 import { absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -9,6 +10,7 @@ export default function sitemap() {
     { path: "/", priority: 1.0 },
     { path: "/tjanster", priority: 0.9 },
     ...SERVICES.map((s) => ({ path: `/tjanster/${s.slug}`, priority: 0.8 })),
+    ...CITY_PAGES.map((c) => ({ path: c.path, priority: 0.7 })),
     { path: "/referenser", priority: 0.6 },
     { path: "/om-oss", priority: 0.5 },
     { path: "/kontakta-oss", priority: 0.7 },
