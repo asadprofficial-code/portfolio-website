@@ -17,12 +17,12 @@ export NEXT_PUBLIC_FORM_ENDPOINT="${NEXT_PUBLIC_FORM_ENDPOINT:-https://formsubmi
 touch "$ROOT/out/.nojekyll"          # annars ignorerar GitHub Pages mappen _next
 # Gamla .html-adresser → nya sidor (meta refresh + canonical)
 declare -A OLD=(
-  [services.html]=tjanster/ [shopify-development.html]=tjanster/webbdesign/
+  [services.html]=tjanster/ [shopify-development.html]=tjanster/e-handel/
   [web-development.html]=tjanster/webbdesign/ [seo.html]=tjanster/seo/
   [social-media-marketing.html]=tjanster/ [content-writing.html]=tjanster/seo/
-  [ecommerce-optimization.html]=tjanster/webbdesign/ [portfolio.html]=referenser/
-  [tjanster/shopify-utveckling/index.html]=tjanster/webbdesign/ [tjanster/webbutveckling/index.html]=tjanster/webbdesign/
-  [tjanster/e-handelsoptimering/index.html]=tjanster/webbdesign/ [tjanster/innehall/index.html]=tjanster/seo/
+  [ecommerce-optimization.html]=tjanster/e-handel/ [portfolio.html]=referenser/
+  [tjanster/shopify-utveckling/index.html]=tjanster/e-handel/ [tjanster/webbutveckling/index.html]=tjanster/webbdesign/
+  [tjanster/e-handelsoptimering/index.html]=tjanster/e-handel/ [tjanster/innehall/index.html]=tjanster/seo/
   [tjanster/sociala-medier/index.html]=tjanster/
   [about.html]=om-oss/ [team.html]=om-oss/ [blog.html]=""
 )
@@ -30,5 +30,10 @@ for f in "${!OLD[@]}"; do
   to="$NEXT_PUBLIC_SITE_URL/${OLD[$f]}"
   mkdir -p "$ROOT/out/$(dirname "$f")"
   printf '<!DOCTYPE html><html lang="sv"><head><meta charset="utf-8"><title>Flyttad</title><link rel="canonical" href="%s"><meta http-equiv="refresh" content="0; url=%s"></head><body><a href="%s">Sidan har flyttat</a></body></html>\n' "$to" "$to" "$to" > "$ROOT/out/$f"
+done
+# Rätt lang-attribut i den statiska HTML:en för de engelska mapparna
+for pair in "en-gb:en-GB" "en-ca:en-CA"; do
+  dir="${pair%%:*}"; lang="${pair##*:}"
+  [ -d "$ROOT/out/$dir" ] && find "$ROOT/out/$dir" -name '*.html' -exec sed -i "s/<html lang=\"sv\"/<html lang=\"$lang\"/" {} +
 done
 echo "Klart: ./out"

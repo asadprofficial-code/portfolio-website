@@ -6,6 +6,10 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CookieConsent from "@/components/CookieConsent";
 import RevealOnScroll from "@/components/RevealOnScroll";
+import Chrome from "@/components/Chrome";
+import EnHeader from "@/components/EnHeader";
+import EnFooter from "@/components/EnFooter";
+import LangSetter from "@/components/LangSetter";
 import { SITE, absoluteUrl } from "@/lib/site";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
@@ -40,7 +44,11 @@ const organizationSchema = [
     email: SITE.email,
     description: "Webbyrå och SEO-byrå för småföretag i hela Sverige: SEO, hemsidor, webbutveckling och e-handel.",
     sameAs: [SITE.linkedin, SITE.fiverr].filter(Boolean),
-    areaServed: { "@type": "Country", name: "Sverige" },
+    areaServed: [
+      { "@type": "Country", name: "Sverige" },
+      { "@type": "Country", name: "United Kingdom" },
+      { "@type": "Country", name: "Canada" },
+    ],
     knowsLanguage: ["sv", "en"],
   },
   {
@@ -49,7 +57,7 @@ const organizationSchema = [
     "@id": `${SITE.url}/#website`,
     url: absoluteUrl("/"),
     name: SITE.name,
-    inLanguage: "sv-SE",
+    inLanguage: ["sv-SE", "en-GB", "en-CA"],
     publisher: { "@id": `${SITE.url}/#organization` },
   },
 ];
@@ -69,9 +77,10 @@ gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user
           </>
         )}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
-        <Header />
+        <LangSetter />
+        <Chrome sv={<Header />} en={<EnHeader />} />
         <main>{children}</main>
-        <Footer />
+        <Chrome sv={<Footer />} en={<EnFooter />} />
         <RevealOnScroll />
         {GA_ID && <CookieConsent />}
       </body>

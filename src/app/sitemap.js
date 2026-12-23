@@ -1,6 +1,8 @@
 import { SERVICES } from "@/data/services";
 import { CITY_PAGES } from "@/data/cities";
 import { GUIDES } from "@/data/guides";
+import { EN_PAGES } from "@/data/en";
+import { hreflangFor } from "@/lib/i18n";
 import { absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -20,5 +22,10 @@ export default function sitemap() {
     { path: "/kontakta-oss", priority: 0.7 },
     { path: "/integritetspolicy", priority: 0.2 },
   ];
-  return routes.map((r) => ({ url: absoluteUrl(r.path), lastModified: now, changeFrequency: "monthly", priority: r.priority }));
+  const sv = routes.map((r) => ({ url: absoluteUrl(r.path), lastModified: now, changeFrequency: "monthly", priority: r.priority }));
+  const en = EN_PAGES.map((p) => ({
+    url: absoluteUrl(p.path), lastModified: now, changeFrequency: "monthly", priority: 0.8,
+    alternates: { languages: hreflangFor(p.path) },
+  }));
+  return [...sv, ...en];
 }

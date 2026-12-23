@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import { SERVICES } from "@/data/services";
+import CountrySwitcher from "@/components/CountrySwitcher";
 
 export default function Footer() {
   return (
@@ -42,7 +43,10 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="container-site py-6 text-xs text-white/45">© {new Date().getFullYear()} {SITE.legalName}</p>
+        <div className="container-site flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-xs text-white/45">© {new Date().getFullYear()} {SITE.legalName}</p>
+          <CountrySwitcher current="" />
+        </div>
       </div>
     </footer>
   );
