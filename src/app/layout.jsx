@@ -42,7 +42,7 @@ const organizationSchema = [
     url: absoluteUrl("/"),
     logo: absoluteUrl("/icon.svg"),
     email: SITE.email,
-    description: "Webbyrå och SEO-byrå för småföretag i hela Sverige: SEO, hemsidor, webbutveckling och e-handel.",
+    description: "Webbyrå och SEO-byrå för småföretag i hela Sverige: SEO, hemsidor och webbutveckling.",
     sameAs: [SITE.linkedin, SITE.fiverr].filter(Boolean),
     areaServed: { "@type": "Country", name: "Sverige" },
     knowsLanguage: ["sv", "en"],

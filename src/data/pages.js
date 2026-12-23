@@ -49,13 +49,6 @@ export const PRISER = {
       ],
     },
     {
-      h2: "Vad kostar en webbutik?",
-      body: [
-        "En webbutik kostar oftast mer än en vanlig hemsida, eftersom betalning, frakt, produkter och villkor ska sättas upp. Till det kommer löpande kostnader: månadsavgift för Shopify eller webbhotell för WooCommerce, appar och avgifter för betalningar.",
-        "Läs mer på sidan om vår [webbyrå för e-handel](/tjanster/e-handel).",
-      ],
-    },
-    {
       h2: "Vilka löpande kostnader har en hemsida?",
       body: ["Utöver bygget kostar en hemsida varje år:"],
       bullets: [

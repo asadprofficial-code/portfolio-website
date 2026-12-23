@@ -17,13 +17,13 @@ export NEXT_PUBLIC_FORM_ENDPOINT="${NEXT_PUBLIC_FORM_ENDPOINT:-https://formsubmi
 touch "$ROOT/out/.nojekyll"          # annars ignorerar GitHub Pages mappen _next
 # Gamla .html-adresser → nya sidor (meta refresh + canonical)
 declare -A OLD=(
-  [services.html]=tjanster/ [shopify-development.html]=tjanster/e-handel/
+  [services.html]=tjanster/ [shopify-development.html]=tjanster/webbdesign/
   [web-development.html]=tjanster/webbdesign/ [seo.html]=tjanster/seo/
   [social-media-marketing.html]=tjanster/ [content-writing.html]=tjanster/seo/
-  [ecommerce-optimization.html]=tjanster/e-handel/ [portfolio.html]=referenser/
-  [tjanster/shopify-utveckling/index.html]=tjanster/e-handel/ [tjanster/webbutveckling/index.html]=tjanster/webbdesign/
-  [tjanster/e-handelsoptimering/index.html]=tjanster/e-handel/ [tjanster/innehall/index.html]=tjanster/seo/
-  [tjanster/sociala-medier/index.html]=tjanster/
+  [ecommerce-optimization.html]=tjanster/webbdesign/ [portfolio.html]=referenser/
+  [tjanster/shopify-utveckling/index.html]=tjanster/webbdesign/ [tjanster/webbutveckling/index.html]=tjanster/webbdesign/
+  [tjanster/e-handelsoptimering/index.html]=tjanster/webbdesign/ [tjanster/innehall/index.html]=tjanster/seo/
+  [tjanster/sociala-medier/index.html]=tjanster/ [tjanster/e-handel/index.html]=tjanster/webbdesign/
   [about.html]=om-oss/ [team.html]=om-oss/ [blog.html]=""
 )
 for f in "${!OLD[@]}"; do
