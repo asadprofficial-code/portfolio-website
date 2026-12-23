@@ -3,9 +3,9 @@ import { SITE, absoluteUrl } from "@/lib/site";
 import HeroImage from "@/components/sections/HeroImage";
 import RichSection from "@/components/RichSection";
 import FaqList from "@/components/FaqList";
-import { hreflangFor } from "@/lib/i18n";
+import { hreflangFor, MARKETS } from "@/lib/i18n";
 
-// Shared English guide (/en/guides/...): short answer first, question headings, FAQ, links to each country page.
+// Shared English guide (/en/guides/...): short answer first, question headings, FAQ, links to each live country page.
 export function enGuideMetadata(g) {
   return {
     title: g.metaTitle,
@@ -53,12 +53,13 @@ export default function EnGuideView({ g }) {
       </section>
       <section id="contact" className="scroll-mt-20 bg-[#f8f7fc] py-20">
         <div className="container-site mx-auto max-w-3xl">
-          <h2 className="h2">Want help with your Shopify SEO?</h2>
-          <p className="lead mt-3">We work with Shopify stores in the UK, the US and Canada. Pick your country to see how we can help, or email us your store URL for a free check.</p>
+          <h2 className="h2">Want help with your SEO?</h2>
+          <p className="lead mt-3">Pick your country to see how we can help, or email us your website URL for a free check.</p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/en-gb" className="btn-primary">United Kingdom</Link>
-            <Link href="/en-us" className="btn-primary">United States</Link>
-            <Link href="/en-ca/shopify-seo-services" className="btn-primary">Canada</Link>
+            {MARKETS.filter((m) => m.label && m.live && m.prefix).map((m) => (
+              <Link key={m.prefix} href={m.home} className="btn-primary">{m.label}</Link>
+            ))}
+            <a href={`mailto:${SITE.email}`} className="btn-primary">Email {SITE.email}</a>
           </div>
         </div>
       </section>

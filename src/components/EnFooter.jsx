@@ -14,7 +14,7 @@ export default function EnFooter() {
         <div>
           <p className="text-xl font-extrabold">{SITE.name}<span className="text-[#a78bfa]">.</span></p>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-white/60">
-            Shopify SEO for online stores in the UK, the US and Canada. We work remotely and reply within one working day.
+            SEO and web development for businesses. We work remotely and reply within one working day.
           </p>
         </div>
         <div>

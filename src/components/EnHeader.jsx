@@ -18,7 +18,6 @@ export default function EnHeader() {
           {(m.nav || []).map((n) => (
             <Link key={n.href} href={n.href} className="hidden text-[15px] font-medium text-white/70 hover:text-white sm:inline">{n.label}</Link>
           ))}
-          <Link href="/en/guides/shopify-seo-checklist" className="hidden text-[15px] font-medium text-white/70 hover:text-white md:inline">Guides</Link>
           <a href={m.prefix === "/en" ? `${m.home}#contact` : "#contact"} className="btn !px-5 !py-2.5 bg-white text-brand hover:bg-brand-light">Contact us</a>
         </nav>
       </div>

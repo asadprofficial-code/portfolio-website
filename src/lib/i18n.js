@@ -3,16 +3,14 @@ import { absoluteUrl } from "@/lib/site";
 // Språk och marknader. Svenska ligger i roten, engelska sidor i en mapp per land.
 // Lägg till en marknad här så får sidorna rätt lang, hreflang och plats i landsväljaren.
 export const MARKETS = [
-  { prefix: "", hreflang: "sv-SE", lang: "sv", ogLocale: "sv_SE", label: "Svenska", country: "Sverige" },
-  { prefix: "/en-gb", hreflang: "en-GB", lang: "en-GB", ogLocale: "en_GB", label: "United Kingdom", country: "United Kingdom", home: "/en-gb",
-    nav: [{ href: "/en-gb", label: "Shopify SEO agency" }, { href: "/en-gb/shopify-seo-expert", label: "Shopify SEO expert" }] },
-  { prefix: "/en-us", hreflang: "en-US", lang: "en-US", ogLocale: "en_US", label: "United States", country: "United States", home: "/en-us",
-    nav: [{ href: "/en-us", label: "Shopify SEO agency" }] },
-  { prefix: "/en-ca", hreflang: "en-CA", lang: "en-CA", ogLocale: "en_CA", label: "Canada", country: "Canada", home: "/en-ca/shopify-seo-services",
-    nav: [{ href: "/en-ca/shopify-seo-services", label: "Shopify SEO services" }] },
+  { prefix: "", hreflang: "sv-SE", lang: "sv", ogLocale: "sv_SE", label: "Svenska", country: "Sverige", live: true },
+  // live: true när marknaden har minst en publicerad sida. Landsväljaren visar bara marknader som är live,
+  // och döljs helt så länge bara svenska finns. home och nav fylls i när tjänstesidorna finns.
+  { prefix: "/en-gb", hreflang: "en-GB", lang: "en-GB", ogLocale: "en_GB", label: "United Kingdom", country: "United Kingdom", live: false, home: "/en-gb", nav: [] },
+  { prefix: "/en-us", hreflang: "en-US", lang: "en-US", ogLocale: "en_US", label: "United States", country: "United States", live: false, home: "/en-us", nav: [] },
+  { prefix: "/en-ca", hreflang: "en-CA", lang: "en-CA", ogLocale: "en_CA", label: "Canada", country: "Canada", live: false, home: "/en-ca", nav: [] },
   // Delade engelska guider: ingen landsetikett, så de visas inte i landsväljaren.
-  { prefix: "/en", hreflang: "en", lang: "en", ogLocale: "en_US", country: null, home: "/en-us",
-    nav: [{ href: "/en-gb", label: "UK" }, { href: "/en-us", label: "US" }, { href: "/en-ca/shopify-seo-services", label: "Canada" }] },
+  { prefix: "/en", hreflang: "en", lang: "en", ogLocale: "en_US", country: null, live: false, home: "/en", nav: [] },
 ];
 
 // Prefix som matchar en adress: exakt mappen eller något under den.
@@ -28,8 +26,7 @@ export const isEnglish = (pathname) => marketFromPath(pathname).prefix !== "";
 // Sidor med samma syfte på olika marknader. Varje sida i en grupp får hreflang till alla andra i gruppen.
 // En sida som inte finns i någon grupp får bara en hreflang till sig själv.
 export const HREFLANG_GROUPS = [
-  // Första sidan i gruppen blir x-default.
-  ["/en-us", "/en-gb"],
+  // Första sidan i gruppen blir x-default, t.ex. ["/en-us/seo-services", "/en-gb/seo-services"].
 ];
 
 // hreflang för en engelsk sida: sig själv, plus sidorna med samma syfte på andra marknader.
