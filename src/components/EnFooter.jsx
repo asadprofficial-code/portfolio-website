@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SITE } from "@/lib/site";
 import { marketFromPath } from "@/lib/i18n";
@@ -10,13 +11,23 @@ export default function EnFooter() {
   const m = marketFromPath(usePathname());
   return (
     <footer className="bg-[#110d1f] text-white">
-      <div className="container-site grid gap-10 py-16 sm:grid-cols-2">
+      <div className="container-site grid gap-10 py-16 sm:grid-cols-3">
         <div>
           <p className="text-xl font-extrabold">{SITE.name}<span className="text-[#a78bfa]">.</span></p>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-white/60">
             SEO and web development for businesses. We work remotely and reply within one working day.
           </p>
         </div>
+        {m.home && m.home !== "/en" && (
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">Pages</p>
+            <ul className="mt-4 space-y-2 text-sm text-white/75">
+              {[...(m.nav || []), { href: `${m.home}/about`, label: "About us" }, { href: `${m.home}/contact`, label: "Contact us" }].map((n) => (
+                <li key={n.href}><Link className="hover:text-white" href={n.href}>{n.label}</Link></li>
+              ))}
+            </ul>
+          </div>
+        )}
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">Contact</p>
           <ul className="mt-4 space-y-2 text-sm text-white/75">

@@ -809,6 +809,731 @@ export const EN_PAGES = [
       "Email us your website and the competitors you want to beat. We will reply within one business day with the biggest opportunities we see and a time for a short call. It is free and there is no obligation.",
     mailSubject: "Free SaaS SEO call (US consultant)",
   },
+  // ---------- Market homes, about and contact pages (batch 3) ----------
+  {
+    path: "/en-gb",
+    hreflang: "en-GB",
+    ogLocale: "en_GB",
+    country: "United Kingdom",
+    schemaType: "WebPage",
+    metaTitle: "SEO Consultant for UK Small Businesses",
+    metaDescription:
+      "SEO consultant for UK small businesses: local SEO, SEO content writing and SaaS SEO, with direct contact, a clear plan and written quotes in GBP.",
+    h1: "SEO Consultant for UK Small Businesses",
+    tagline: "Hands-on SEO from a small team: you speak to the people who do the work.",
+    intro:
+      "An SEO consultant helps your business get more customers from Google by finding what holds your website back and fixing it in the right order. We are a small SEO consultancy working remotely with UK businesses. You get a plan built for your site, plain English reports and a written quote in GBP before any work starts.",
+    heroImage: "/img/homepage-hero.webp",
+    ctaLabel: "Get a free SEO check",
+    bullets: [
+      "One point of contact who knows your website and your goals.",
+      "A prioritised plan instead of a fixed package.",
+      "SEO and web development in one team, so fixes actually get made.",
+      "Written quotes in GBP and no long contracts.",
+      "Replies within one working day.",
+    ],
+    sections: [
+      {
+        h2: "What does an SEO consultant do?",
+        body: [
+          "An SEO consultant studies your website, your customers' searches and the businesses that rank above you, then decides what will bring in the most traffic and enquiries for the effort. The work usually covers technical fixes, better service and location pages, content and links.",
+          "The difference from a large agency is how close you are to the work. A consultant learns your business, talks to you directly and is responsible for the results, without account managers in between.",
+        ],
+      },
+      {
+        h2: "Which SEO services do we offer in the UK?",
+        body: ["These are the services we offer to UK businesses today:"],
+        bullets: [
+          "[Local SEO services](/en-gb/local-seo-services): Google Business Profile, location pages, citations and reviews.",
+          "[SEO content writing services](/en-gb/seo-content-writing-services): service pages, blog posts and guides in UK English.",
+          "[SaaS SEO agency](/en-gb/saas-seo-agency): keyword strategy, comparison and feature pages for software companies.",
+          "SEO audits and technical SEO: indexing, site speed and structure, included in every plan.",
+          "Web design and development: WordPress and custom websites built to rank from day one.",
+        ],
+      },
+      {
+        h2: "Why work with a consultant instead of a large agency?",
+        bullets: [
+          "You talk to the people who plan and do the work.",
+          "You pay for work on your site, not for a large sales team.",
+          "Your plan is built from your data, not copied from a template.",
+          "Changes happen quickly because there are no handoffs.",
+          "You keep ownership of every account, page and report.",
+        ],
+        body: ["Small businesses often get more from a consultant for these reasons:"],
+      },
+      {
+        h2: "How do we start an SEO project?",
+        ordered: true,
+        body: ["Every project starts the same way:"],
+        bullets: [
+          "A short video call about your business, your customers and your goals.",
+          "A review of your website, Google Search Console data and the competitors that rank above you.",
+          "A prioritised plan and a written quote in GBP.",
+          "Work on the changes with the biggest impact first, with a report every month.",
+        ],
+      },
+      {
+        h2: "Which businesses do we help?",
+        body: [
+          "We mostly work with small and growing businesses that sell a service: trades, clinics, professional services, agencies and software companies. Many of them have a website that looks fine but brings in few enquiries from Google.",
+          "We work remotely with businesses across England, Scotland, Wales and Northern Ireland, and all meetings take place by video call.",
+        ],
+      },
+      {
+        h2: "What can you expect from SEO?",
+        body: [
+          "Technical fixes and better pages can show results within weeks. New pages and content usually take a few months to reach their position, depending on how competitive your market is.",
+          "No one can honestly promise first place on Google. We promise a clear plan, steady work and honest monthly reporting on clicks, rankings and enquiries.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Email us your website address and what you want to improve.",
+      "We review your site and reply within one working day with the most important fixes.",
+      "If you want our help, you get a written quote in GBP before any work starts.",
+    ],
+    faq: [
+      { q: "What is an SEO consultant?", a: "A specialist who plans and carries out the work that helps a website rank higher on Google, from technical fixes to content and links." },
+      { q: "How much does an SEO consultant cost in the UK?", a: "It depends on your website and what needs doing. You get a written quote in GBP after a short call, and you only pay for work you approve." },
+      { q: "Do you work with businesses outside London?", a: "Yes. We work remotely with businesses anywhere in the UK and meet by video call." },
+      { q: "Can you also build or fix our website?", a: "Yes. We build and fix WordPress and custom websites, so SEO changes do not wait for another supplier." },
+      { q: "Do you offer contracts?", a: "We do not require long contracts. The quote sets out what is included and for how long." },
+      { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. We guarantee clear work and honest reporting." },
+    ],
+    contactTitle: "Get a free SEO check",
+    contactLead:
+      "Email us your website address and what you would like to improve. We will reply within one working day with the most important fixes. It is free and there is no commitment.",
+    mailSubject: "Free SEO check (UK)",
+  },
+  {
+    path: "/en-us",
+    hreflang: "en-US",
+    ogLocale: "en_US",
+    country: "United States",
+    schemaType: "WebPage",
+    metaTitle: "SEO Consultant for Small and Growing US Businesses",
+    metaDescription:
+      "Work with an SEO consultant who does the work: technical SEO, SEO content writing and SaaS SEO for US businesses, with clear plans and quotes in USD.",
+    h1: "SEO Consultant for Small and Growing US Businesses",
+    tagline: "Strategy and hands-on work from one small team, with no account managers in between.",
+    intro:
+      "We are a small SEO consultancy that helps US businesses win more customers from organic search. We find what stops your site from ranking, fix it in order of impact and build the pages your buyers are looking for. You work directly with the people doing the work, and you get a written quote in USD before anything starts.",
+    heroImage: "/img/homepage-hero.webp",
+    ctaLabel: "Get a free SEO check",
+    bullets: [
+      "Direct access to the people who plan and do your SEO.",
+      "A plan prioritized by impact, not a one-size-fits-all package.",
+      "Technical fixes, content and web development under one roof.",
+      "Written quotes in USD with no long-term contract.",
+      "Replies within one business day.",
+    ],
+    sections: [
+      {
+        h2: "What does an SEO consultant do for a business?",
+        body: [
+          "An SEO consultant figures out why your website is not getting the search traffic it should and what will change that fastest. That means auditing the site, researching the searches your customers make, studying the competitors who rank and then carrying out or directing the work.",
+          "A good consultant measures success in leads and sales, not just rankings, and explains every recommendation in plain language.",
+        ],
+      },
+      {
+        h2: "Which SEO services do we offer in the US?",
+        body: ["Our services for US businesses:"],
+        bullets: [
+          "[Technical SEO services](/en-us/technical-seo-services): crawling, indexing, site speed, schema and site structure.",
+          "[SEO content writing services](/en-us/seo-content-writing-services): service pages, landing pages and articles written by people.",
+          "[SaaS SEO consultant](/en-us/saas-seo-consultant): keyword strategy and comparison, feature and use case pages for software.",
+          "SEO audits: a full review with a prioritized list of fixes.",
+          "Web design and development: fast WordPress and custom sites built with SEO in mind.",
+        ],
+      },
+      {
+        h2: "When does it make sense to hire an SEO consultant?",
+        body: ["Businesses usually reach out to us at one of these moments:"],
+        bullets: [
+          "Traffic or leads from Google have dropped and nobody knows why.",
+          "A new website is planned and you want to keep your rankings.",
+          "Your team writes content but it does not rank.",
+          "You pay for ads and want a channel that does not stop when the budget does.",
+          "You have outgrown do-it-yourself SEO but do not need a large agency.",
+        ],
+      },
+      {
+        h2: "How do we work with clients?",
+        ordered: true,
+        body: ["Our process is simple and the same for every client:"],
+        bullets: [
+          "A short video call to understand your business and goals.",
+          "An audit of your site, Google Search Console data and top competitors.",
+          "A prioritized plan and a written quote in USD.",
+          "Hands-on work with a short report every month.",
+        ],
+      },
+      {
+        h2: "Where are our clients?",
+        body: [
+          "We work remotely with businesses across the United States and meet by video call. Most of our clients are small and mid-size service businesses and software companies that want steady growth from organic search.",
+        ],
+      },
+      {
+        h2: "How long does SEO take to work?",
+        body: [
+          "Technical fixes can show results within weeks. New pages usually take a few months to rank, longer in competitive markets. We report progress every month so you can see what is moving.",
+          "No one can honestly guarantee a number one ranking, and we never will. We commit to clear priorities, steady delivery and honest reporting.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Email us your website and what you want to improve.",
+      "We review your site and reply within one business day with the top issues we see.",
+      "If you want our help, you get a written quote in USD before any work starts.",
+    ],
+    faq: [
+      { q: "What does an SEO consultant do?", a: "Audits your website, researches your customers' searches and competitors, and plans and carries out the work that helps you rank and win leads." },
+      { q: "How much does an SEO consultant cost?", a: "It depends on the size of your site and the work needed. You get a written quote in USD after a short call." },
+      { q: "Do you work with clients in every state?", a: "Yes. We work remotely with businesses across the US and meet by video call." },
+      { q: "Can you make technical changes to our website?", a: "Yes. We work on WordPress, Shopify, WooCommerce and Next.js sites, or brief your developer." },
+      { q: "Do I have to sign a long contract?", a: "No. The quote lists what is included, and we do not require long-term commitments." },
+      { q: "Can you guarantee first page rankings?", a: "No one can honestly guarantee rankings. We guarantee a clear plan and transparent reporting." },
+    ],
+    contactTitle: "Get a free SEO check",
+    contactLead:
+      "Email us your website and what you would like to improve. We will reply within one business day with the most important fixes. It is free and there is no obligation.",
+    mailSubject: "Free SEO check (US)",
+  },
+  {
+    path: "/en-ca",
+    hreflang: "en-CA",
+    ogLocale: "en_CA",
+    country: "Canada",
+    schemaType: "WebPage",
+    metaTitle: "SEO Consultant for Canadian Small Businesses",
+    metaDescription:
+      "SEO consultant for Canadian small businesses: local SEO, technical fixes and content, with direct contact, a clear plan and written quotes in CAD.",
+    h1: "SEO Consultant for Canadian Small Businesses",
+    tagline: "Personal SEO help for businesses across Canada, from the first audit to the monthly report.",
+    intro:
+      "We are a small SEO consultancy helping Canadian businesses get found on Google by the customers who need them. We look at your website, your market and the businesses that outrank you, then fix what matters most first. You speak directly with the people doing the work, and you receive a written quote in CAD before anything begins.",
+    heroImage: "/img/homepage-hero.webp",
+    ctaLabel: "Get a free SEO check",
+    bullets: [
+      "Direct contact with the people doing your SEO.",
+      "A plan built for your website and your city.",
+      "Local SEO, technical SEO and content from one small team.",
+      "English pages, with French pages where your customers need them.",
+      "Written quotes in CAD and no long contracts.",
+    ],
+    sections: [
+      {
+        h2: "What does an SEO consultant do?",
+        body: [
+          "An SEO consultant helps your website appear higher in Google's results for the searches that bring you customers. The work starts with an audit and keyword research and continues with the changes that make the biggest difference: technical fixes, better pages, local signals and content.",
+          "Working with a consultant means one accountable contact who understands your business, instead of a large team you rarely speak to.",
+        ],
+      },
+      {
+        h2: "Which SEO services do we offer in Canada?",
+        body: ["What we can do for Canadian businesses:"],
+        bullets: [
+          "[Local SEO company](/en-ca/local-seo-company): Google Business Profile, city pages, citations and reviews.",
+          "Technical SEO: indexing, site speed and structure, included in every plan.",
+          "SEO content writing: service pages and guides written for Canadian customers.",
+          "French pages for Quebec and other French speaking markets, based on French keyword research.",
+          "Web design and development: WordPress and custom sites built to rank.",
+        ],
+      },
+      {
+        h2: "Why choose a consultant over a large agency?",
+        body: ["For many small businesses a consultant is the better fit:"],
+        bullets: [
+          "You talk directly to the people who do the work.",
+          "Your plan is based on your data and your city, not a standard package.",
+          "Your budget goes to work on your site, not to overhead.",
+          "Decisions and changes happen quickly.",
+          "You own every account, page and report.",
+        ],
+      },
+      {
+        h2: "How does an SEO project start?",
+        ordered: true,
+        body: ["Every project follows these steps:"],
+        bullets: [
+          "A short video call about your business, customers and goals.",
+          "A review of your website, Google Search Console data and local competitors.",
+          "A prioritized plan and a written quote in CAD.",
+          "Work on the highest impact changes first, with a monthly report.",
+        ],
+      },
+      {
+        h2: "Where in Canada do we work?",
+        body: [
+          "We work remotely with businesses in every province and territory and meet by video call. In many Canadian cities the local search results are held by small sites and directories, which makes good, honest SEO work especially effective.",
+        ],
+      },
+      {
+        h2: "How long until SEO shows results?",
+        body: [
+          "Profile and technical fixes can help within a few weeks. New pages and content usually take a few months to reach their position. We report progress every month.",
+          "No one can honestly guarantee first place on Google. We offer a clear plan, steady work and honest reporting.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Email us your website and the cities you serve.",
+      "We review your site and reply within one business day with the most important fixes.",
+      "If you want our help, you get a written quote in CAD before any work starts.",
+    ],
+    faq: [
+      { q: "What does an SEO consultant do?", a: "Plans and carries out the work that helps your website rank on Google: audits, keyword research, technical fixes, local SEO and content." },
+      { q: "How much does an SEO consultant cost in Canada?", a: "It depends on your website and goals. You get a written quote in CAD after a short call." },
+      { q: "Do you offer SEO in French?", a: "Yes. We plan French pages from French keyword research for Quebec and other French speaking markets." },
+      { q: "Do you work with businesses across Canada?", a: "Yes. We work remotely with businesses in every province and territory." },
+      { q: "Can you build or update our website?", a: "Yes. We build and fix WordPress and custom websites." },
+      { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. We guarantee clear work and honest reporting." },
+    ],
+    contactTitle: "Get a free SEO check",
+    contactLead:
+      "Email us your website and the cities you serve. We will reply within one business day with the most important fixes. It is free and there is no obligation.",
+    mailSubject: "Free SEO check (Canada)",
+  },
+  {
+    "path": "/en-gb/about",
+    "hreflang": "en-GB",
+    "ogLocale": "en_GB",
+    "country": "United Kingdom",
+    "schemaType": "AboutPage",
+    "metaTitle": "About Us: A Small SEO and Web Team for UK Businesses",
+    "metaDescription": "Meet the small team behind our SEO and web development work for UK businesses: who we are, how we work and what we will never do.",
+    "h1": "About us",
+    "tagline": "A small SEO and web development team that works directly with its clients.",
+    "intro": "We are a small team that helps businesses get found on Google and turn visitors into enquiries. We work remotely with clients across England, Scotland, Wales and Northern Ireland and in Sweden, and every client speaks directly with the people doing the work.",
+    "heroImage": "/img/about-hero.webp",
+    "ctaLabel": "Contact us",
+    "teamTitle": "Who will you work with?",
+    "team": [
+      {
+        "name": "Asad Amin",
+        "role": "Founder, web design and content",
+        "image": "/img/asad-amin.webp",
+        "text": "Builds websites and writes content made for Google and for customers. Your main contact from the first call to launch."
+      },
+      {
+        "name": "Aqsa",
+        "role": "Co-founder, SEO",
+        "image": "/img/AQSA.webp",
+        "text": "Leads SEO audits, technical SEO and site structure, so that websites are easy for Google to understand."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Why did we start?",
+        "body": [
+          "Small businesses are often stuck between two options: large agencies that cost too much and cheap services that build websites nobody finds. We wanted to offer something in between: honest, hands-on SEO and web development from people you can talk to."
+        ]
+      },
+      {
+        "h2": "How do we work?",
+        "bullets": [
+          "Remotely, with meetings by video call.",
+          "A written quote in GBP before any work starts.",
+          "The same contact person from the first call to the monthly report.",
+          "Plans prioritised by impact, explained in plain English.",
+          "Replies within one working day."
+        ],
+        "body": [
+          "Every client gets the same way of working:"
+        ]
+      },
+      {
+        "h2": "What do we never do?",
+        "bullets": [
+          "Promise first place on Google.",
+          "Buy reviews or write fake ones.",
+          "Lock you into long contracts before you have seen results.",
+          "Keep your accounts, content or data from you."
+        ],
+        "body": [
+          "Some things we will not do, whatever the client asks:"
+        ]
+      },
+      {
+        "h2": "Which platforms and languages do we work with?",
+        "body": [
+          "We build and optimise websites on WordPress, Shopify, WooCommerce and Next.js.",
+          "We work in English and Swedish."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where are you based?",
+        "a": "We are an international team that works remotely. All meetings take place by video call."
+      },
+      {
+        "q": "Who will I talk to?",
+        "a": "You talk directly with the people who do the work, not with a salesperson."
+      },
+      {
+        "q": "How quickly do you reply?",
+        "a": "Within one working day, usually with a suggested time for a short video call."
+      }
+    ],
+    "contactTitle": "Talk to us",
+    "contactLead": "Email us about your website and what you want to achieve. We will reply within one working day.",
+    "mailSubject": "Hello (UK)"
+  },
+  {
+    "path": "/en-gb/contact",
+    "hreflang": "en-GB",
+    "ogLocale": "en_GB",
+    "country": "United Kingdom",
+    "schemaType": "ContactPage",
+    "metaTitle": "Contact Us: Free SEO Check for UK Businesses",
+    "metaDescription": "Contact our SEO and web team by email. Send your website address and get a free SEO check within one working day, with no obligation.",
+    "h1": "Contact us",
+    "tagline": "Send us your website and we will reply within one working day.",
+    "intro": "The quickest way to reach us is by email. Tell us your website address and what you would like to improve, and we will reply within one working day with a few concrete suggestions and, if you want, a time for a short video call.",
+    "heroImage": "/img/services-hero.webp",
+    "ctaLabel": "Email us",
+    "sections": [
+      {
+        "h2": "What should you include in your message?",
+        "bullets": [
+          "Your website address.",
+          "The services or areas you want to be found for.",
+          "Any problem you have noticed, such as a drop in traffic.",
+          "Your deadline, if you have one."
+        ],
+        "body": [
+          "A few details help us give you a useful first answer:"
+        ]
+      },
+      {
+        "h2": "What happens after you contact us?",
+        "ordered": true,
+        "bullets": [
+          "We reply within one working day with the most important fixes we see.",
+          "If you want, we book a short video call.",
+          "You get a written quote in GBP before any work starts."
+        ],
+        "body": [
+          "The next steps are simple:"
+        ]
+      },
+      {
+        "h2": "Where else can you find us?",
+        "body": [
+          "You can also reach us on LinkedIn, linked at the bottom of every page."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the first check really free?",
+        "a": "Yes. The first check and reply cost nothing and do not commit you to anything."
+      },
+      {
+        "q": "Can we talk by phone?",
+        "a": "We hold meetings by video call. Email us and we will suggest a time."
+      }
+    ],
+    "contactTitle": "Email us",
+    "contactLead": "Send your website address and a short description of what you need. We reply within one working day.",
+    "mailSubject": "Free SEO check (UK)"
+  },
+  {
+    "path": "/en-us/about",
+    "hreflang": "en-US",
+    "ogLocale": "en_US",
+    "country": "United States",
+    "schemaType": "AboutPage",
+    "metaTitle": "About Us: A Small SEO and Web Team for US Businesses",
+    "metaDescription": "Meet the small team behind our SEO and web development work for US businesses: who we are, how we work and what we will never do.",
+    "h1": "About us",
+    "tagline": "A small SEO and web development team that works directly with its clients.",
+    "intro": "We are a small team that helps businesses get found on Google and turn visitors into enquiries. We work remotely with clients across the United States and in Sweden, and every client speaks directly with the people doing the work.",
+    "heroImage": "/img/about-hero.webp",
+    "ctaLabel": "Contact us",
+    "teamTitle": "Who will you work with?",
+    "team": [
+      {
+        "name": "Asad Amin",
+        "role": "Founder, web design and content",
+        "image": "/img/asad-amin.webp",
+        "text": "Builds websites and writes content made for Google and for customers. Your main contact from the first call to launch."
+      },
+      {
+        "name": "Aqsa",
+        "role": "Co-founder, SEO",
+        "image": "/img/AQSA.webp",
+        "text": "Leads SEO audits, technical SEO and site structure, so that websites are easy for Google to understand."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Why did we start?",
+        "body": [
+          "Small businesses are often stuck between two options: large agencies that cost too much and cheap services that build websites nobody finds. We wanted to offer something in between: honest, hands-on SEO and web development from people you can talk to."
+        ]
+      },
+      {
+        "h2": "How do we work?",
+        "bullets": [
+          "Remotely, with meetings by video call.",
+          "A written quote in USD before any work starts.",
+          "The same contact person from the first call to the monthly report.",
+          "Plans prioritized by impact, explained in plain English.",
+          "Replies within one business day."
+        ],
+        "body": [
+          "Every client gets the same way of working:"
+        ]
+      },
+      {
+        "h2": "What do we never do?",
+        "bullets": [
+          "Promise first place on Google.",
+          "Buy reviews or write fake ones.",
+          "Lock you into long contracts before you have seen results.",
+          "Keep your accounts, content or data from you."
+        ],
+        "body": [
+          "Some things we will not do, whatever the client asks:"
+        ]
+      },
+      {
+        "h2": "Which platforms and languages do we work with?",
+        "body": [
+          "We build and optimize websites on WordPress, Shopify, WooCommerce and Next.js.",
+          "We work in English and Swedish."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where are you based?",
+        "a": "We are an international team that works remotely. All meetings take place by video call."
+      },
+      {
+        "q": "Who will I talk to?",
+        "a": "You talk directly with the people who do the work, not with a salesperson."
+      },
+      {
+        "q": "How quickly do you reply?",
+        "a": "Within one business day, usually with a suggested time for a short video call."
+      }
+    ],
+    "contactTitle": "Talk to us",
+    "contactLead": "Email us about your website and what you want to achieve. We will reply within one business day.",
+    "mailSubject": "Hello (US)"
+  },
+  {
+    "path": "/en-us/contact",
+    "hreflang": "en-US",
+    "ogLocale": "en_US",
+    "country": "United States",
+    "schemaType": "ContactPage",
+    "metaTitle": "Contact Us: Free SEO Check for US Businesses",
+    "metaDescription": "Contact our SEO and web team by email. Send your website address and get a free SEO check within one business day, with no obligation.",
+    "h1": "Contact us",
+    "tagline": "Send us your website and we will reply within one business day.",
+    "intro": "The quickest way to reach us is by email. Tell us your website address and what you would like to improve, and we will reply within one business day with a few concrete suggestions and, if you want, a time for a short video call.",
+    "heroImage": "/img/services-hero.webp",
+    "ctaLabel": "Email us",
+    "sections": [
+      {
+        "h2": "What should you include in your message?",
+        "bullets": [
+          "Your website address.",
+          "The services or areas you want to be found for.",
+          "Any problem you have noticed, such as a drop in traffic.",
+          "Your deadline, if you have one."
+        ],
+        "body": [
+          "A few details help us give you a useful first answer:"
+        ]
+      },
+      {
+        "h2": "What happens after you contact us?",
+        "ordered": true,
+        "bullets": [
+          "We reply within one business day with the most important fixes we see.",
+          "If you want, we book a short video call.",
+          "You get a written quote in USD before any work starts."
+        ],
+        "body": [
+          "The next steps are simple:"
+        ]
+      },
+      {
+        "h2": "Where else can you find us?",
+        "body": [
+          "You can also reach us on LinkedIn, linked at the bottom of every page."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the first check really free?",
+        "a": "Yes. The first check and reply cost nothing and do not commit you to anything."
+      },
+      {
+        "q": "Can we talk by phone?",
+        "a": "We hold meetings by video call. Email us and we will suggest a time."
+      }
+    ],
+    "contactTitle": "Email us",
+    "contactLead": "Send your website address and a short description of what you need. We reply within one business day.",
+    "mailSubject": "Free SEO check (US)"
+  },
+  {
+    "path": "/en-ca/about",
+    "hreflang": "en-CA",
+    "ogLocale": "en_CA",
+    "country": "Canada",
+    "schemaType": "AboutPage",
+    "metaTitle": "About Us: A Small SEO and Web Team for Canadian Businesses",
+    "metaDescription": "Meet the small team behind our SEO and web development work for Canadian businesses: who we are, how we work and what we will never do.",
+    "h1": "About us",
+    "tagline": "A small SEO and web development team that works directly with its clients.",
+    "intro": "We are a small team that helps businesses get found on Google and turn visitors into enquiries. We work remotely with clients in every Canadian province and territory and in Sweden, and every client speaks directly with the people doing the work.",
+    "heroImage": "/img/about-hero.webp",
+    "ctaLabel": "Contact us",
+    "teamTitle": "Who will you work with?",
+    "team": [
+      {
+        "name": "Asad Amin",
+        "role": "Founder, web design and content",
+        "image": "/img/asad-amin.webp",
+        "text": "Builds websites and writes content made for Google and for customers. Your main contact from the first call to launch."
+      },
+      {
+        "name": "Aqsa",
+        "role": "Co-founder, SEO",
+        "image": "/img/AQSA.webp",
+        "text": "Leads SEO audits, technical SEO and site structure, so that websites are easy for Google to understand."
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Why did we start?",
+        "body": [
+          "Small businesses are often stuck between two options: large agencies that cost too much and cheap services that build websites nobody finds. We wanted to offer something in between: honest, hands-on SEO and web development from people you can talk to."
+        ]
+      },
+      {
+        "h2": "How do we work?",
+        "bullets": [
+          "Remotely, with meetings by video call.",
+          "A written quote in CAD before any work starts.",
+          "The same contact person from the first call to the monthly report.",
+          "Plans prioritized by impact, explained in plain English.",
+          "Replies within one business day."
+        ],
+        "body": [
+          "Every client gets the same way of working:"
+        ]
+      },
+      {
+        "h2": "What do we never do?",
+        "bullets": [
+          "Promise first place on Google.",
+          "Buy reviews or write fake ones.",
+          "Lock you into long contracts before you have seen results.",
+          "Keep your accounts, content or data from you."
+        ],
+        "body": [
+          "Some things we will not do, whatever the client asks:"
+        ]
+      },
+      {
+        "h2": "Which platforms and languages do we work with?",
+        "body": [
+          "We build and optimize websites on WordPress, Shopify, WooCommerce and Next.js.",
+          "We work in English and Swedish. For Canadian clients we plan French pages from French keyword research."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where are you based?",
+        "a": "We are an international team that works remotely. All meetings take place by video call."
+      },
+      {
+        "q": "Who will I talk to?",
+        "a": "You talk directly with the people who do the work, not with a salesperson."
+      },
+      {
+        "q": "How quickly do you reply?",
+        "a": "Within one business day, usually with a suggested time for a short video call."
+      }
+    ],
+    "contactTitle": "Talk to us",
+    "contactLead": "Email us about your website and what you want to achieve. We will reply within one business day.",
+    "mailSubject": "Hello (Canada)"
+  },
+  {
+    "path": "/en-ca/contact",
+    "hreflang": "en-CA",
+    "ogLocale": "en_CA",
+    "country": "Canada",
+    "schemaType": "ContactPage",
+    "metaTitle": "Contact Us: Free SEO Check for Canadian Businesses",
+    "metaDescription": "Contact our SEO and web team by email. Send your website address and get a free SEO check within one business day, with no obligation.",
+    "h1": "Contact us",
+    "tagline": "Send us your website and we will reply within one business day.",
+    "intro": "The quickest way to reach us is by email. Tell us your website address and what you would like to improve, and we will reply within one business day with a few concrete suggestions and, if you want, a time for a short video call.",
+    "heroImage": "/img/services-hero.webp",
+    "ctaLabel": "Email us",
+    "sections": [
+      {
+        "h2": "What should you include in your message?",
+        "bullets": [
+          "Your website address.",
+          "The services or areas you want to be found for.",
+          "Any problem you have noticed, such as a drop in traffic.",
+          "Your deadline, if you have one."
+        ],
+        "body": [
+          "A few details help us give you a useful first answer:"
+        ]
+      },
+      {
+        "h2": "What happens after you contact us?",
+        "ordered": true,
+        "bullets": [
+          "We reply within one business day with the most important fixes we see.",
+          "If you want, we book a short video call.",
+          "You get a written quote in CAD before any work starts."
+        ],
+        "body": [
+          "The next steps are simple:"
+        ]
+      },
+      {
+        "h2": "Where else can you find us?",
+        "body": [
+          "You can also reach us on LinkedIn, linked at the bottom of every page."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the first check really free?",
+        "a": "Yes. The first check and reply cost nothing and do not commit you to anything."
+      },
+      {
+        "q": "Can we talk by phone?",
+        "a": "We hold meetings by video call. Email us and we will suggest a time."
+      }
+    ],
+    "contactTitle": "Email us",
+    "contactLead": "Send your website address and a short description of what you need. We reply within one business day.",
+    "mailSubject": "Free SEO check (Canada)"
+  },
 ];
 
 export const getEnPage = (path) => EN_PAGES.find((p) => p.path === path);

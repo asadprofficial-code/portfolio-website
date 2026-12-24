@@ -5,10 +5,10 @@ import { absoluteUrl } from "@/lib/site";
 export const MARKETS = [
   { prefix: "", hreflang: "sv-SE", lang: "sv", ogLocale: "sv_SE", label: "Svenska", country: "Sverige", live: true },
   // live: true när marknaden har minst en publicerad sida. Landsväljaren visar bara marknader som är live,
-  // och döljs helt så länge bara svenska finns. home pekar på första tjänstesidan tills marknaden har en egen startsida.
-  { prefix: "/en-gb", hreflang: "en-GB", lang: "en-GB", ogLocale: "en_GB", label: "United Kingdom", country: "United Kingdom", live: true, home: "/en-gb/local-seo-services", nav: [{ href: "/en-gb/local-seo-services", label: "Local SEO" }, { href: "/en-gb/seo-content-writing-services", label: "Content writing" }, { href: "/en-gb/saas-seo-agency", label: "SaaS SEO" }] },
-  { prefix: "/en-us", hreflang: "en-US", lang: "en-US", ogLocale: "en_US", label: "United States", country: "United States", live: true, home: "/en-us/technical-seo-services", nav: [{ href: "/en-us/technical-seo-services", label: "Technical SEO" }, { href: "/en-us/seo-content-writing-services", label: "Content writing" }, { href: "/en-us/saas-seo-consultant", label: "SaaS SEO" }] },
-  { prefix: "/en-ca", hreflang: "en-CA", lang: "en-CA", ogLocale: "en_CA", label: "Canada", country: "Canada", live: true, home: "/en-ca/local-seo-company", nav: [{ href: "/en-ca/local-seo-company", label: "Local SEO" }] },
+  // och döljs helt så länge bara svenska finns. home är marknadens startsida.
+  { prefix: "/en-gb", hreflang: "en-GB", lang: "en-GB", ogLocale: "en_GB", label: "United Kingdom", country: "United Kingdom", live: true, home: "/en-gb", nav: [{ href: "/en-gb/local-seo-services", label: "Local SEO" }, { href: "/en-gb/seo-content-writing-services", label: "Content writing" }, { href: "/en-gb/saas-seo-agency", label: "SaaS SEO" }] },
+  { prefix: "/en-us", hreflang: "en-US", lang: "en-US", ogLocale: "en_US", label: "United States", country: "United States", live: true, home: "/en-us", nav: [{ href: "/en-us/technical-seo-services", label: "Technical SEO" }, { href: "/en-us/seo-content-writing-services", label: "Content writing" }, { href: "/en-us/saas-seo-consultant", label: "SaaS SEO" }] },
+  { prefix: "/en-ca", hreflang: "en-CA", lang: "en-CA", ogLocale: "en_CA", label: "Canada", country: "Canada", live: true, home: "/en-ca", nav: [{ href: "/en-ca/local-seo-company", label: "Local SEO" }] },
   // Delade engelska guider: ingen landsetikett, så de visas inte i landsväljaren.
   { prefix: "/en", hreflang: "en", lang: "en", ogLocale: "en_US", country: null, live: false, home: "/en", nav: [] },
 ];
@@ -29,6 +29,9 @@ export const HREFLANG_GROUPS = [
   // Första sidan i gruppen blir x-default, t.ex. ["/en-us/seo-services", "/en-gb/seo-services"].
   ["/en-us/seo-content-writing-services", "/en-gb/seo-content-writing-services"],
   ["/en-us/saas-seo-consultant", "/en-gb/saas-seo-agency"],
+  ["/en-us", "/en-gb", "/en-ca"],
+  ["/en-us/about", "/en-gb/about", "/en-ca/about"],
+  ["/en-us/contact", "/en-gb/contact", "/en-ca/contact"],
 ];
 
 // hreflang för en engelsk sida: sig själv, plus sidorna med samma syfte på andra marknader.
