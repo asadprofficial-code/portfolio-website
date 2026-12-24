@@ -5,10 +5,10 @@ import { absoluteUrl } from "@/lib/site";
 export const MARKETS = [
   { prefix: "", hreflang: "sv-SE", lang: "sv", ogLocale: "sv_SE", label: "Svenska", country: "Sverige", live: true },
   // live: true när marknaden har minst en publicerad sida. Landsväljaren visar bara marknader som är live,
-  // och döljs helt så länge bara svenska finns. home och nav fylls i när tjänstesidorna finns.
-  { prefix: "/en-gb", hreflang: "en-GB", lang: "en-GB", ogLocale: "en_GB", label: "United Kingdom", country: "United Kingdom", live: false, home: "/en-gb", nav: [] },
-  { prefix: "/en-us", hreflang: "en-US", lang: "en-US", ogLocale: "en_US", label: "United States", country: "United States", live: false, home: "/en-us", nav: [] },
-  { prefix: "/en-ca", hreflang: "en-CA", lang: "en-CA", ogLocale: "en_CA", label: "Canada", country: "Canada", live: false, home: "/en-ca", nav: [] },
+  // och döljs helt så länge bara svenska finns. home pekar på första tjänstesidan tills marknaden har en egen startsida.
+  { prefix: "/en-gb", hreflang: "en-GB", lang: "en-GB", ogLocale: "en_GB", label: "United Kingdom", country: "United Kingdom", live: true, home: "/en-gb/local-seo-services", nav: [{ href: "/en-gb/local-seo-services", label: "Local SEO" }] },
+  { prefix: "/en-us", hreflang: "en-US", lang: "en-US", ogLocale: "en_US", label: "United States", country: "United States", live: true, home: "/en-us/technical-seo-services", nav: [{ href: "/en-us/technical-seo-services", label: "Technical SEO" }] },
+  { prefix: "/en-ca", hreflang: "en-CA", lang: "en-CA", ogLocale: "en_CA", label: "Canada", country: "Canada", live: true, home: "/en-ca/local-seo-company", nav: [{ href: "/en-ca/local-seo-company", label: "Local SEO" }] },
   // Delade engelska guider: ingen landsetikett, så de visas inte i landsväljaren.
   { prefix: "/en", hreflang: "en", lang: "en", ogLocale: "en_US", country: null, live: false, home: "/en", nav: [] },
 ];

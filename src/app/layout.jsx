@@ -44,7 +44,12 @@ const organizationSchema = [
     email: SITE.email,
     description: "Webbyrå och SEO-byrå för småföretag i hela Sverige: SEO, hemsidor och webbutveckling.",
     sameAs: [SITE.linkedin, SITE.fiverr].filter(Boolean),
-    areaServed: { "@type": "Country", name: "Sverige" },
+    areaServed: [
+      { "@type": "Country", name: "Sverige" },
+      { "@type": "Country", name: "United Kingdom" },
+      { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "Canada" },
+    ],
     knowsLanguage: ["sv", "en"],
   },
   {
@@ -53,7 +58,7 @@ const organizationSchema = [
     "@id": `${SITE.url}/#website`,
     url: absoluteUrl("/"),
     name: SITE.name,
-    inLanguage: "sv-SE",
+    inLanguage: ["sv-SE", "en-GB", "en-US", "en-CA"],
     publisher: { "@id": `${SITE.url}/#organization` },
   },
 ];

@@ -88,7 +88,7 @@ export const SERVICES = [
         h2: "Varför börjar allt med en SEO-analys?",
         body: [
           "Alla uppdrag börjar med en SEO-analys: en genomgång av teknik, indexering, sökord, innehåll och länkar, jämfört med de företag som syns före er i dag. Ni får en prioriterad åtgärdslista där varje åtgärd är sorterad efter effekt och arbetsinsats.",
-          "Analysen kan också köpas separat. Läs mer om vad som ingår, eller beställ en gratis SEO-check, på sidan om [SEO-analys](/tjanster/seo-analys).",
+          "Analysen kan också köpas separat. Läs mer om vad som ingår, eller beställ en gratis SEO-check, på sidan om [SEO-analys](/tjanster/seo-analys). Vill ni hellre ha en personlig kontakt som gör jobbet, läs om hur vi arbetar som [SEO-konsult](/tjanster/seo-konsult).",
         ],
       },
       {
@@ -342,6 +342,146 @@ export const SERVICES = [
       { q: "Är den gratis SEO-checken verkligen gratis?", a: "Ja. Ni betalar ingenting och binder er inte till något." },
       { q: "Behöver ni inloggning till vår webbplats?", a: "Inte för den gratis checken. För en komplett analys är läsbehörighet till Google Search Console och Google Analytics till stor hjälp, men ni behåller alltid kontrollen över era konton." },
       { q: "Vad händer efter analysen?", a: "Ni kan genomföra åtgärderna själva, med er egen webbyrå eller med oss. Det är ert val." },
+    ],
+  },
+  {
+    slug: "seo-konsult",
+    name: "SEO-konsult",
+    short: "Personlig SEO-hjälp: ni arbetar direkt med den som gör jobbet.",
+    image: "/img/about-hero.webp",
+    metaTitle: "SEO-konsult för småföretag: personlig hjälp med SEO",
+    projectsLabel: "SEO",
+    supportTitle: "Vill ni ha en SEO-konsult som gör jobbet?",
+    primaryCta: { href: "#kontakt", label: "Boka ett kort videomöte" },
+    formTitle: "Prata med en SEO-konsult",
+    formLead:
+      "Skicka er webbadress och berätta vad ni vill synas på. Vi svarar inom en arbetsdag med de viktigaste förbättringarna och ett förslag på hur vi kan hjälpa till. Det kostar ingenting och ni binder er inte till något.",
+    metaDescription:
+      "Anlita en SEO-konsult som gör jobbet själv: analys, sökord, teknisk SEO och texter. Direktkontakt, tydlig offert och ingen lång bindningstid.",
+    h1: "SEO-konsult för småföretag",
+    tagline: "Personlig hjälp med sökmotoroptimering, från analys till genomförande, utan byråns mellanled.",
+    intro:
+      "En SEO-konsult hjälper ditt företag att synas högre på Google genom att analysera sajten, välja rätt sökord och genomföra förbättringarna. Hos oss pratar du direkt med de som gör arbetet. Du får en tydlig plan, en skriftlig offert och samma kontaktperson hela vägen.",
+    bullets: [
+      "SEO-analys och en prioriterad plan för just er sajt.",
+      "Sökordsanalys: vad era kunder söker på och vilka sidor som ska ranka.",
+      "Teknisk SEO: indexering, laddningstid och struktur.",
+      "Texter och innehåll som svarar på kundernas frågor.",
+      "Löpande uppföljning med rapport i klartext.",
+    ],
+    heroImage: "/img/about-hero.webp",
+    techTitle: "Vilka verktyg använder vi?",
+    techIntro: "Vi kombinerar verktygens data med en manuell genomgång och prioriterar efter era mål.",
+    tech: [
+      { name: "Search Console", text: "Indexering, klick och visningar" },
+      { name: "Semrush", text: "Sökord och konkurrenter" },
+      { name: "PageSpeed", text: "Laddningstid och Core Web Vitals" },
+      { name: "Analytics 4", text: "Besök och förfrågningar" },
+      { name: "Lighthouse", text: "Prestanda och tillgänglighet" },
+    ],
+    whyTitle: "Varför välja en SEO-konsult i stället för en stor byrå?",
+    whyImage: "/img/web-dev-workspace.webp",
+    why: [
+      "Ni pratar med den som gör jobbet, inte med en säljare.",
+      "Ni betalar för arbete, inte för en stor organisation.",
+      "Planen är gjord för er sajt, inte ett standardpaket.",
+      "Vi kan både SEO och webbutveckling, så åtgärderna blir gjorda.",
+      "Ingen lång bindningstid innan ni har sett vad arbetet ger.",
+    ],
+    stepsTitle: "Hur går det till att anlita oss som SEO-konsult?",
+    steps: [
+      { title: "Kort videomöte", text: "Vi går igenom sajten, era mål och vilka kunder ni vill nå." },
+      { title: "Analys och plan", text: "Ni får en prioriterad plan och en skriftlig offert." },
+      { title: "Genomförande", text: "Vi gör arbetet och rapporterar varje månad vad som har hänt." },
+    ],
+    alts: [
+      {
+        image: "/img/seo-dashboard.webp",
+        title: "Från analys till genomförande",
+        body: "Många SEO-konsulter levererar en rapport och lämnar resten till er. Vi gör åtgärderna själva, eftersom vi både bygger webbplatser och arbetar med SEO.",
+      },
+      {
+        image: "/img/content-writing-workspace.webp",
+        title: "Texter som svarar på frågor",
+        body: "Vi skriver tjänstesidor och artiklar som svarar på det kunderna söker efter, så att både Google och besökarna förstår vad ni erbjuder.",
+        reverse: true,
+      },
+    ],
+    centeredTitle: "En tydlig plan i stället för ett standardpaket",
+    centeredBody: "Ni får veta vad som ska göras, i vilken ordning och varför, innan ni lägger pengar på det.",
+    sections: [
+      {
+        h2: "Vad gör en SEO-konsult?",
+        body: [
+          "En SEO-konsult arbetar med att få ett företags webbplats att synas högre i Googles organiska sökresultat, alltså de resultat som inte är annonser. Arbetet börjar med en analys av sajten och konkurrenterna och fortsätter med de åtgärder som ger störst effekt.",
+          "I praktiken handlar det om att rätt sidor rankar på rätt sökord, att Google kan hitta och förstå sajten, att innehållet svarar på kundernas frågor och att andra sajter länkar till er.",
+        ],
+      },
+      {
+        h2: "Vad ingår när ni anlitar oss som SEO-konsult?",
+        body: ["Upplägget anpassas efter er sajt, men arbetet bygger på samma delar:"],
+        bullets: [
+          "SEO-analys: indexering, laddningstid, sökord, innehåll och länkar. Läs mer om vår [SEO-analys](/tjanster/seo-analys).",
+          "Sökordsanalys: vilka sökord kunderna använder, hur svåra de är och vilken sida som ska ranka på vilket sökord.",
+          "Teknisk SEO: robots.txt, sitemap, omdirigeringar, strukturerad data och Core Web Vitals.",
+          "Innehåll: tjänstesidor, guider och texter som svarar först och förklarar sedan.",
+          "Lokal SEO: Google Företagsprofil och lokala sidor för de orter ni arbetar i.",
+          "Uppföljning: en månadsrapport med klick, visningar, placeringar och förfrågningar.",
+        ],
+      },
+      {
+        h2: "Vad är skillnaden mellan en SEO-konsult och en SEO-byrå?",
+        body: [
+          "En SEO-byrå har ofta flera roller, som säljare, projektledare och specialister, och arbetar med standardpaket. En SEO-konsult arbetar närmare kunden, ofta som en del av teamet, och tar ansvar för hela arbetet själv.",
+          "Vi är ett litet team, så ni får det bästa av båda: direktkontakt med de som gör jobbet och kompetens inom både SEO och webbutveckling. Vill ni ha ett större upplägg kan ni läsa om våra tjänster inom [SEO för företag](/tjanster/seo).",
+        ],
+      },
+      {
+        h2: "När behöver ett företag en SEO-konsult?",
+        body: ["En SEO-konsult gör störst nytta i de här lägena:"],
+        bullets: [
+          "Sajten får få besök från Google trots att ni har bra tjänster.",
+          "Trafiken har minskat efter en ny hemsida eller ett byte av plattform.",
+          "Ni vet inte vilka sökord ni ska satsa på eller vilka sidor som saknas.",
+          "Ni har en marknadsavdelning eller en utvecklare som behöver en tydlig plan.",
+          "Ni vill ha hjälp en kortare period i stället för ett långt byråavtal.",
+        ],
+      },
+      {
+        h2: "Hur arbetar vi som SEO-konsult?",
+        ordered: true,
+        body: ["Vi följer samma ordning i varje uppdrag, eftersom de första stegen avgör vad som ger mest:"],
+        bullets: [
+          "Vi går igenom era mål, era kunder och vad som har gjorts tidigare.",
+          "Vi analyserar sajten, sökorden och konkurrenterna som ligger före er.",
+          "Ni får en prioriterad plan med vad som ska göras först och varför.",
+          "Vi genomför åtgärderna, eller skriver tydliga instruktioner till er utvecklare.",
+          "Vi följer upp i Search Console och Analytics och justerar planen varje månad.",
+        ],
+      },
+      {
+        h2: "Hur lång tid tar det innan SEO ger resultat?",
+        body: [
+          "Tekniska fel som stoppar indexeringen kan ge effekt inom några veckor. Nya sidor och texter brukar ta några månader innan de når sin placering, och det går fortare i branscher med svag konkurrens.",
+          "Ingen kan ärligt lova en viss placering på Google. Vi lovar ett tydligt arbetssätt och visar varje månad vad som har gjorts och vad det har gett.",
+        ],
+      },
+      {
+        h2: "Vad kostar en SEO-konsult?",
+        body: [
+          "Priset beror på hur stor sajten är, hur mycket som behöver göras och hur hård konkurrensen är. Ni kan börja med en analys till fast pris och sedan välja om ni vill ha löpande hjälp.",
+          "Ni får en skriftlig offert efter ett kort möte, och ni betalar bara för arbete som ni har godkänt. Läs mer om prisnivåer på sidan [Priser](/priser).",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Vad gör en SEO-konsult?", a: "En SEO-konsult analyserar er webbplats och konkurrenterna, tar fram en plan och genomför förbättringar så att sajten syns högre i Googles organiska sökresultat." },
+      { q: "Vad är skillnaden mellan en SEO-konsult och en SEO-byrå?", a: "En konsult arbetar närmare kunden och tar ansvar för hela arbetet själv. En byrå har ofta fler roller och standardpaket. Hos oss pratar ni direkt med de som gör jobbet." },
+      { q: "Arbetar ni på distans?", a: "Ja. Vi arbetar med företag i hela Sverige och har alla möten via video." },
+      { q: "Kan ni göra åtgärderna själva?", a: "Ja. Vi bygger också webbplatser, så vi kan göra de flesta åtgärderna i WordPress, Shopify, WooCommerce och Next.js." },
+      { q: "Behöver vi binda oss länge?", a: "Nej. Bindningstiden står i offerten, och vi rekommenderar inte långa avtal innan ni har sett vad arbetet ger." },
+      { q: "Kan ni lova en förstaplats på Google?", a: "Nej, det kan ingen ärligt lova. Vi lovar ett tydligt arbetssätt och en rapport varje månad." },
+      { q: "Hur snabbt svarar ni?", a: "Inom en arbetsdag, oftast med ett förslag på tid för ett kort videomöte." },
     ],
   },
   {
