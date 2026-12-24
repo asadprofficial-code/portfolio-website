@@ -100,7 +100,7 @@ export const EN_PAGES = [
         h2: "How long does technical SEO take to show results?",
         body: [
           "Some fixes show within days, such as removing an accidental noindex tag or fixing a blocked section in robots.txt. Most changes need Google to recrawl the affected pages, which usually takes a few weeks on a small site and longer on a large one.",
-          "Technical SEO removes what holds your pages back. It works best together with useful content and a few good links, which we can also help with.",
+          "Technical SEO removes what holds your pages back. It works best together with useful content and a few good links. See our [SEO content writing services](/en-us/seo-content-writing-services) for the content side.",
         ],
       },
       {
@@ -213,6 +213,7 @@ export const EN_PAGES = [
         h2: "How long does local SEO take?",
         body: [
           "Fixes to your Google Business Profile and website can make a difference within a few weeks. Ranking in the map pack in a competitive town usually takes several months of steady work on reviews, citations and local pages.",
+          "Strong location and service pages help a lot. Our [SEO content writing services](/en-gb/seo-content-writing-services) cover the writing if you have no time for it.",
           "We show you the progress every month, area by area, so you can see where you are moving and where you are not.",
         ],
       },
@@ -363,6 +364,450 @@ export const EN_PAGES = [
     contactLead:
       "Email us your business name, website and the cities you want to rank in. We will reply within one business day with the most important fixes. It is free and there is no obligation.",
     mailSubject: "Free local SEO check (Canada)",
+  },
+  {
+    path: "/en-gb/seo-content-writing-services",
+    hreflang: "en-GB",
+    ogLocale: "en_GB",
+    country: "United Kingdom",
+    serviceType: "SEO content writing",
+    metaTitle: "SEO Content Writing Services for UK Businesses",
+    metaDescription:
+      "SEO content writing services for UK businesses: service pages, blog posts and guides written in UK English, built on keyword research and ready to rank.",
+    h1: "SEO Content Writing Services for UK Businesses",
+    tagline: "Service pages, blog posts and guides that answer what your customers search for, written in UK English.",
+    intro:
+      "SEO content writing services give you pages that rank on Google and turn readers into enquiries. We research what your customers type into Google, look at the pages that already rank, and write content that answers the question first and explains the detail after. Every piece is written by a person, checked against the brief and delivered ready to publish.",
+    heroImage: "/img/content-writing-workspace.webp",
+    ctaLabel: "Get a free content review",
+    bullets: [
+      "Service and location pages that explain what you do and why customers should choose you.",
+      "Blog posts and guides that answer the questions your customers ask.",
+      "Keyword research and a content brief behind every piece.",
+      "Titles, meta descriptions, headings and internal links included.",
+      "Written in UK English, edited by a person, ready for WordPress or any CMS.",
+    ],
+    sections: [
+      {
+        h2: "What are SEO content writing services?",
+        body: [
+          "SEO content writing is writing web pages so that they match what people search for and answer it better than the pages that rank today. It sits between copywriting and SEO: the words have to persuade a reader, and the structure has to help Google understand what the page is about.",
+          "Good SEO content does not repeat a keyword over and over. It covers the topic properly, uses the words your customers use, answers their questions in a clear order and links to the other pages on your site that help them take the next step.",
+        ],
+      },
+      {
+        h2: "Which types of content do we write?",
+        body: ["We write the content that brings in traffic and enquiries for service businesses:"],
+        table: {
+          head: ["Content type", "Purpose", "Typical length"],
+          rows: [
+            ["Service pages", "Rank for what you sell and turn visitors into enquiries", "900 to 1,500 words"],
+            ["Location pages", "Rank in the towns and areas you serve, with real local detail", "700 to 1,200 words"],
+            ["Blog posts", "Answer questions and lead readers to your services", "1,000 to 2,000 words"],
+            ["Guides", "Cover a topic in depth and earn links", "2,000 words or more"],
+            ["Existing page rewrites", "Improve pages that rank on page two or have dropped", "Depends on the page"],
+          ],
+        },
+        after: ["Length follows the topic and the pages that already rank, not a fixed word count."],
+      },
+      {
+        h2: "How do we write content that ranks?",
+        ordered: true,
+        body: ["Every piece goes through the same steps:"],
+        bullets: [
+          "Keyword research: the main keyword, related terms and the questions people ask.",
+          "Search intent: what the people searching want, judged from the pages Google shows today.",
+          "Brief: headings, the points to cover, internal links and the call to action.",
+          "Writing: the answer first, then the detail, in plain UK English.",
+          "On-page SEO: title, meta description, headings, image alt text and schema suggestions.",
+          "Edit and check: facts, readability and the brief, before you see it.",
+        ],
+      },
+      {
+        h2: "Why does answer-first content work better?",
+        body: [
+          "Most searchers want an answer quickly. Pages that put the answer in the first paragraph keep readers on the page, and they are easier for Google and AI search tools to quote in featured snippets and AI Overviews.",
+          "We write headings as the questions people actually ask and answer each one straight away, then add examples, tables and steps underneath for readers who want more.",
+        ],
+      },
+      {
+        h2: "Do you use AI to write the content?",
+        body: [
+          "We use tools for research, such as finding questions and checking which topics competing pages cover. The writing itself is done and edited by a person, because AI text on its own tends to be generic, can contain mistakes and rarely says anything a competitor has not said already.",
+          "What makes content rank and convert is detail only your business has: how you work, what your customers ask, the problems you see every week. We get that from a short call with you and put it into the page.",
+        ],
+      },
+      {
+        h2: "Who are our SEO content writing services for?",
+        body: ["Content writing helps most when one of these applies:"],
+        bullets: [
+          "Your website has thin service pages that say little more than the service name.",
+          "You rank on page two for important searches and need better pages to move up.",
+          "You know you should publish regularly but have no time to write.",
+          "You work with an SEO agency or developer and need someone to write the pages.",
+          "You want content that also shows up in AI search answers.",
+        ],
+      },
+      {
+        h2: "How much do SEO content writing services cost in the UK?",
+        body: [
+          "The price depends on the type of content, the length, how much research the topic needs and how many pieces you order. A single service page needs a different amount of work from a monthly plan of blog posts.",
+          "Send us what you need and you get a written quote in GBP before any writing starts. Every piece includes one round of changes.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Tell us which pages or topics you need and send us your website address.",
+      "We review your current content and email you the biggest opportunities within one working day.",
+      "You approve a written quote in GBP, and we start with the keyword research and briefs.",
+    ],
+    faq: [
+      { q: "What is SEO content writing?", a: "Writing web pages so that they match what people search for on Google, answer it clearly and are structured so that search engines understand them." },
+      { q: "Do you write in UK English?", a: "Yes. We use UK spelling and phrasing, such as optimise and enquiries, and write for UK readers." },
+      { q: "Do you do the keyword research?", a: "Yes. Every piece starts with keyword research and a brief, so you know which search it targets and why." },
+      { q: "Can you upload the content to our website?", a: "Yes. We can publish to WordPress and most other systems, including headings, images, meta data and internal links." },
+      { q: "Is the content written by AI?", a: "No. We use tools for research, but the writing and editing are done by a person, with details from your business." },
+      { q: "Can you rewrite our existing pages?", a: "Yes. Improving pages that already rank on page two is often the fastest way to more traffic." },
+      { q: "How many changes are included?", a: "One round of changes is included in every piece. More rounds can be agreed in the quote." },
+      { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. We guarantee content that is researched, written for your customers and built to compete with the pages that rank today." },
+    ],
+    contactTitle: "Get a free content review",
+    contactLead:
+      "Email us your website address and the pages or topics you have in mind. We will reply within one working day with the content changes that would make the biggest difference. It is free and there is no commitment.",
+    mailSubject: "Free content review (UK content writing)",
+  },
+  {
+    path: "/en-us/seo-content-writing-services",
+    hreflang: "en-US",
+    ogLocale: "en_US",
+    country: "United States",
+    serviceType: "SEO content writing",
+    metaTitle: "SEO Content Writing Services That Rank and Convert",
+    metaDescription:
+      "SEO content writing and copywriting services for US businesses: service pages, blog posts and guides based on keyword research, written and edited by people.",
+    h1: "SEO Content Writing Services That Rank and Convert",
+    tagline: "Researched, human-written content for service businesses that want more organic traffic and more leads.",
+    intro:
+      "Our SEO content writing services turn your services and expertise into pages that rank on Google and bring in leads. Each piece starts with keyword research and a look at what already ranks, then gets written by a person in clear American English, with the answer up front and the details below. You get content that is ready to publish, not a draft you have to fix.",
+    heroImage: "/img/content-writing-workspace.webp",
+    ctaLabel: "Get a free content audit",
+    bullets: [
+      "SEO copywriting for service pages, landing pages and location pages.",
+      "Blog posts and long-form guides built around real search demand.",
+      "A keyword brief for every piece, shared with you before writing starts.",
+      "Optimized titles, meta descriptions, headings and internal links.",
+      "Human writing and editing, with details from your business.",
+    ],
+    sections: [
+      {
+        h2: "What do SEO content writing services include?",
+        body: [
+          "SEO content writing services cover the research, writing and optimization of web content that is meant to rank in search. That means choosing the right keyword for each page, understanding what people searching for it expect, and writing a page that meets that need better than the current results.",
+          "It also includes the parts readers rarely notice: a title tag that earns the click, headings that follow the questions people ask, internal links to related pages and a clear next step at the end.",
+        ],
+      },
+      {
+        h2: "What is the difference between SEO content writing and SEO copywriting?",
+        body: [
+          "The terms overlap, and many people use them for the same thing. In general, SEO copywriting describes pages that sell, such as service pages and landing pages, while SEO content writing describes pages that inform, such as blog posts and guides.",
+          "We do both. A service page needs persuasive copy and proof that you can do the job. A blog post needs a complete, accurate answer and a natural path to your services. Each one gets the style it needs.",
+        ],
+      },
+      {
+        h2: "Which content do we write for service businesses?",
+        body: ["These are the pieces that usually bring in the most organic leads:"],
+        bullets: [
+          "Core service pages for each service you sell.",
+          "Location pages for the cities and areas you serve, each written separately.",
+          "Comparison and pricing guides that help buyers decide.",
+          "How-to articles and answers to common customer questions.",
+          "Rewrites of existing pages that rank on page two or have lost traffic.",
+          "Content for AI search, with clear answers that tools like AI Overviews can quote.",
+        ],
+      },
+      {
+        h2: "How does our SEO writing process work?",
+        ordered: true,
+        body: ["Every piece follows the same process, so quality does not depend on luck:"],
+        bullets: [
+          "We agree on the target keyword and the goal of the page with you.",
+          "We study the top results to see what they cover and what they miss.",
+          "We send you a brief with the outline, questions to answer and internal links.",
+          "A writer drafts the piece, answer first, using details from your business.",
+          "An editor checks facts, readability, SEO elements and the brief.",
+          "You review it, request one round of changes and receive the final version.",
+        ],
+      },
+      {
+        h2: "How do you make content sound like our business?",
+        body: [
+          "Before we write, we have a short call or read your notes to learn how you work, who your customers are and the questions they ask. We also look at your existing pages, emails or brochures to match your tone.",
+          "Specific details make content trustworthy and hard to copy: how your process works, what a typical project looks like, what customers often get wrong. That is what separates pages that convert from generic text.",
+        ],
+      },
+      {
+        h2: "Do you write with AI tools?",
+        body: [
+          "We use software for research tasks such as collecting questions, checking topic coverage and spotting gaps. The writing and editing are done by people. Text generated by AI alone is usually generic and can include errors, which does not help you rank or win customers.",
+          "If your pages also have crawling or speed problems, our [technical SEO services](/en-us/technical-seo-services) fix those first, so the new content can rank.",
+        ],
+      },
+      {
+        h2: "How much do SEO content writing services cost?",
+        body: [
+          "Pricing depends on the type and length of content, the research required and the number of pieces. One service page and a monthly blog plan are priced differently.",
+          "You get a written quote in USD before we start, and each piece includes one round of revisions. There is no long contract.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Send us your website and the pages or topics you need.",
+      "We review your content and email you the biggest opportunities within one business day.",
+      "You approve a written quote in USD, and we start with the keyword briefs.",
+    ],
+    faq: [
+      { q: "What are SEO content writing services?", a: "Research, writing and optimization of web pages, such as service pages and blog posts, so they rank on Google and turn visitors into leads." },
+      { q: "Do you offer SEO copywriting for service pages?", a: "Yes. We write service pages, landing pages and location pages that are optimized for search and written to convert." },
+      { q: "Who does the keyword research?", a: "We do. Each piece comes with a keyword brief that we share with you before writing starts." },
+      { q: "Is your content written by people?", a: "Yes. We use tools for research, but a person writes and edits every piece." },
+      { q: "Can you publish the content on our site?", a: "Yes. We can publish to WordPress and most other content management systems, including images, meta data and links." },
+      { q: "How long does it take to write a page?", a: "It depends on the length and research needed. The quote includes a delivery date for each piece." },
+      { q: "How many revisions are included?", a: "One round of revisions is included with every piece. More can be agreed in the quote." },
+      { q: "Do you guarantee first page rankings?", a: "No one can honestly guarantee rankings. We deliver researched content built to compete with the pages that rank today." },
+    ],
+    contactTitle: "Get a free content audit",
+    contactLead:
+      "Email us your website and the pages or topics you have in mind. We will reply within one business day with the content changes that would help most. It is free and there is no obligation.",
+    mailSubject: "Free content audit (US content writing)",
+  },
+  {
+    path: "/en-gb/saas-seo-agency",
+    hreflang: "en-GB",
+    ogLocale: "en_GB",
+    country: "United Kingdom",
+    serviceType: "SaaS SEO",
+    metaTitle: "SaaS SEO Agency for B2B Software Companies",
+    metaDescription:
+      "SaaS SEO agency for UK software companies: keyword research by funnel stage, feature and comparison pages, technical SEO and content that brings in sign-ups.",
+    h1: "SaaS SEO Agency for B2B Software Companies",
+    tagline: "Organic growth for software companies: the right keywords, the right pages and content that brings in trials and demos.",
+    intro:
+      "A SaaS SEO agency helps software companies win sign-ups, trials and demo requests from Google instead of paying for every click. We map the searches your buyers make at each stage, from the problem they have to the tools they compare, and build the feature, use case, comparison and guide pages that answer them. You work directly with the people doing the work.",
+    heroImage: "/img/seo-dashboard.webp",
+    ctaLabel: "Get a free SaaS SEO review",
+    bullets: [
+      "Keyword research organised by funnel stage and buyer intent.",
+      "Feature, use case, integration and comparison pages.",
+      "Alternatives and versus pages for your competitors' brand searches.",
+      "Technical SEO for marketing sites, docs and app subdomains.",
+      "Reporting tied to sign-ups and demos, not just traffic.",
+    ],
+    sections: [
+      {
+        h2: "What does a SaaS SEO agency do?",
+        body: [
+          "A SaaS SEO agency grows the organic traffic of a software company and, more importantly, the share of that traffic that becomes trials, demos and paying customers. The work combines keyword research, page planning, content, technical SEO and links, all shaped by how software is bought.",
+          "Software buyers rarely search for a product name first. They search for the problem, then for types of tools, then for comparisons and alternatives. A SaaS SEO plan makes sure you appear at each of those moments with a page that fits.",
+        ],
+      },
+      {
+        h2: "How is SaaS SEO different from normal SEO?",
+        body: ["Software brings a few challenges that a general SEO plan often misses:"],
+        bullets: [
+          "Many keywords have small volumes but very high value, so one well placed page can bring in serious revenue.",
+          "Buyers compare tools, so alternatives and versus pages are some of the best converting pages you can build.",
+          "Product features change often, so content needs a plan to stay accurate.",
+          "Marketing sites, help centres, docs and app pages often sit on different subdomains with different rules.",
+          "Success is measured in trials, demos and pipeline, not in traffic alone.",
+        ],
+      },
+      {
+        h2: "Which pages does a SaaS website need for SEO?",
+        body: ["We plan pages by the stage of the buyer journey they serve:"],
+        table: {
+          head: ["Funnel stage", "Page type", "Example search"],
+          rows: [
+            ["Bottom", "Alternatives and versus pages", "best alternative to a known tool"],
+            ["Bottom", "Feature and integration pages", "invoicing software with Xero integration"],
+            ["Middle", "Use case and industry pages", "project management software for agencies"],
+            ["Middle", "Comparison and best tools lists", "best help desk software for small teams"],
+            ["Top", "Guides and templates", "how to write a customer onboarding plan"],
+          ],
+        },
+        after: ["We usually start at the bottom of the funnel, because those pages bring in sign-ups fastest."],
+      },
+      {
+        h2: "How do we build a SaaS SEO strategy?",
+        ordered: true,
+        body: ["Every engagement follows the same order:"],
+        bullets: [
+          "Understand your product, your ideal customers and how they buy.",
+          "Research keywords for each funnel stage and check which competitors rank.",
+          "Find gaps: searches your competitors win and you have no page for.",
+          "Fix technical issues across your marketing site, docs and subdomains.",
+          "Build and improve pages in order of expected value.",
+          "Track rankings, sign-ups and demos, and adjust every month.",
+        ],
+      },
+      {
+        h2: "How do alternatives and comparison pages help?",
+        body: [
+          "When someone searches for an alternative to a well known tool, they are already looking to buy and are unhappy with what they have. A fair, useful page that explains how your product differs, who it suits better and how easy it is to switch can turn those searches into trials.",
+          "We write these pages honestly. Claims about competitors have to be accurate and up to date, both because buyers check and because misleading comparisons can break UK advertising rules.",
+        ],
+      },
+      {
+        h2: "Which SaaS companies do we work with?",
+        body: ["We work best with these teams:"],
+        bullets: [
+          "B2B SaaS companies that want organic growth alongside or instead of paid ads.",
+          "Startups that have product market fit and need a search plan from scratch.",
+          "Teams with a content writer or marketer who need SEO direction.",
+          "Products with a clear competitor set that buyers compare against.",
+          "Apps and plugins sold through marketplaces such as Shopify or WordPress.",
+        ],
+      },
+      {
+        h2: "How much does a SaaS SEO agency cost in the UK?",
+        body: [
+          "It depends on the size of your site, the number of pages to build and how competitive your category is. Most companies start with an audit and keyword strategy, then move to monthly work on content and technical fixes.",
+          "You get a written quote in GBP after a short video call, with a clear list of deliverables and no long contract.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Book a short video call and tell us about your product, customers and goals.",
+      "We review your site and competitors and email you the biggest opportunities within one working day.",
+      "You approve a written quote in GBP, and we start with the keyword strategy.",
+    ],
+    faq: [
+      { q: "What is a SaaS SEO agency?", a: "An agency that specialises in SEO for software companies, focusing on the searches buyers make and the pages that turn them into trials and demos." },
+      { q: "How long does SaaS SEO take to work?", a: "Technical fixes and improvements to existing pages can help within weeks. New pages usually take a few months to reach their position." },
+      { q: "Do you write the content?", a: "Yes. We write feature, use case, comparison and guide pages, or brief your in-house writers." },
+      { q: "Do you build alternatives and versus pages?", a: "Yes, and we keep them accurate and fair, because buyers check and misleading claims break advertising rules." },
+      { q: "Can you work with our developers?", a: "Yes. We write clear tickets for technical fixes, or make the changes ourselves on common platforms." },
+      { q: "Do you work with early stage startups?", a: "Yes, once you know who your customers are. Before that, keyword research is less reliable because the product may still change." },
+      { q: "How do you measure success?", a: "By organic sign-ups, trials and demo requests, alongside rankings and traffic for the pages we build." },
+      { q: "Do you buy links?", a: "No. We earn links through useful content, partners and digital PR, which is safer for your domain." },
+    ],
+    contactTitle: "Get a free SaaS SEO review",
+    contactLead:
+      "Email us your website and the competitors you are up against. We will reply within one working day with the biggest search opportunities we see. It is free and there is no commitment.",
+    mailSubject: "Free SaaS SEO review (UK)",
+  },
+  {
+    path: "/en-us/saas-seo-consultant",
+    hreflang: "en-US",
+    ogLocale: "en_US",
+    country: "United States",
+    serviceType: "SaaS SEO",
+    metaTitle: "SaaS SEO Consultant for B2B Software Startups",
+    metaDescription:
+      "Hire a SaaS SEO consultant who does the work: keyword strategy, comparison and feature pages, technical fixes and content that drives trials and demos.",
+    h1: "SaaS SEO Consultant for B2B Software Startups",
+    tagline: "Hands-on SEO for software companies, without the overhead of a big agency.",
+    intro:
+      "A SaaS SEO consultant works with your team to grow trials, demos and sign-ups from organic search. We build the keyword strategy, plan and write the pages that buyers look for, fix technical issues and report on what matters to your pipeline. You talk directly to the people doing the work, and you get a plan built for your product instead of a standard package.",
+    heroImage: "/img/seo-dashboard.webp",
+    ctaLabel: "Book a free SaaS SEO call",
+    bullets: [
+      "A keyword strategy mapped to your funnel and your product.",
+      "Bottom of funnel pages first: alternatives, comparisons and features.",
+      "Technical SEO for your marketing site, docs and subdomains.",
+      "Content written by us or briefs for your writers.",
+      "Monthly reporting on organic trials, demos and rankings.",
+    ],
+    sections: [
+      {
+        h2: "What does a SaaS SEO consultant do?",
+        body: [
+          "A SaaS SEO consultant plans and carries out the SEO work that grows a software company's organic pipeline. That covers keyword research, deciding which pages to build, writing or briefing content, fixing technical problems and measuring the results in sign-ups and demos.",
+          "Unlike a large agency, a consultant works closely with your team, often joining your Slack and planning sessions, and is directly responsible for the results.",
+        ],
+      },
+      {
+        h2: "When should you hire a SaaS SEO consultant instead of an agency?",
+        body: ["A consultant is usually the better fit in these situations:"],
+        bullets: [
+          "You are an early or growth stage startup with a lean marketing team.",
+          "You already have a writer or marketer and need strategy and direction.",
+          "You want one accountable person instead of account managers and handoffs.",
+          "You need flexible support for a few months rather than a long retainer.",
+          "Your product is technical and needs someone who learns it properly.",
+        ],
+      },
+      {
+        h2: "Which SaaS SEO work do we focus on first?",
+        body: ["We start with the work closest to revenue and move up the funnel from there:"],
+        table: {
+          head: ["Priority", "Work", "Why it comes first"],
+          rows: [
+            ["1", "Technical fixes on key pages", "Pages that cannot be crawled cannot rank"],
+            ["2", "Alternatives and versus pages", "Searchers are ready to switch and buy"],
+            ["3", "Feature and integration pages", "Buyers search for the capability they need"],
+            ["4", "Use case and industry pages", "Shows fit for specific teams"],
+            ["5", "Guides and templates", "Builds awareness and earns links over time"],
+          ],
+        },
+      },
+      {
+        h2: "How do we work with your team?",
+        ordered: true,
+        body: ["A typical engagement runs like this:"],
+        bullets: [
+          "Kickoff call to understand your product, ideal customers, competitors and goals.",
+          "Keyword and competitor research, delivered as a page plan ordered by value.",
+          "A technical review of your marketing site, docs and subdomains.",
+          "Page production: we write the pages or brief your writers and review their drafts.",
+          "Weekly or biweekly check-ins in your preferred channel.",
+          "A monthly report on rankings, organic trials, demos and next steps.",
+        ],
+      },
+      {
+        h2: "How do we choose keywords for a SaaS product?",
+        body: [
+          "Volume is not the main signal in SaaS. A keyword with 50 searches a month from buyers comparing tools can be worth more than one with 5,000 searches from students. We judge each keyword by intent, fit with your product and how hard it is to rank, checking the actual search results rather than relying on a difficulty score alone.",
+          "We also look at the searches your competitors already win and find the gaps where you have a better answer but no page.",
+        ],
+      },
+      {
+        h2: "What results can you expect from SaaS SEO?",
+        body: [
+          "Fixing technical problems and improving existing pages can show results within weeks. New comparison and feature pages often start bringing in trials within a few months, while guides take longer to build traffic and links.",
+          "No one can honestly promise specific rankings. What we promise is a clear plan, steady delivery and honest reporting on what is working.",
+        ],
+      },
+      {
+        h2: "How much does a SaaS SEO consultant cost?",
+        body: [
+          "It depends on how much work you need us to do versus your team, how many pages are planned and how competitive your category is. Many startups begin with a fixed price strategy and audit, then continue month by month.",
+          "You get a written quote in USD after a short call, with clear deliverables and no long contract.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Book a short video call about your product, customers and growth goals.",
+      "We review your site and competitors and email you the top opportunities within one business day.",
+      "You approve a written quote in USD, and we start with the keyword strategy.",
+    ],
+    faq: [
+      { q: "What does a SaaS SEO consultant do?", a: "Plans and carries out SEO for software companies: keyword strategy, page planning, content, technical fixes and reporting tied to trials and demos." },
+      { q: "Is a consultant better than an agency for SaaS?", a: "For lean startups and teams that already have writers, a consultant is often more flexible and more hands-on. Larger teams with many channels may prefer an agency." },
+      { q: "Do you write content or only plan it?", a: "Both. We write pages ourselves or brief and review your writers, depending on your team." },
+      { q: "Do you work with US SaaS companies?", a: "Yes. We work remotely with software companies across the United States and meet by video call." },
+      { q: "How quickly will we see results?", a: "Technical fixes and page improvements can help within weeks. New pages usually take a few months to rank." },
+      { q: "Do you need access to our analytics?", a: "Read access to Google Search Console and Google Analytics 4 helps us measure organic trials and demos accurately." },
+      { q: "Can you help with SEO for a Shopify or WordPress app?", a: "Yes. App listings and marketplace pages follow similar principles, and we can plan both your website and your listing." },
+      { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. We commit to a clear plan, consistent work and transparent reporting." },
+    ],
+    contactTitle: "Book a free SaaS SEO call",
+    contactLead:
+      "Email us your website and the competitors you want to beat. We will reply within one business day with the biggest opportunities we see and a time for a short call. It is free and there is no obligation.",
+    mailSubject: "Free SaaS SEO call (US consultant)",
   },
 ];
 
