@@ -1254,7 +1254,7 @@ export const EN_PAGES = [
     "metaDescription": "Meet the small team behind our SEO and web development work for US businesses: who we are, how we work and what we will never do.",
     "h1": "About us",
     "tagline": "A small SEO and web development team that works directly with its clients.",
-    "intro": "We are a small team that helps businesses get found on Google and turn visitors into enquiries. We work remotely with clients across the United States and in Sweden, and every client speaks directly with the people doing the work.",
+    "intro": "We are a small team that helps businesses get found on Google and turn visitors into inquiries. We work remotely with clients across the United States and in Sweden, and every client speaks directly with the people doing the work.",
     "heroImage": "/img/about-hero.webp",
     "ctaLabel": "Contact us",
     "teamTitle": "Who will you work with?",
@@ -1995,7 +1995,7 @@ export const EN_PAGES = [
     "metaDescription": "All our SEO and web services for US businesses in one place: what each service covers, who it suits and how to get a free first check.",
     "h1": "SEO and web services for US businesses",
     "tagline": "Everything we do, in one place, with a link to each service.",
-    "intro": "We help US businesses get found on Google and turn visitors into enquiries. Every service is delivered by the same small team, and you get a written quote in USD before any work starts. Pick the service that fits, or send us your website and we will tell you where to start.",
+    "intro": "We help US businesses get found on Google and turn visitors into inquiries. Every service is delivered by the same small team, and you get a written quote in USD before any work starts. Pick the service that fits, or send us your website and we will tell you where to start.",
     "heroImage": "/img/services-hero.webp",
     "ctaLabel": "Get a free SEO check",
     "sections": [
@@ -2083,13 +2083,13 @@ export const EN_PAGES = [
       {
         "h2": "Why do we use your information?",
         "body": [
-          "We use it only to reply to your enquiry and, if you ask, to send you a quote or carry out work for you."
+          "We use it only to reply to your inquiry and, if you ask, to send you a quote or carry out work for you."
         ]
       },
       {
         "h2": "How long do we keep your information?",
         "body": [
-          "Enquiries that do not lead to a project are deleted no later than 12 months after our last contact. Client records are kept for as long as the law requires for accounting."
+          "Inquiries that do not lead to a project are deleted no later than 12 months after our last contact. Client records are kept for as long as the law requires for accounting."
         ]
       },
       {
@@ -2356,7 +2356,7 @@ export const EN_PAGES = [
     serviceType: "SEO audit",
     metaTitle: "SEO Audit Services With a Prioritized Action Plan",
     metaDescription:
-      "Professional SEO audit services for US websites: technical, content, keyword, backlink and competitor analysis with a prioritized fix list and a walkthrough call.",
+      "SEO audit services for US websites: technical, content, keyword, backlink and competitor analysis with a prioritized fix list and a walkthrough call.",
     h1: "SEO Audit Services With a Prioritized Action Plan",
     tagline: "A manual, in-depth review of your site that tells you what to fix, in what order and why.",
     intro:
@@ -2563,7 +2563,7 @@ export const EN_PAGES = [
     serviceType: "Technical SEO",
     metaTitle: "Technical SEO Services for UK Business Websites",
     metaDescription:
-      "Technical SEO services for UK websites: indexing fixes, site speed, Core Web Vitals, schema, migrations and site structure, prioritised by impact and done for you.",
+      "Technical SEO services for UK websites: indexing fixes, site speed, Core Web Vitals, schema, migrations and site structure, prioritised by impact.",
     h1: "Technical SEO Services for UK Business Websites",
     tagline: "We fix the technical issues that stop Google from crawling, indexing and ranking your pages.",
     intro:
