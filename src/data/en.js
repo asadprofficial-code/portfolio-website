@@ -1875,6 +1875,8 @@ export const EN_PAGES = [
         ],
         "bullets": [
           "[Local SEO services](/en-gb/local-seo-services): Google Business Profile, location pages, citations and reviews for UK service businesses.",
+          "[Technical SEO services](/en-gb/technical-seo-services): indexing, site speed, schema and safe migrations.",
+          "[SEO audit services](/en-gb/seo-audit-services): a full review of your site with a prioritised action plan.",
           "[SEO content writing services](/en-gb/seo-content-writing-services): Service pages, blog posts and guides written in UK English.",
           "[SaaS SEO agency](/en-gb/saas-seo-agency): Keyword strategy, comparison and feature pages for software companies."
         ]
@@ -2004,6 +2006,7 @@ export const EN_PAGES = [
         ],
         "bullets": [
           "[Technical SEO services](/en-us/technical-seo-services): Crawling, indexing, site speed, schema and site structure.",
+          "[SEO audit services](/en-us/seo-audit-services): a full review of your site with a prioritized action plan.",
           "[SEO content writing services](/en-us/seo-content-writing-services): Service pages, landing pages and articles written and edited by people.",
           "[SaaS SEO consultant](/en-us/saas-seo-consultant): Keyword strategy and comparison, feature and use case pages for software."
         ]
@@ -2134,6 +2137,7 @@ export const EN_PAGES = [
         "bullets": [
           "[Local SEO company](/en-ca/local-seo-company): Google Business Profile, city pages, citations and reviews for Canadian businesses.",
           "[Technical SEO agency](/en-ca/technical-seo-agency): Audits, indexing fixes, site speed and bilingual site setup.",
+          "[SEO audit services](/en-ca/seo-audit-services): a full review with local and bilingual checks and a prioritized plan.",
           "[SEO content writing services](/en-ca/seo-content-writing-services): Service, city and blog pages in Canadian English, with French where needed.",
           "[SaaS SEO consultant](/en-ca/saas-seo-consultant): Keyword strategy and pages that bring in trials and demos for software companies."
         ]
@@ -2241,6 +2245,411 @@ export const EN_PAGES = [
     "contactTitle": "Questions about your information?",
     "contactLead": "Email us and we will reply within one business day.",
     "mailSubject": "Privacy question"
+  },
+  // ---------- SEO audit services x3 and UK technical SEO (batch 5) ----------
+  {
+    path: "/en-gb/seo-audit-services",
+    hreflang: "en-GB",
+    ogLocale: "en_GB",
+    country: "United Kingdom",
+    serviceType: "SEO audit",
+    metaTitle: "SEO Audit Services: A Clear Plan for Your Website",
+    metaDescription:
+      "SEO audit services for UK businesses: technical checks, keywords, content, links and competitors, delivered as a prioritised action plan in plain English.",
+    h1: "SEO Audit Services for UK Businesses",
+    tagline: "Find out exactly what holds your website back, and what to fix first.",
+    intro:
+      "An SEO audit is a full health check of your website's search performance. We review the technical set-up, your keywords and content, your links and the competitors that rank above you, then turn the findings into a prioritised action plan. You get clear answers in plain English, not a long export from a tool, and you can carry out the plan yourself, with your developer or with us.",
+    heroImage: "/img/seo-dashboard.webp",
+    ctaLabel: "Get a free mini audit",
+    bullets: [
+      "Technical review: indexing, speed, mobile, structured data and site structure.",
+      "Keyword review: what you rank for now and what you should rank for.",
+      "Content and on-page review of your most important pages.",
+      "Backlink and competitor review against the sites above you.",
+      "A prioritised action plan with effort and expected impact for each task.",
+    ],
+    sections: [
+      {
+        h2: "What is an SEO audit?",
+        body: [
+          "An SEO audit is a structured review of everything that affects how your website performs in Google. It answers three questions: what is stopping your pages from ranking, where are the biggest opportunities, and what should you do first.",
+          "A good audit combines data from Google Search Console, crawling tools and keyword tools with a manual review by someone who understands your business. Tools find issues; judgement decides which ones matter.",
+        ],
+      },
+      {
+        h2: "What do our SEO audit services include?",
+        body: ["Every audit covers five areas:"],
+        table: {
+          head: ["Area", "What we check", "Typical findings"],
+          rows: [
+            ["Technical", "Indexing, crawl errors, redirects, speed, mobile, schema", "Pages left out of Google, slow templates, duplicate URLs"],
+            ["Keywords", "Current rankings, missing topics, search intent", "Pages targeting the wrong keyword or none at all"],
+            ["On-page and content", "Titles, headings, depth, internal links", "Thin service pages, missing location pages"],
+            ["Links", "Referring domains, anchor text, toxic patterns", "Few links to key pages, risky past link building"],
+            ["Competitors", "Who ranks above you and why", "Content gaps and quick wins"],
+          ],
+        },
+      },
+      {
+        h2: "What does the audit report look like?",
+        body: [
+          "You receive a written report that starts with a one page summary: the five to ten changes that will make the biggest difference, in order. After that come the detailed findings for each area, with screenshots, affected URLs and clear instructions.",
+          "Every task is marked with who should do it (you, your developer or a writer), how much effort it takes and what impact we expect. We also walk you through the report on a video call, so nothing is left unclear.",
+        ],
+      },
+      {
+        h2: "When does a business need an SEO audit?",
+        body: ["An audit is the right first step in these situations:"],
+        bullets: [
+          "Traffic or enquiries from Google have dropped.",
+          "You are planning a new website or a move to a new platform.",
+          "You have invested in SEO but cannot see what it brings in.",
+          "A new competitor has overtaken you in the results.",
+          "You want an independent second opinion on your current agency's work.",
+        ],
+      },
+      {
+        h2: "How long does an SEO audit take?",
+        body: [
+          "A small business website of up to about 50 pages usually takes one to two weeks from access to report. Larger sites and online shops take longer, because there are more templates and URLs to check. You get a timeline with the quote.",
+        ],
+      },
+      {
+        h2: "What happens after the audit?",
+        body: [
+          "The plan is yours to use however you like. Many clients ask us to carry out the technical fixes and content changes, because we also build websites and write content, but there is no obligation. If you want ongoing help, see our [local SEO services](/en-gb/local-seo-services) and [SEO content writing services](/en-gb/seo-content-writing-services).",
+        ],
+      },
+      {
+        h2: "How much does an SEO audit cost in the UK?",
+        body: [
+          "The price depends on the size of your website and how deep the review needs to go. You get a fixed price in GBP before we start, so the cost does not grow during the work. The free mini audit below is a good way to see how we work first.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Email us your website address and what you want to improve.",
+      "We send a free mini audit with the three biggest issues within one working day.",
+      "If you want the full audit, you get a fixed price quote in GBP.",
+    ],
+    faq: [
+      { q: "What is included in an SEO audit?", a: "A technical review, a keyword review, an on-page and content review, a backlink review and a competitor review, turned into a prioritised action plan." },
+      { q: "How long does an SEO audit take?", a: "Usually one to two weeks for a small business website, longer for large sites and online shops." },
+      { q: "What access do you need?", a: "Read access to Google Search Console and Google Analytics 4. For the free mini audit we only need your website address." },
+      { q: "Will you fix the issues you find?", a: "If you want us to. We can carry out technical and content fixes, or brief your developer and writers." },
+      { q: "Is an automated SEO audit tool enough?", a: "Tools are useful for finding issues, but they list hundreds of warnings without telling you which ones matter. A manual review sets the priorities." },
+      { q: "How often should a website be audited?", a: "Once a year for most small businesses, and always before a redesign or platform change." },
+      { q: "Can you guarantee better rankings after the audit?", a: "No one can honestly guarantee rankings. The audit shows exactly what to change to give your pages the best chance." },
+    ],
+    contactTitle: "Get a free mini audit",
+    contactLead:
+      "Email us your website address and what you would like to improve. We will reply within one working day with the three biggest issues we see. It is free and there is no commitment.",
+    mailSubject: "Free mini SEO audit (UK)",
+  },
+  {
+    path: "/en-us/seo-audit-services",
+    hreflang: "en-US",
+    ogLocale: "en_US",
+    country: "United States",
+    serviceType: "SEO audit",
+    metaTitle: "SEO Audit Services With a Prioritized Action Plan",
+    metaDescription:
+      "Professional SEO audit services for US websites: technical, content, keyword, backlink and competitor analysis with a prioritized fix list and a walkthrough call.",
+    h1: "SEO Audit Services With a Prioritized Action Plan",
+    tagline: "A manual, in-depth review of your site that tells you what to fix, in what order and why.",
+    intro:
+      "Our SEO audit services give you a complete picture of how your website performs in search and what is holding it back. We combine data from Google Search Console and professional crawlers with a hands-on review, then deliver a prioritized action plan your team can start on the same day. Every audit ends with a walkthrough call so you know exactly what to do next.",
+    heroImage: "/img/seo-dashboard.webp",
+    ctaLabel: "Get a free mini audit",
+    bullets: [
+      "A full technical SEO audit, including indexing, speed and site architecture.",
+      "Keyword and content gap analysis against your top competitors.",
+      "Backlink profile review with risks and opportunities.",
+      "A prioritized fix list with effort and expected impact.",
+      "A walkthrough call with your team or developer.",
+    ],
+    sections: [
+      {
+        h2: "What does a professional SEO audit cover?",
+        body: [
+          "A professional SEO audit looks at the four things that decide whether a page ranks: whether search engines can crawl and index it, whether it matches what people search for, whether it is better than competing pages and whether other sites trust it enough to link to it.",
+          "Free tools can flag surface issues, but they cannot tell you which of their hundreds of warnings actually cost you traffic. That is what a manual audit adds.",
+        ],
+      },
+      {
+        h2: "What is included in our SEO audit?",
+        body: ["Every audit includes these parts:"],
+        bullets: [
+          "Technical audit: Search Console coverage, crawl errors, redirects, canonicals, Core Web Vitals, mobile usability, structured data and JavaScript rendering.",
+          "Keyword audit: current rankings, cannibalization, missed keywords and pages that target the wrong search intent.",
+          "Content audit: thin, outdated or duplicate pages and the topics competitors cover that you do not.",
+          "On-page audit: titles, meta descriptions, headings and internal linking on your key pages.",
+          "Backlink audit: referring domains, anchor text and any risky links from past campaigns.",
+          "Competitor analysis: the sites that outrank you, how they do it and where they are weak.",
+        ],
+      },
+      {
+        h2: "How do we prioritize the findings?",
+        body: ["Each finding gets a score so you can see at a glance what matters most:"],
+        table: {
+          head: ["Priority", "What it means", "Example"],
+          rows: [
+            ["Critical", "Blocks rankings right now", "Key pages set to noindex or blocked in robots.txt"],
+            ["High", "Large impact, reasonable effort", "Service pages competing for the same keyword"],
+            ["Medium", "Clear improvement over time", "Slow templates, weak internal links"],
+            ["Low", "Nice to have", "Minor schema warnings"],
+          ],
+        },
+        after: ["You start at the top and work down, so your effort goes where the return is highest."],
+      },
+      {
+        h2: "Who should get an SEO audit?",
+        body: ["An audit pays off most for these businesses:"],
+        bullets: [
+          "Companies whose organic traffic or leads have dropped.",
+          "Teams planning a redesign, rebrand or platform migration.",
+          "Businesses that have paid for SEO and want an honest second opinion.",
+          "Growing companies that need a roadmap before hiring SEO help.",
+          "Sites hit by a Google update that want to know why.",
+        ],
+      },
+      {
+        h2: "How long does an SEO audit take?",
+        body: [
+          "Most small and mid-size business sites take one to two weeks from the day we get access. Large sites and ecommerce stores take longer. The quote includes a delivery date.",
+        ],
+      },
+      {
+        h2: "Can you implement the fixes?",
+        body: [
+          "Yes. We build and fix WordPress, Shopify and custom sites, so we can carry out most technical changes ourselves. See our [technical SEO services](/en-us/technical-seo-services) and [SEO content writing services](/en-us/seo-content-writing-services). You are free to use the plan with your own team instead.",
+        ],
+      },
+      {
+        h2: "How much does an SEO audit cost?",
+        body: [
+          "Pricing depends on the size and complexity of your site. You get a fixed price in USD before we start, so there are no surprises. The free mini audit is a quick way to see how we work.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Email us your website and your main goals.",
+      "We send a free mini audit with your top three issues within one business day.",
+      "If you want the full audit, you get a fixed price quote in USD.",
+    ],
+    faq: [
+      { q: "What is an SEO audit?", a: "A complete review of the technical, content, keyword and backlink factors that affect how your site ranks, with a prioritized action plan." },
+      { q: "How much does an SEO audit cost?", a: "It depends on the size of your site. You get a fixed price quote in USD before work starts." },
+      { q: "How long does it take?", a: "Usually one to two weeks for small and mid-size sites, longer for large sites." },
+      { q: "What do you need from us?", a: "Read access to Google Search Console and Google Analytics 4. The free mini audit needs only your URL." },
+      { q: "Do you fix the problems too?", a: "Yes, if you want. We implement technical and content fixes or brief your developers." },
+      { q: "Why not just use a free audit tool?", a: "Free tools list issues without context. A manual audit tells you which ones cost you traffic and what to do first." },
+      { q: "Do you guarantee rankings after the audit?", a: "No one can honestly guarantee rankings. The audit gives you the clearest path to better results." },
+    ],
+    contactTitle: "Get a free mini audit",
+    contactLead:
+      "Email us your website and main goals. We will reply within one business day with the three biggest issues we see. It is free and there is no obligation.",
+    mailSubject: "Free mini SEO audit (US)",
+  },
+  {
+    path: "/en-ca/seo-audit-services",
+    hreflang: "en-CA",
+    ogLocale: "en_CA",
+    country: "Canada",
+    serviceType: "SEO audit",
+    metaTitle: "SEO Audit Services for Canadian Websites",
+    metaDescription:
+      "SEO audit services for Canadian businesses: technical, local, content and link review with a prioritized plan, including bilingual English and French sites.",
+    h1: "SEO Audit Services for Canadian Websites",
+    tagline: "A clear, prioritized plan for your website, including local and bilingual checks.",
+    intro:
+      "Our SEO audit services show Canadian businesses what is holding their website back in Google and what to fix first. We check the technical set-up, local signals, content, links and the competitors in your city, and for bilingual sites the English and French versions. You receive a prioritized plan in plain language and a walkthrough call to go through it.",
+    heroImage: "/img/seo-dashboard.webp",
+    ctaLabel: "Get a free mini audit",
+    bullets: [
+      "Technical review of indexing, speed, mobile and site structure.",
+      "Local review: Google Business Profile, city pages and citations.",
+      "Content and keyword review based on Canadian search data.",
+      "English and French setup checked for bilingual sites.",
+      "A prioritized plan with effort and expected impact.",
+    ],
+    sections: [
+      {
+        h2: "What is an SEO audit?",
+        body: [
+          "An SEO audit is a detailed review of everything that affects your website's visibility on Google. It finds the problems that block rankings, the opportunities you are missing and the order in which to tackle them.",
+          "For many Canadian businesses local search matters as much as the website itself, so our audits always include your Google Business Profile and local signals.",
+        ],
+      },
+      {
+        h2: "What do we check in a Canadian SEO audit?",
+        table: {
+          head: ["Area", "What we review"],
+          rows: [
+            ["Technical", "Indexing, crawl errors, redirects, speed, mobile and structured data"],
+            ["Local", "Google Business Profile, city pages, NAP consistency on Canadian directories"],
+            ["Keywords", "Canadian search volumes, intent and gaps against local competitors"],
+            ["Content", "Service and city pages, thin or duplicate content"],
+            ["Language", "Hreflang, URL structure and French content for bilingual sites"],
+            ["Links", "Referring domains, Canadian links and risky patterns"],
+          ],
+        },
+        body: ["Our audits cover six areas:"],
+      },
+      {
+        h2: "Why use Canadian search data?",
+        body: [
+          "Search volumes and competition in Canada are often very different from the United States. A keyword that is impossible in the US can be easy to win in Calgary or Halifax, and Canadians sometimes use different terms and spelling. We base every recommendation on Canadian data and the results Google shows to Canadian searchers.",
+        ],
+      },
+      {
+        h2: "What does the report include?",
+        body: [
+          "The report opens with a short summary of the most important changes, in order. Detailed findings follow, with affected pages and clear instructions, and each task is marked with effort, expected impact and who should do it. We go through the report with you on a video call.",
+        ],
+      },
+      {
+        h2: "When should you order an SEO audit?",
+        body: ["An audit is worth it when:"],
+        bullets: [
+          "Your traffic or calls from Google have dropped.",
+          "You are about to redesign or move your website.",
+          "You are adding French pages or a new city.",
+          "You want a second opinion on your current SEO provider.",
+          "You are starting SEO and need a plan.",
+        ],
+      },
+      {
+        h2: "What happens after the audit?",
+        body: [
+          "You can carry out the plan yourself, with your developer or with us. We can fix technical issues through our [technical SEO agency service](/en-ca/technical-seo-agency) and build local visibility with our [local SEO company service](/en-ca/local-seo-company).",
+        ],
+      },
+      {
+        h2: "How much does an SEO audit cost in Canada?",
+        body: [
+          "The cost depends on the size of your website, the number of locations and whether it is bilingual. You get a fixed price in CAD before work starts.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Email us your website and the cities you serve.",
+      "We send a free mini audit with your three biggest issues within one business day.",
+      "If you want the full audit, you get a fixed price quote in CAD.",
+    ],
+    faq: [
+      { q: "What does an SEO audit include?", a: "A technical, local, keyword, content, language and link review, with a prioritized action plan." },
+      { q: "Do you audit bilingual websites?", a: "Yes. We check hreflang, URL structure and the French content for English and French sites." },
+      { q: "How long does an audit take?", a: "Usually one to two weeks for a small business website." },
+      { q: "Do you check our Google Business Profile?", a: "Yes, local signals are part of every Canadian audit." },
+      { q: "Can you fix the issues you find?", a: "Yes, if you want. We can carry out the fixes or brief your developer." },
+      { q: "Do you work with businesses across Canada?", a: "Yes. We work remotely with businesses in every province and territory." },
+      { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. The audit shows the clearest path to better results." },
+    ],
+    contactTitle: "Get a free mini audit",
+    contactLead:
+      "Email us your website and the cities you serve. We will reply within one business day with the three biggest issues we see. It is free and there is no obligation.",
+    mailSubject: "Free mini SEO audit (Canada)",
+  },
+  {
+    path: "/en-gb/technical-seo-services",
+    hreflang: "en-GB",
+    ogLocale: "en_GB",
+    country: "United Kingdom",
+    serviceType: "Technical SEO",
+    metaTitle: "Technical SEO Services for UK Business Websites",
+    metaDescription:
+      "Technical SEO services for UK websites: indexing fixes, site speed, Core Web Vitals, schema, migrations and site structure, prioritised by impact and done for you.",
+    h1: "Technical SEO Services for UK Business Websites",
+    tagline: "We fix the technical issues that stop Google from crawling, indexing and ranking your pages.",
+    intro:
+      "Technical SEO services make sure Google can reach, read and index every page that matters on your website. We find the problems, rank them by their effect on traffic and enquiries, and then fix them ourselves or give your developer clear instructions. You get plain English explanations and a short report on every change.",
+    heroImage: "/img/web-dev-workspace.webp",
+    ctaLabel: "Get a free technical check",
+    bullets: [
+      "Indexing fixes: robots.txt, sitemaps, canonicals, noindex and redirects.",
+      "Site speed and Core Web Vitals, measured on mobile.",
+      "Structured data for your business, services and FAQs.",
+      "Safe website migrations with full redirect maps.",
+      "Fixes done by us on WordPress, Shopify and custom sites.",
+    ],
+    sections: [
+      {
+        h2: "What do technical SEO services involve?",
+        body: [
+          "Technical SEO is the work on the structure and code of a website that decides whether search engines can crawl and index it properly. It sits underneath content and links: if Google cannot reach a page or sees five versions of it, the best copy in the world will not rank.",
+          "Typical work includes fixing indexing problems, cleaning up redirects and duplicate URLs, speeding up templates, adding structured data and making sure important pages are only a few clicks from the homepage.",
+        ],
+      },
+      {
+        h2: "Which technical issues do we see most on UK websites?",
+        table: {
+          head: ["Issue", "Why it matters", "Our fix"],
+          rows: [
+            ["Crawled but not indexed pages", "Pages exist but never appear in Google", "Improve content and internal links, fix canonicals"],
+            ["Redirect chains after redesigns", "Lost link value and slower crawling", "One clean 301 from each old URL"],
+            ["Slow page builders and plugins", "Poor Core Web Vitals on mobile", "Lighter templates, image compression, caching"],
+            ["Duplicate URLs", "Rankings split between versions", "Canonical tags and parameter rules"],
+            ["No structured data", "No rich results, weaker understanding", "LocalBusiness, Service, Article and FAQ schema"],
+          ],
+        },
+        body: ["These problems come up again and again:"],
+      },
+      {
+        h2: "How do we keep rankings safe during a website migration?",
+        body: [
+          "Most traffic losses after a new website come from missing or wrong redirects. Before launch we list every URL that has traffic or links, map it to its new address and test the redirects on a staging site. After launch we check Google Search Console every week until the new URLs have taken over.",
+          "If you are planning a redesign or a move to a new platform, involve us before the new site is built, not after.",
+        ],
+      },
+      {
+        h2: "How do our technical SEO services work?",
+        ordered: true,
+        body: ["Every project follows the same steps:"],
+        bullets: [
+          "Read access to Google Search Console and Google Analytics 4.",
+          "A full crawl plus a manual review of templates and key pages.",
+          "A prioritised plan agreed with you before any change is made.",
+          "Fixes made by us, or detailed tickets for your developer.",
+          "Checks in Search Console after each change and a monthly summary.",
+        ],
+      },
+      {
+        h2: "Is technical SEO a one-off job or ongoing?",
+        body: [
+          "Both are possible. Many sites need a one-off clean-up after an [SEO audit](/en-gb/seo-audit-services) and then only occasional checks. Larger sites, online shops and sites that publish often benefit from monthly monitoring, because new pages, plugins and updates keep creating new issues.",
+        ],
+      },
+      {
+        h2: "How much do technical SEO services cost in the UK?",
+        body: [
+          "The price depends on the size of the site, the platform and how many fixes we make ourselves. You get a written quote in GBP before any work starts, and you only pay for work you have approved.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Email us your website address and what worries you, such as a traffic drop.",
+      "We run a free technical check and reply within one working day.",
+      "If you want our help, you get a written quote in GBP before any work starts.",
+    ],
+    faq: [
+      { q: "What are technical SEO services?", a: "Work on a website's structure and code so that search engines can crawl, index and understand it: indexing, speed, redirects, duplicate URLs, schema and site structure." },
+      { q: "Do I need technical SEO if my site is new?", a: "Yes. Fixing the basics at launch is far cheaper than fixing them later, especially redirects and structure." },
+      { q: "Can you work on WordPress and Shopify?", a: "Yes, and on custom sites built with frameworks such as Next.js." },
+      { q: "Can you help with a website migration?", a: "Yes. We map every old URL, set up 301 redirects and monitor Search Console after launch." },
+      { q: "How long until technical fixes help?", a: "Some fixes work within days. Most take a few weeks because Google has to recrawl the pages." },
+      { q: "Do you work with businesses across the UK?", a: "Yes. We work remotely with businesses in England, Scotland, Wales and Northern Ireland." },
+      { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. Technical SEO removes what holds your pages back." },
+    ],
+    contactTitle: "Get a free technical check",
+    contactLead:
+      "Email us your website address and what you want to fix. We will reply within one working day with the most important technical issues. It is free and there is no commitment.",
+    mailSubject: "Free technical SEO check (UK)",
   },
 ];
 
