@@ -1534,6 +1534,714 @@ export const EN_PAGES = [
     "contactLead": "Send your website address and a short description of what you need. We reply within one business day.",
     "mailSubject": "Free SEO check (Canada)"
   },
+  // ---------- Canada service pages (batch 4) ----------
+  {
+    path: "/en-ca/technical-seo-agency",
+    hreflang: "en-CA",
+    ogLocale: "en_CA",
+    country: "Canada",
+    serviceType: "Technical SEO",
+    metaTitle: "Technical SEO Agency for Canadian Websites",
+    metaDescription:
+      "Technical SEO agency for Canadian businesses: audits, indexing fixes, site speed, schema and bilingual site setup, with a prioritized plan and quotes in CAD.",
+    h1: "Technical SEO Agency for Canadian Websites",
+    tagline: "We fix the technical problems that keep your pages out of Google, starting with the ones that cost you the most traffic.",
+    intro:
+      "A technical SEO agency makes sure Google can crawl, index and understand every important page on your website. We audit your site, rank each issue by its impact, and then fix it ourselves or give your developer clear instructions. For Canadian sites we also check the setup of English and French versions, so the right page shows to the right searcher.",
+    heroImage: "/img/seo-dashboard.webp",
+    ctaLabel: "Get a free technical SEO check",
+    bullets: [
+      "A full technical SEO audit with every issue prioritized by impact.",
+      "Fixes for indexing, redirects, duplicate pages and broken links.",
+      "Site speed and Core Web Vitals on mobile.",
+      "Hreflang and URL setup for English and French versions.",
+      "Work done on WordPress, Shopify and custom sites, or tickets for your developer.",
+    ],
+    sections: [
+      {
+        h2: "What does a technical SEO agency do?",
+        body: [
+          "A technical SEO agency works on the foundation of your website: whether search engines can reach your pages, read them correctly and store them in their index. Good content cannot rank if Google cannot crawl it, or if several versions of the same page compete with each other.",
+          "The work covers indexing, site structure, page speed, structured data, redirects and anything else that affects how search engines handle your site as a whole.",
+        ],
+      },
+      {
+        h2: "Which technical problems do we find most often on Canadian sites?",
+        body: ["These issues come up again and again on small and mid-size Canadian business websites:"],
+        table: {
+          head: ["Problem", "Effect", "Fix"],
+          rows: [
+            ["English and French pages not linked", "Google shows the wrong language or treats pages as duplicates", "Correct hreflang tags and a clear URL structure such as /fr/"],
+            ["Pages excluded from the index", "Important service or city pages never rank", "Remove blocks, improve internal links, fix canonicals"],
+            ["Slow mobile pages", "Weak Core Web Vitals and lost visitors", "Image compression, caching, fewer scripts and plugins"],
+            ["Old URLs without redirects", "Lost rankings after a redesign", "One 301 redirect per old URL"],
+            ["Missing schema", "No rich results, weaker local signals", "LocalBusiness, Service and FAQ structured data"],
+          ],
+        },
+      },
+      {
+        h2: "What is included in our technical SEO audit?",
+        body: ["Each audit covers the same areas, so nothing is missed:"],
+        bullets: [
+          "Indexing: Google Search Console reports, robots.txt, XML sitemaps and noindex tags.",
+          "Crawl health: status codes, redirect chains and broken internal links.",
+          "Duplicate content: canonical tags, URL parameters and www or https versions.",
+          "Speed and Core Web Vitals, measured on mobile.",
+          "Structured data: errors and missed opportunities.",
+          "Language setup: hreflang, language switchers and translated URLs.",
+          "Site architecture: click depth, orphan pages and internal links.",
+        ],
+        after: ["You receive a prioritized list in plain language: what to fix, why it matters and who should do it."],
+      },
+      {
+        h2: "How do you set up a bilingual site for SEO?",
+        body: [
+          "Each language should have its own URL, such as example.ca/ for English and example.ca/fr/ for French, never the same URL that switches language by script. Every page then lists its other language version with hreflang tags, and both versions link to each other.",
+          "The French pages should be written from French keyword research, because French Canadian searchers often use different terms from a direct translation. We set up the structure and can plan the French content with you.",
+        ],
+      },
+      {
+        h2: "How does our technical SEO process work?",
+        ordered: true,
+        body: ["Every project follows the same order:"],
+        bullets: [
+          "Read access to Google Search Console and Google Analytics 4.",
+          "A full crawl and a manual review of your templates and key pages.",
+          "A prioritized plan agreed with you before work starts.",
+          "Fixes made by us or detailed tickets for your developer.",
+          "Checks in Search Console after each change, and a short monthly report.",
+        ],
+      },
+      {
+        h2: "How long until technical fixes show results?",
+        body: [
+          "Some fixes work within days, such as removing an accidental block on important pages. Most changes take a few weeks, because Google has to recrawl the affected pages first. Larger sites take longer.",
+          "Technical SEO removes what holds your site back. It works best alongside strong pages and local signals, which our [local SEO company service](/en-ca/local-seo-company) covers.",
+        ],
+      },
+      {
+        h2: "How much does a technical SEO agency cost in Canada?",
+        body: [
+          "The cost depends on the size of your website, the platform and how many fixes we carry out ourselves. Most clients start with a one-time audit and decide afterwards about ongoing work.",
+          "You get a written quote in CAD after a short video call. You only pay for work you approve, and there is no long contract.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Send us your website address and what worries you, such as a traffic drop.",
+      "We run a free first check and email you the main issues within one business day.",
+      "If you want the full audit or fixes, you get a written quote in CAD first.",
+    ],
+    faq: [
+      { q: "What does a technical SEO agency do?", a: "It fixes the parts of a website that affect how search engines crawl, index and understand it, such as indexing, speed, redirects, duplicate pages and structured data." },
+      { q: "Do you handle English and French sites?", a: "Yes. We set up hreflang and URL structures for bilingual sites and can plan French pages from French keyword research." },
+      { q: "Can you make the fixes yourselves?", a: "Yes, on WordPress, Shopify, WooCommerce and Next.js sites. For other systems we write clear tickets for your developer." },
+      { q: "What access do you need?", a: "Only your website address for the first check. For a full audit, read access to Google Search Console and Google Analytics 4." },
+      { q: "How long does an audit take?", a: "It depends on the size of the site. The free first check arrives within one business day, and the quote includes a timeline for the full audit." },
+      { q: "Do you work with businesses across Canada?", a: "Yes. We work remotely with businesses in every province and territory." },
+      { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. Technical SEO removes obstacles, and it works best together with good content and links." },
+    ],
+    contactTitle: "Get a free technical SEO check",
+    contactLead:
+      "Email us your website address and what you want to fix. We will reply within one business day with the most important technical issues. It is free and there is no obligation.",
+    mailSubject: "Free technical SEO check (Canada)",
+  },
+  {
+    path: "/en-ca/seo-content-writing-services",
+    hreflang: "en-CA",
+    ogLocale: "en_CA",
+    country: "Canada",
+    serviceType: "SEO content writing",
+    metaTitle: "SEO Content Writing Services for Canadian Businesses",
+    metaDescription:
+      "SEO content writing services for Canadian businesses: service, city and blog pages written in Canadian English, based on keyword research and ready to publish.",
+    h1: "SEO Content Writing Services for Canadian Businesses",
+    tagline: "Web pages that answer what Canadian customers search for, written by people and ready to publish.",
+    intro:
+      "Our SEO content writing services give Canadian businesses pages that rank on Google and turn visitors into calls and enquiries. We research the searches your customers make, study the pages that rank today and write content that answers first and explains after, in Canadian English. French pages can be planned from French keyword research for Quebec and other French speaking markets.",
+    heroImage: "/img/content-writing-workspace.webp",
+    ctaLabel: "Get a free content review",
+    bullets: [
+      "Service pages that explain what you do and why customers should choose you.",
+      "City and neighbourhood pages with real local detail.",
+      "Blog posts and guides that answer your customers' questions.",
+      "Keyword research and a brief behind every piece.",
+      "Canadian English spelling, with French pages where you need them.",
+    ],
+    sections: [
+      {
+        h2: "What are SEO content writing services?",
+        body: [
+          "SEO content writing is the research, writing and optimization of web pages so that they match what people search for and answer it better than the pages that rank now. It combines clear, persuasive writing with a structure that helps Google understand the page.",
+          "It is not about repeating a keyword. It is about covering the topic properly, using the words your customers use and guiding readers to the next step, such as booking a call.",
+        ],
+      },
+      {
+        h2: "Which content do Canadian service businesses need most?",
+        body: ["For most service businesses, these pages bring in the most enquiries:"],
+        table: {
+          head: ["Content", "Purpose", "Typical length"],
+          rows: [
+            ["Service pages", "Rank for what you sell and convert visitors", "900 to 1,500 words"],
+            ["City pages", "Rank in each city you really serve", "700 to 1,200 words"],
+            ["Blog posts", "Answer questions and lead to your services", "1,000 to 2,000 words"],
+            ["Page rewrites", "Lift pages stuck on page two", "Depends on the page"],
+          ],
+        },
+        after: ["Length follows the topic and the pages that already rank, never a fixed word count."],
+      },
+      {
+        h2: "How do we write content that ranks in Canada?",
+        ordered: true,
+        body: ["Each piece follows the same steps:"],
+        bullets: [
+          "Keyword research in Canada's own search data, not US or UK numbers.",
+          "A review of the Canadian results to understand what searchers expect.",
+          "A brief with headings, questions to answer and internal links.",
+          "Writing in Canadian English, answer first, with details from your business.",
+          "Titles, meta descriptions, headings and schema suggestions.",
+          "An edit for accuracy and readability before you see it.",
+        ],
+      },
+      {
+        h2: "Why does Canadian spelling and local detail matter?",
+        body: [
+          "Canadian readers notice when a page is written for another country, with US spelling, US prices or references to places they do not know. Pages that use Canadian spelling, CAD prices, Canadian rules and real local detail feel more trustworthy and convert better.",
+          "Local detail also helps city pages rank. A page for a service in Calgary should talk about the areas you cover there and the work you do there, not just swap the city name.",
+        ],
+      },
+      {
+        h2: "Do you write French content for Quebec?",
+        body: [
+          "Yes, where your customers search in French. We plan French pages from French keyword research, because French Canadian searchers often use terms that a direct translation misses, and we connect the English and French versions so Google shows the right one.",
+        ],
+      },
+      {
+        h2: "Is the content written by AI?",
+        body: [
+          "No. We use tools for research, such as collecting questions and checking topic coverage, but people write and edit every piece. Generic AI text rarely ranks or converts, and it misses the details only your business has.",
+          "If your site also has crawling or speed issues, our [technical SEO agency service](/en-ca/technical-seo-agency) fixes those first, so the new content can rank.",
+        ],
+      },
+      {
+        h2: "How much do SEO content writing services cost in Canada?",
+        body: [
+          "The price depends on the type and length of content, the research required and the number of pieces. You get a written quote in CAD before any writing starts, and each piece includes one round of changes.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Tell us which pages or topics you need and send your website address.",
+      "We review your content and email you the biggest opportunities within one business day.",
+      "You approve a written quote in CAD, and we start with the keyword research.",
+    ],
+    faq: [
+      { q: "What is SEO content writing?", a: "Writing web pages so they match what people search for on Google, answer it clearly and are structured so search engines understand them." },
+      { q: "Do you write in Canadian English?", a: "Yes. We use Canadian spelling such as neighbourhood and colour, and write for Canadian readers." },
+      { q: "Can you write French pages?", a: "Yes. We plan French pages from French keyword research for Quebec and other French speaking markets." },
+      { q: "Do you do the keyword research?", a: "Yes. Every piece starts with research in Canadian search data and a brief." },
+      { q: "Can you publish the pages for us?", a: "Yes. We publish to WordPress and most other systems, including meta data and internal links." },
+      { q: "How many changes are included?", a: "One round of changes per piece. More can be agreed in the quote." },
+      { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. We deliver researched content built to compete with the pages that rank today." },
+    ],
+    contactTitle: "Get a free content review",
+    contactLead:
+      "Email us your website and the pages or topics you have in mind. We will reply within one business day with the content changes that would help most. It is free and there is no obligation.",
+    mailSubject: "Free content review (Canada)",
+  },
+  {
+    path: "/en-ca/saas-seo-consultant",
+    hreflang: "en-CA",
+    ogLocale: "en_CA",
+    country: "Canada",
+    serviceType: "SaaS SEO",
+    metaTitle: "SaaS SEO Consultant for Canadian Software Companies",
+    metaDescription:
+      "SaaS SEO consultant for Canadian software companies: keyword strategy, comparison and feature pages, technical fixes and reporting on trials and demos.",
+    h1: "SaaS SEO Consultant for Canadian Software Companies",
+    tagline: "Hands-on SEO for Canadian SaaS teams that want more trials and demos from organic search.",
+    intro:
+      "A SaaS SEO consultant helps software companies grow sign-ups, trials and demo requests from Google. We work with Canadian SaaS teams on the keyword strategy, the pages buyers look for at each stage, technical fixes and reporting tied to pipeline. You work directly with the people doing the work, and the plan is built for your product, your buyers and the markets you sell to.",
+    heroImage: "/img/seo-dashboard.webp",
+    ctaLabel: "Book a free SaaS SEO call",
+    bullets: [
+      "A keyword strategy for each stage of your buyer journey.",
+      "Alternatives, comparison, feature and integration pages first.",
+      "Technical SEO for marketing sites, docs and app subdomains.",
+      "Plans for selling in Canada, the US or both, including French where needed.",
+      "Monthly reporting on organic trials, demos and rankings.",
+    ],
+    sections: [
+      {
+        h2: "What does a SaaS SEO consultant do?",
+        body: [
+          "A SaaS SEO consultant plans and carries out the SEO work that grows a software company's organic pipeline. That includes keyword research, deciding which pages to build, writing or briefing content, fixing technical problems and measuring results in sign-ups and demos.",
+          "A consultant works closely with your team, often in your own Slack and planning meetings, and is directly accountable for the work.",
+        ],
+      },
+      {
+        h2: "How should a Canadian SaaS company plan its SEO?",
+        body: [
+          "Many Canadian software companies sell mostly to the United States, some sell mainly at home, and some sell in both markets. That choice decides which search data to use, which spelling to write in and whether you need separate pages for each country.",
+          "If most buyers are in the US, we research US search data and write in US English. If you sell across Canada, Canadian search data, CAD pricing and French pages for Quebec may matter. We decide this with you before any page is planned.",
+        ],
+      },
+      {
+        h2: "Which pages bring in trials and demos first?",
+        body: ["We start with the pages closest to a buying decision:"],
+        table: {
+          head: ["Priority", "Page type", "Why"],
+          rows: [
+            ["1", "Alternatives and versus pages", "Searchers are ready to switch tools"],
+            ["2", "Feature and integration pages", "Buyers search for the capability they need"],
+            ["3", "Use case and industry pages", "Shows fit for a specific team or sector"],
+            ["4", "Guides and templates", "Builds awareness and earns links over time"],
+          ],
+        },
+      },
+      {
+        h2: "How do we work with your team?",
+        ordered: true,
+        body: ["A typical engagement looks like this:"],
+        bullets: [
+          "A kickoff call about your product, customers, competitors and target markets.",
+          "Keyword and competitor research, delivered as a page plan ordered by value.",
+          "A technical review of your marketing site, docs and subdomains.",
+          "Page production: we write pages or brief and review your writers.",
+          "Regular check-ins and a monthly report on trials, demos and rankings.",
+        ],
+      },
+      {
+        h2: "Why are comparison pages so valuable for SaaS?",
+        body: [
+          "Someone searching for an alternative to a known tool is usually unhappy with it and ready to try something else. A fair page that explains how your product differs, who it suits and how easy it is to switch can turn that search into a trial.",
+          "We keep comparison pages accurate and up to date, because buyers check claims and Canada's Competition Act prohibits misleading advertising.",
+        ],
+      },
+      {
+        h2: "How long does SaaS SEO take?",
+        body: [
+          "Technical fixes and improvements to existing pages can help within weeks. New comparison and feature pages often start bringing in trials within a few months, while guides take longer.",
+          "No one can honestly promise specific rankings. We promise a clear plan, steady work and honest reporting.",
+        ],
+      },
+      {
+        h2: "How much does a SaaS SEO consultant cost in Canada?",
+        body: [
+          "It depends on how much of the work we do versus your team, how many pages are planned and how competitive your category is. You get a written quote in CAD after a short call, with clear deliverables and no long contract.",
+        ],
+      },
+    ],
+    stepsTitle: "How do we get started?",
+    steps: [
+      "Book a short video call about your product, customers and markets.",
+      "We review your site and competitors and email you the top opportunities within one business day.",
+      "You approve a written quote in CAD, and we start with the keyword strategy.",
+    ],
+    faq: [
+      { q: "What does a SaaS SEO consultant do?", a: "Plans and carries out SEO for software companies: keyword strategy, page planning, content, technical fixes and reporting tied to trials and demos." },
+      { q: "We sell mostly to the US. Can you help?", a: "Yes. We base the plan on where your buyers are, so a Canadian company selling to the US gets US search research and US English pages." },
+      { q: "Do you write the content?", a: "Yes. We write pages ourselves or brief and review your writers." },
+      { q: "Do you handle French pages?", a: "Yes, where your buyers search in French. We plan them from French keyword research." },
+      { q: "How quickly will we see results?", a: "Technical fixes and page improvements can help within weeks. New pages usually take a few months to rank." },
+      { q: "Do you work with early stage startups?", a: "Yes, once you know who your customers are. Before that, keyword research is less reliable." },
+      { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. We commit to a clear plan, consistent work and transparent reporting." },
+    ],
+    contactTitle: "Book a free SaaS SEO call",
+    contactLead:
+      "Email us your website and the competitors you want to beat. We will reply within one business day with the top opportunities we see and a time for a short call. It is free and there is no obligation.",
+    mailSubject: "Free SaaS SEO call (Canada)",
+  },
+  {
+    "path": "/en-gb/services",
+    "hreflang": "en-GB",
+    "ogLocale": "en_GB",
+    "country": "United Kingdom",
+    "schemaType": "CollectionPage",
+    "metaTitle": "SEO and Web Services for UK Businesses",
+    "metaDescription": "All our SEO and web services for UK businesses in one place: what each service covers, who it suits and how to get a free first check.",
+    "h1": "SEO and web services for UK businesses",
+    "tagline": "Everything we do, in one place, with a link to each service.",
+    "intro": "We help UK businesses get found on Google and turn visitors into enquiries. Every service is delivered by the same small team, and you get a written quote in GBP before any work starts. Pick the service that fits, or send us your website and we will tell you where to start.",
+    "heroImage": "/img/services-hero.webp",
+    "ctaLabel": "Get a free SEO check",
+    "sections": [
+      {
+        "h2": "Which SEO services do we offer?",
+        "body": [
+          "Each service has its own page with what is included, how it works and answers to common questions:"
+        ],
+        "bullets": [
+          "[Local SEO services](/en-gb/local-seo-services): Google Business Profile, location pages, citations and reviews for UK service businesses.",
+          "[SEO content writing services](/en-gb/seo-content-writing-services): Service pages, blog posts and guides written in UK English.",
+          "[SaaS SEO agency](/en-gb/saas-seo-agency): Keyword strategy, comparison and feature pages for software companies."
+        ]
+      },
+      {
+        "h2": "Which services are included in every plan?",
+        "body": [
+          "Some work is part of every project, whichever service you start with:"
+        ],
+        "bullets": [
+          "An SEO audit of your site and the competitors that rank above you.",
+          "Technical checks: indexing, site speed and structure.",
+          "Keyword research in your country's own search data.",
+          "A monthly report in plain language."
+        ]
+      },
+      {
+        "h2": "Do you also build websites?",
+        "body": [
+          "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier."
+        ]
+      },
+      {
+        "h2": "Where should you start?",
+        "body": [
+          "If you are not sure which service you need, start with a free check. Send us your website address and what you want to improve, and we will reply within one working day with the changes that would make the biggest difference."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which service should I choose?",
+        "a": "It depends on your goals. Send us your website and we will suggest where to start."
+      },
+      {
+        "q": "Can I combine services?",
+        "a": "Yes. Many clients combine local or technical SEO with content writing."
+      },
+      {
+        "q": "Do you require long contracts?",
+        "a": "No. The quote sets out what is included, and we do not require long-term commitments."
+      }
+    ],
+    "contactTitle": "Get a free SEO check",
+    "contactLead": "Email us your website address and what you would like to improve. We will reply within one working day. It is free and there is no obligation.",
+    "mailSubject": "Free SEO check (UK)"
+  },
+  {
+    "path": "/en-gb/privacy-policy",
+    "hreflang": "en-GB",
+    "ogLocale": "en_GB",
+    "country": "United Kingdom",
+    "schemaType": "WebPage",
+    "metaTitle": "Privacy Policy",
+    "metaDescription": "How we handle personal information you send us by email, how long we keep it, which cookies we use and your rights under UK GDPR.",
+    "h1": "Privacy policy",
+    "tagline": "How we handle the information you send us.",
+    "intro": "This policy explains what personal information we receive through this website, how we use it and what rights you have. It was last updated on 25 December 2026.",
+    "heroImage": "/img/about-hero.webp",
+    "ctaLabel": "Contact us",
+    "sections": [
+      {
+        "h2": "Who is responsible for your personal information?",
+        "body": [
+          "The small team behind this website is responsible for the personal information described here. You can contact us at the email address shown at the bottom of every page."
+        ]
+      },
+      {
+        "h2": "What information do we collect?",
+        "body": [
+          "When you email us, we receive the information you choose to send, such as your name, email address, company, website and the content of your message. The English pages of this site have no contact form and do not ask for any other information."
+        ]
+      },
+      {
+        "h2": "Why do we use your information?",
+        "body": [
+          "We use it only to reply to your enquiry and, if you ask, to send you a quote or carry out work for you. The legal basis is our legitimate interest in answering enquiries and, where you become a client, the performance of our contract with you."
+        ]
+      },
+      {
+        "h2": "How long do we keep your information?",
+        "body": [
+          "Enquiries that do not lead to a project are deleted no later than 12 months after our last contact. Client records are kept for as long as the law requires for accounting."
+        ]
+      },
+      {
+        "h2": "Who can see your information?",
+        "body": [
+          "Your emails are stored with our email provider. We do not sell or rent personal information to anyone."
+        ]
+      },
+      {
+        "h2": "Do we use cookies or analytics?",
+        "body": [
+          "At the moment the English pages of this site do not set analytics or advertising cookies. If we add analytics later, it will only run after you accept it in a cookie banner, and this page will be updated."
+        ]
+      },
+      {
+        "h2": "What are your rights?",
+        "body": [
+          "Under the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018, you can ask to see the personal information we hold about you, correct it, or have it deleted. Email us and we will reply within one month. You can also complain to the Information Commissioner's Office (ICO)."
+        ]
+      }
+    ],
+    "contactTitle": "Questions about your information?",
+    "contactLead": "Email us and we will reply within one working day.",
+    "mailSubject": "Privacy question"
+  },
+  {
+    "path": "/en-us/services",
+    "hreflang": "en-US",
+    "ogLocale": "en_US",
+    "country": "United States",
+    "schemaType": "CollectionPage",
+    "metaTitle": "SEO and Web Services for US Businesses",
+    "metaDescription": "All our SEO and web services for US businesses in one place: what each service covers, who it suits and how to get a free first check.",
+    "h1": "SEO and web services for US businesses",
+    "tagline": "Everything we do, in one place, with a link to each service.",
+    "intro": "We help US businesses get found on Google and turn visitors into enquiries. Every service is delivered by the same small team, and you get a written quote in USD before any work starts. Pick the service that fits, or send us your website and we will tell you where to start.",
+    "heroImage": "/img/services-hero.webp",
+    "ctaLabel": "Get a free SEO check",
+    "sections": [
+      {
+        "h2": "Which SEO services do we offer?",
+        "body": [
+          "Each service has its own page with what is included, how it works and answers to common questions:"
+        ],
+        "bullets": [
+          "[Technical SEO services](/en-us/technical-seo-services): Crawling, indexing, site speed, schema and site structure.",
+          "[SEO content writing services](/en-us/seo-content-writing-services): Service pages, landing pages and articles written and edited by people.",
+          "[SaaS SEO consultant](/en-us/saas-seo-consultant): Keyword strategy and comparison, feature and use case pages for software."
+        ]
+      },
+      {
+        "h2": "Which services are included in every plan?",
+        "body": [
+          "Some work is part of every project, whichever service you start with:"
+        ],
+        "bullets": [
+          "An SEO audit of your site and the competitors that rank above you.",
+          "Technical checks: indexing, site speed and structure.",
+          "Keyword research in your country's own search data.",
+          "A monthly report in plain language."
+        ]
+      },
+      {
+        "h2": "Do you also build websites?",
+        "body": [
+          "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier."
+        ]
+      },
+      {
+        "h2": "Where should you start?",
+        "body": [
+          "If you are not sure which service you need, start with a free check. Send us your website address and what you want to improve, and we will reply within one business day with the changes that would make the biggest difference."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which service should I choose?",
+        "a": "It depends on your goals. Send us your website and we will suggest where to start."
+      },
+      {
+        "q": "Can I combine services?",
+        "a": "Yes. Many clients combine local or technical SEO with content writing."
+      },
+      {
+        "q": "Do you require long contracts?",
+        "a": "No. The quote sets out what is included, and we do not require long-term commitments."
+      }
+    ],
+    "contactTitle": "Get a free SEO check",
+    "contactLead": "Email us your website address and what you would like to improve. We will reply within one business day. It is free and there is no obligation.",
+    "mailSubject": "Free SEO check (US)"
+  },
+  {
+    "path": "/en-us/privacy-policy",
+    "hreflang": "en-US",
+    "ogLocale": "en_US",
+    "country": "United States",
+    "schemaType": "WebPage",
+    "metaTitle": "Privacy Policy",
+    "metaDescription": "How we handle personal information you send us by email, how long we keep it, which cookies we use and your rights.",
+    "h1": "Privacy policy",
+    "tagline": "How we handle the information you send us.",
+    "intro": "This policy explains what personal information we receive through this website, how we use it and what rights you have. It was last updated on December 25, 2026.",
+    "heroImage": "/img/about-hero.webp",
+    "ctaLabel": "Contact us",
+    "sections": [
+      {
+        "h2": "Who is responsible for your personal information?",
+        "body": [
+          "The small team behind this website is responsible for the personal information described here. You can contact us at the email address shown at the bottom of every page."
+        ]
+      },
+      {
+        "h2": "What information do we collect?",
+        "body": [
+          "When you email us, we receive the information you choose to send, such as your name, email address, company, website and the content of your message. The English pages of this site have no contact form and do not ask for any other information."
+        ]
+      },
+      {
+        "h2": "Why do we use your information?",
+        "body": [
+          "We use it only to reply to your enquiry and, if you ask, to send you a quote or carry out work for you."
+        ]
+      },
+      {
+        "h2": "How long do we keep your information?",
+        "body": [
+          "Enquiries that do not lead to a project are deleted no later than 12 months after our last contact. Client records are kept for as long as the law requires for accounting."
+        ]
+      },
+      {
+        "h2": "Who can see your information?",
+        "body": [
+          "Your emails are stored with our email provider. We do not sell or rent personal information to anyone."
+        ]
+      },
+      {
+        "h2": "Do we use cookies or analytics?",
+        "body": [
+          "At the moment the English pages of this site do not set analytics or advertising cookies. If we add analytics later, it will only run after you accept it in a cookie banner, and this page will be updated."
+        ]
+      },
+      {
+        "h2": "What are your rights?",
+        "body": [
+          "Under applicable US privacy laws, including state laws such as those in California where they apply, you can ask to see the personal information we hold about you, correct it, or have it deleted. Email us and we will reply within one month. You can also complain to your state's attorney general or consumer protection office."
+        ]
+      }
+    ],
+    "contactTitle": "Questions about your information?",
+    "contactLead": "Email us and we will reply within one business day.",
+    "mailSubject": "Privacy question"
+  },
+  {
+    "path": "/en-ca/services",
+    "hreflang": "en-CA",
+    "ogLocale": "en_CA",
+    "country": "Canada",
+    "schemaType": "CollectionPage",
+    "metaTitle": "SEO and Web Services for Canadian Businesses",
+    "metaDescription": "All our SEO and web services for Canadian businesses in one place: what each service covers, who it suits and how to get a free first check.",
+    "h1": "SEO and web services for Canadian businesses",
+    "tagline": "Everything we do, in one place, with a link to each service.",
+    "intro": "We help Canadian businesses get found on Google and turn visitors into enquiries. Every service is delivered by the same small team, and you get a written quote in CAD before any work starts. Pick the service that fits, or send us your website and we will tell you where to start.",
+    "heroImage": "/img/services-hero.webp",
+    "ctaLabel": "Get a free SEO check",
+    "sections": [
+      {
+        "h2": "Which SEO services do we offer?",
+        "body": [
+          "Each service has its own page with what is included, how it works and answers to common questions:"
+        ],
+        "bullets": [
+          "[Local SEO company](/en-ca/local-seo-company): Google Business Profile, city pages, citations and reviews for Canadian businesses.",
+          "[Technical SEO agency](/en-ca/technical-seo-agency): Audits, indexing fixes, site speed and bilingual site setup.",
+          "[SEO content writing services](/en-ca/seo-content-writing-services): Service, city and blog pages in Canadian English, with French where needed.",
+          "[SaaS SEO consultant](/en-ca/saas-seo-consultant): Keyword strategy and pages that bring in trials and demos for software companies."
+        ]
+      },
+      {
+        "h2": "Which services are included in every plan?",
+        "body": [
+          "Some work is part of every project, whichever service you start with:"
+        ],
+        "bullets": [
+          "An SEO audit of your site and the competitors that rank above you.",
+          "Technical checks: indexing, site speed and structure.",
+          "Keyword research in your country's own search data.",
+          "A monthly report in plain language."
+        ]
+      },
+      {
+        "h2": "Do you also build websites?",
+        "body": [
+          "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier."
+        ]
+      },
+      {
+        "h2": "Where should you start?",
+        "body": [
+          "If you are not sure which service you need, start with a free check. Send us your website address and what you want to improve, and we will reply within one business day with the changes that would make the biggest difference."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which service should I choose?",
+        "a": "It depends on your goals. Send us your website and we will suggest where to start."
+      },
+      {
+        "q": "Can I combine services?",
+        "a": "Yes. Many clients combine local or technical SEO with content writing."
+      },
+      {
+        "q": "Do you require long contracts?",
+        "a": "No. The quote sets out what is included, and we do not require long-term commitments."
+      }
+    ],
+    "contactTitle": "Get a free SEO check",
+    "contactLead": "Email us your website address and what you would like to improve. We will reply within one business day. It is free and there is no obligation.",
+    "mailSubject": "Free SEO check (Canada)"
+  },
+  {
+    "path": "/en-ca/privacy-policy",
+    "hreflang": "en-CA",
+    "ogLocale": "en_CA",
+    "country": "Canada",
+    "schemaType": "WebPage",
+    "metaTitle": "Privacy Policy",
+    "metaDescription": "How we handle personal information you send us by email, how long we keep it, which cookies we use and your rights under PIPEDA.",
+    "h1": "Privacy policy",
+    "tagline": "How we handle the information you send us.",
+    "intro": "This policy explains what personal information we receive through this website, how we use it and what rights you have. It was last updated on December 25, 2026.",
+    "heroImage": "/img/about-hero.webp",
+    "ctaLabel": "Contact us",
+    "sections": [
+      {
+        "h2": "Who is responsible for your personal information?",
+        "body": [
+          "The small team behind this website is responsible for the personal information described here. You can contact us at the email address shown at the bottom of every page."
+        ]
+      },
+      {
+        "h2": "What information do we collect?",
+        "body": [
+          "When you email us, we receive the information you choose to send, such as your name, email address, company, website and the content of your message. The English pages of this site have no contact form and do not ask for any other information."
+        ]
+      },
+      {
+        "h2": "Why do we use your information?",
+        "body": [
+          "We use it only to reply to your enquiry and, if you ask, to send you a quote or carry out work for you."
+        ]
+      },
+      {
+        "h2": "How long do we keep your information?",
+        "body": [
+          "Enquiries that do not lead to a project are deleted no later than 12 months after our last contact. Client records are kept for as long as the law requires for accounting."
+        ]
+      },
+      {
+        "h2": "Who can see your information?",
+        "body": [
+          "Your emails are stored with our email provider. We do not sell or rent personal information to anyone."
+        ]
+      },
+      {
+        "h2": "Do we use cookies or analytics?",
+        "body": [
+          "At the moment the English pages of this site do not set analytics or advertising cookies. If we add analytics later, it will only run after you accept it in a cookie banner, and this page will be updated."
+        ]
+      },
+      {
+        "h2": "What are your rights?",
+        "body": [
+          "Under the Personal Information Protection and Electronic Documents Act (PIPEDA) and, for Quebec residents, Quebec's Act respecting the protection of personal information in the private sector, you can ask to see the personal information we hold about you, correct it, or have it deleted. Email us and we will reply within one month. You can also complain to the Office of the Privacy Commissioner of Canada, or the Commission d'accès à l'information du Québec for Quebec residents."
+        ]
+      }
+    ],
+    "contactTitle": "Questions about your information?",
+    "contactLead": "Email us and we will reply within one business day.",
+    "mailSubject": "Privacy question"
+  },
 ];
 
 export const getEnPage = (path) => EN_PAGES.find((p) => p.path === path);
