@@ -54,7 +54,7 @@ export default function ServiceView({ s, path, crumbs, area = { "@type": "Countr
       {/* Huvudtexten – samma placering som Techknights tjänstesidor */}
       <section className="bg-white py-16">
         <div className="container-site mx-auto max-w-3xl">
-          <ul className="space-y-3 rounded-3xl bg-[#f8f7fc] p-6 sm:p-8">
+          <ul className="space-y-3 rounded-3xl bg-[#F5F7FA] p-6 sm:p-8">
             {s.bullets.map((b) => (
               <li key={b} className="flex gap-3 text-ink"><span className="font-bold text-brand">✓</span>{b}</li>
             ))}
@@ -79,7 +79,7 @@ export default function ServiceView({ s, path, crumbs, area = { "@type": "Countr
         <div className="container-site mx-auto max-w-3xl"><FaqList items={s.faq} /></div>
       </section>
 
-      <section id="kontakt" className="scroll-mt-20 bg-[#f8f7fc] py-20">
+      <section id="kontakt" className="scroll-mt-20 bg-[#F5F7FA] py-20">
         <div className="container-site mx-auto max-w-3xl">
           <h2 className="h2">{s.formTitle || "Berätta om ert projekt"}</h2>
           <p className="lead mt-3">{s.formLead || "Skicka några rader så återkommer vi inom en arbetsdag med ett förslag."}</p>

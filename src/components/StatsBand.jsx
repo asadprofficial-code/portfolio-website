@@ -4,7 +4,7 @@ import CountUp from "@/components/CountUp";
 // Statistikband med uppräknande siffror. dark = mörk bakgrund (tjänste- och om oss-sidor), annars ljus (startsidan).
 export default function StatsBand({ dark = true }) {
   return (
-    <section className={dark ? "bg-[#110d1f] text-white" : "border-y border-line bg-white"}>
+    <section className={dark ? "bg-[#081C2D] text-white" : "border-y border-line bg-white"}>
       <div className="container-site grid gap-10 py-16 text-center sm:grid-cols-2 lg:grid-cols-4">
         {STATS.map((s) => (
           <div key={s.label}>

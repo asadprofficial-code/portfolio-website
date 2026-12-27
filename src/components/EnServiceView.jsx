@@ -47,7 +47,7 @@ export default function EnServiceView({ p }) {
       <section className="bg-white py-16">
         <div className="container-site mx-auto max-w-3xl">
           {p.bullets?.length > 0 && (
-            <ul className="space-y-3 rounded-3xl bg-[#f8f7fc] p-6 sm:p-8">
+            <ul className="space-y-3 rounded-3xl bg-[#F5F7FA] p-6 sm:p-8">
               {p.bullets.map((b) => (
                 <li key={b} className="flex gap-3 text-ink"><span className="font-bold text-brand">✓</span>{b}</li>
               ))}
@@ -59,7 +59,7 @@ export default function EnServiceView({ p }) {
               <h2 className="h2">{p.teamTitle}</h2>
               <div className="mt-6 grid gap-6 sm:grid-cols-2">
                 {p.team.map((t) => (
-                  <div key={t.name} className="rounded-3xl bg-[#f8f7fc] p-6">
+                  <div key={t.name} className="rounded-3xl bg-[#F5F7FA] p-6">
                     <Img src={t.image} alt={t.name} width={96} height={96} className="h-24 w-24 rounded-full object-cover" />
                     <p className="mt-4 text-lg font-bold">{t.name}</p>
                     <p className="text-sm font-semibold text-brand">{t.role}</p>
@@ -77,7 +77,7 @@ export default function EnServiceView({ p }) {
           <FaqList items={p.faq} title="Frequently asked questions" />
         </div>
       </section>
-      <section id="contact" className="scroll-mt-20 bg-[#f8f7fc] py-20">
+      <section id="contact" className="scroll-mt-20 bg-[#F5F7FA] py-20">
         <div className="container-site mx-auto max-w-3xl">
           <h2 className="h2">{p.contactTitle}</h2>
           <p className="lead mt-3">{p.contactLead}</p>

@@ -4,9 +4,9 @@ export default {
   theme: {
     extend: {
       colors: {
-        brand: { DEFAULT: "#5b21b6", dark: "#4c1d95", light: "#f1ebfd" },
-        ink: { DEFAULT: "#14111f", muted: "#5f5a6e" },
-        line: "#e6e1ef",
+        brand: { DEFAULT: "#1F7A63", dark: "#17604E", light: "#E3F2EC" },
+        ink: { DEFAULT: "#081C2D", muted: "#4A5862" },
+        line: "#DDE3E7", gray: "#9AA3A8",
       },
       maxWidth: { site: "1160px" },
     },

@@ -14,7 +14,7 @@ import { SITE, absoluteUrl } from "@/lib/site";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 
-export const viewport = { themeColor: "#110d1f" };
+export const viewport = { themeColor: "#081C2D" };
 
 export const metadata = {
   metadataBase: new URL(SITE.url),

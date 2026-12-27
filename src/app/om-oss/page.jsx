@@ -66,7 +66,7 @@ export default function OmOssPage() {
         </div>
       </section>
 
-      <section id="fakta" className="scroll-mt-20 bg-[#f8f7fc] py-24">
+      <section id="fakta" className="scroll-mt-20 bg-[#F5F7FA] py-24">
         <div className="container-site grid gap-10 lg:grid-cols-[1fr_1.2fr]">
           <SectionHead eyebrow="Fakta" title="Fakta om oss" />
           <div className="overflow-hidden rounded-3xl border border-line bg-white">

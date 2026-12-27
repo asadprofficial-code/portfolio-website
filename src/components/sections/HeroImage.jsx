@@ -7,7 +7,7 @@ export default function HeroImage({ image, crumbs = [], title, tagline, descript
   return (
     <section className={`relative flex items-center overflow-hidden bg-ink ${tall ? "min-h-[78vh]" : "min-h-[52vh]"}`}>
       <div className="hero-zoom absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${bg})` }} aria-hidden />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#110d1f]/90 via-[#110d1f]/70 to-[#110d1f]/40" aria-hidden />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#081C2D]/90 via-[#081C2D]/70 to-[#081C2D]/40" aria-hidden />
       <div className="container-site relative z-10 py-24">
         <div className="hero-anim max-w-[720px]">
           {crumbs.length > 0 && (
@@ -21,10 +21,10 @@ export default function HeroImage({ image, crumbs = [], title, tagline, descript
             </nav>
           )}
           <h1 className="text-[40px] font-extrabold leading-[0.98] tracking-[-0.05em] text-white sm:text-[62px]">{title}</h1>
-          {tagline && <p className="mt-5 text-lg font-bold text-[#c4b5fd] sm:text-xl">{tagline}</p>}
+          {tagline && <p className="mt-5 text-lg font-bold text-[#7FD8B6] sm:text-xl">{tagline}</p>}
           {description && <p className="mt-4 max-w-[580px] text-[17px] leading-relaxed text-white/75">{description}</p>}
           <div className="mt-8 flex flex-wrap gap-3">
-            {primary && <Link href={primary.href} className="btn bg-white text-brand hover:bg-brand-light">{primary.label}</Link>}
+            {primary && <Link href={primary.href} className="btn bg-brand text-white hover:bg-brand-dark">{primary.label}</Link>}
             {secondary && <a href={secondary.href} className="btn border border-white/40 text-white hover:bg-white/10">{secondary.label}</a>}
           </div>
         </div>

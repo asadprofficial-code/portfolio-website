@@ -134,7 +134,7 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       {/* 1. Ljus centrerad hero */}
-      <section className="bg-[#f8f7fc] pb-20 pt-20 sm:pt-28">
+      <section className="bg-[#F5F7FA] pb-20 pt-20 sm:pt-28">
         <div className="container-site hero-anim text-center">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink-muted">{SITE.name} · Webbyrå och SEO-byrå</p>
           <h1 className="mx-auto mt-6 max-w-4xl text-[44px] font-extrabold leading-[0.95] tracking-[-0.055em] sm:text-[80px]">
@@ -224,7 +224,7 @@ export default function HomePage() {
       </section>
 
       {/* 8. Utforska alla tjänster (länklista) */}
-      <section className="bg-[#f8f7fc] py-24">
+      <section className="bg-[#F5F7FA] py-24">
         <div className="container-site">
           <p className="eyebrow">Alla tjänster</p>
           <h3 className="h2 mt-3">Utforska alla våra tjänster</h3>
@@ -252,7 +252,7 @@ export default function HomePage() {
       </section>
 
       {/* 10. Tekniker med flikar */}
-      <section className="bg-[#f8f7fc] py-24">
+      <section className="bg-[#F5F7FA] py-24">
         <div className="container-site">
           <p className="eyebrow">Teknik</p>
           <h2 className="h2 mt-3">Vilka tekniker bygger och mäter vi med?</h2>

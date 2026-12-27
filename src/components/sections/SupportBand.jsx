@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 
 export default function SupportBand({ title = "Redo att växa online?", text }) {
   return (
-    <section className="relative overflow-hidden bg-[#110d1f] py-24 text-center text-white">
+    <section className="relative overflow-hidden bg-[#081C2D] py-24 text-center text-white">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(124,58,237,.35),transparent_60%)]" aria-hidden />
       <div className="container-site relative z-10 mx-auto max-w-2xl">
         <h3 className="text-[32px] font-extrabold leading-[1.05] tracking-[-0.04em] sm:text-[52px]">{title}</h3>

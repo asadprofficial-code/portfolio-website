@@ -31,7 +31,7 @@ export function escapeHtml(value) {
     .replace(/'/g, "&#39;");
 }
 
-const BRAND = "#5b21b6";
+const BRAND = "#1F7A63";
 const TEXT_DARK = "#14111f";
 const TEXT_MUTED = "#5f5a6e";
 const BORDER = "#e6e1ef";

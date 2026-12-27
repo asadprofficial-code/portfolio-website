@@ -5,7 +5,7 @@ import Img from "@/components/Img";
 export default function ImageText({ image, title, body, bullets, cta, reverse = false, muted = false, level = "h2" }) {
   const H = level;
   return (
-    <section className={`py-20 ${muted ? "bg-[#f8f7fc]" : "bg-white"}`}>
+    <section className={`py-20 ${muted ? "bg-[#F5F7FA]" : "bg-white"}`}>
       <div className="container-site grid items-center gap-12 lg:grid-cols-2">
         <div className={`relative aspect-[4/3] overflow-hidden rounded-3xl ${reverse ? "lg:order-2" : ""}`}>
           <Img src={image} alt="" fill sizes="(min-width:1024px) 560px, 100vw" className="object-cover" />

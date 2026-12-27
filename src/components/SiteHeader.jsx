@@ -24,10 +24,10 @@ export default function SiteHeader({ home, top, contact, groups, labels }) {
   const linkCls = "block py-2 text-base font-medium text-white/80 hover:text-white";
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#110d1f]/95 text-white backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#081C2D]/95 text-white backdrop-blur">
       <div className="container-site flex h-16 items-center justify-between">
         <Link href={home} className="text-xl font-extrabold tracking-tight text-white" onClick={close}>
-          {SITE.name}<span className="text-[#a78bfa]">.</span>
+          {SITE.name}<span className="text-[#3FBF8F]">.</span>
         </Link>
 
         <div className="flex items-center gap-3 md:gap-8">
@@ -57,7 +57,7 @@ export default function SiteHeader({ home, top, contact, groups, labels }) {
       </div>
 
       {open && (
-        <nav id="site-full-menu" aria-label={labels.full} className="max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-white/10 bg-[#110d1f]">
+        <nav id="site-full-menu" aria-label={labels.full} className="max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-white/10 bg-[#081C2D]">
           <div className="container-site grid gap-8 py-8 sm:grid-cols-2 lg:grid-cols-4">
             <div className="md:hidden">
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">{labels.menu}</p>

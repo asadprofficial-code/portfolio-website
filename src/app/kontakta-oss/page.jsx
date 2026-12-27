@@ -39,9 +39,9 @@ function InfoCard({ title, children }) {
 export default function KontaktaOssPage() {
   return (
     <>
-      <section className="bg-[#110d1f] pb-40 pt-20 text-white">
+      <section className="bg-[#081C2D] pb-40 pt-20 text-white">
         <div className="container-site"><div className="hero-anim max-w-3xl">
-          <p className="eyebrow !text-[#c4b5fd]">Kontakt</p>
+          <p className="eyebrow !text-[#7FD8B6]">Kontakt</p>
           <h1 className="mt-3 text-[40px] font-extrabold leading-[0.98] tracking-[-0.05em] sm:text-[60px]">Kontakta oss</h1>
           <p className="mt-5 text-lg text-white/70">Berätta vad ni behöver hjälp med så får ni ett förslag och en offert. {SITE.responseTime}</p>
         </div></div>
@@ -61,7 +61,7 @@ export default function KontaktaOssPage() {
               <div className="px-6 pt-6"><h2 className="text-2xl font-extrabold tracking-tight">Skicka ett meddelande</h2></div>
               <div className="[&_.card]:border-0"><ContactForm /></div>
             </div>
-            <div className="mt-6 rounded-2xl bg-[#f8f7fc] p-6">
+            <div className="mt-6 rounded-2xl bg-[#F5F7FA] p-6">
               <p className="font-bold">Det här händer sedan</p>
               <ul className="mt-3 space-y-2">
                 {NEXT.map((n) => <li key={n} className="flex gap-3 text-ink-muted"><span className="font-bold text-brand">✓</span>{n}</li>)}
@@ -71,7 +71,7 @@ export default function KontaktaOssPage() {
         </div>
       </section>
 
-      <section className="bg-[#f8f7fc] py-24">
+      <section className="bg-[#F5F7FA] py-24">
         <div className="container-site">
           <SectionHead title="Vem ska jag kontakta?" />
           <div className="mt-10 grid gap-5 md:grid-cols-3">

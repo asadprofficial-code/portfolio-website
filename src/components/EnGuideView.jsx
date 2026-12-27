@@ -43,7 +43,7 @@ export default function EnGuideView({ g }) {
       <HeroImage image={g.heroImage} title={g.h1} tagline={g.tagline} tall={false} />
       <section className="bg-white py-16">
         <article className="container-site mx-auto max-w-3xl">
-          <div className="rounded-3xl bg-[#f8f7fc] p-6 sm:p-8">
+          <div className="rounded-3xl bg-[#F5F7FA] p-6 sm:p-8">
             <p className="text-sm font-bold uppercase tracking-wide text-brand">Short answer</p>
             <p className="mt-3 text-lg leading-relaxed text-ink">{g.answer}</p>
           </div>
@@ -51,7 +51,7 @@ export default function EnGuideView({ g }) {
           <FaqList items={g.faq} title="Frequently asked questions" />
         </article>
       </section>
-      <section id="contact" className="scroll-mt-20 bg-[#f8f7fc] py-20">
+      <section id="contact" className="scroll-mt-20 bg-[#F5F7FA] py-20">
         <div className="container-site mx-auto max-w-3xl">
           <h2 className="h2">Want help with your SEO?</h2>
           <p className="lead mt-3">Pick your country to see how we can help, or email us your website URL for a free check.</p>

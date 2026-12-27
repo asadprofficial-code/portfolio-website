@@ -81,7 +81,7 @@ export async function POST(request) {
         bodyHtml: `${renderDetailRows([
           ["Namn", escapeHtml(name)],
           ["E-post", `<a href="mailto:${escapeHtml(email)}" style="color:#0f6b7d;text-decoration:none;">${escapeHtml(email)}</a>`],
-          ["Telefon", phone ? `<a href="tel:${escapeHtml(phone.replace(/[^+\d]/g, ""))}" style="color:#5b21b6;text-decoration:none;">${escapeHtml(phone)}</a>` : "—"],
+          ["Telefon", phone ? `<a href="tel:${escapeHtml(phone.replace(/[^+\d]/g, ""))}" style="color:#1F7A63;text-decoration:none;">${escapeHtml(phone)}</a>` : "—"],
           ["Vill bli kontaktad via", escapeHtml(contactWay)],
           ["Företag", escapeHtml(company || "—")],
           ["Webbplats", escapeHtml(website || "—")],

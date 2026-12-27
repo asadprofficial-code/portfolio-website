@@ -59,7 +59,7 @@ export default function GuideView({ g, path, crumbs }) {
       <HeroImage image={g.heroImage} crumbs={crumbs} title={g.h1} tagline={g.tagline} tall={false} />
       <section className="bg-white py-16">
         <article className="container-site mx-auto max-w-3xl">
-          <div className="rounded-3xl bg-[#f8f7fc] p-6 sm:p-8">
+          <div className="rounded-3xl bg-[#F5F7FA] p-6 sm:p-8">
             <p className="text-sm font-bold uppercase tracking-wide text-brand">Kort svar</p>
             <p className="mt-3 text-lg leading-relaxed text-ink">{g.answer}</p>
           </div>
