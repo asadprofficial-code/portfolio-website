@@ -1,26 +1,32 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { SITE } from "@/lib/site";
 import { marketFromPath } from "@/lib/i18n";
+import SiteHeader from "@/components/SiteHeader";
 
-// Sidhuvud för de engelska sidorna. Länkarna går till landets egen sida.
+// Sidhuvud för de engelska sidorna, byggt som det svenska: fyra länkar och Contact us i toppen,
+// resten (alla tjänster, priser, guider och städer) i burgermenyn.
 export default function EnHeader() {
   const m = marketFromPath(usePathname());
+  const home = m.home || "/";
+  const nav = m.nav || [];
+  const findNav = (label) => nav.find((n) => n.label === label);
+  if (m.prefix === "/en") {
+    return <SiteHeader home={home} top={[]} contact={{ href: `${home}#contact`, label: "Contact us" }} groups={[]} labels={{ open: "Open menu", close: "Close menu", main: "Main menu", full: "Full menu", menu: "Menu" }} />;
+  }
+  const top = [findNav("SEO"), findNav("Web design"), { href: `${home}/our-work`, label: "Our work" }, { href: `${home}/about`, label: "About us" }].filter(Boolean);
+  const groups = [
+    { title: "Services", items: [{ href: `${home}/services`, label: "All services" }, ...nav] },
+    { title: "Pricing, guides and cities", items: (m.extra || []).filter((n) => n.label !== "Our work") },
+    { title: "Company", items: [{ href: `${home}/our-work`, label: "Our work" }, { href: `${home}/about`, label: "About us" }, { href: `${home}/contact`, label: "Contact us" }, { href: `${home}/privacy-policy`, label: "Privacy policy" }] },
+  ];
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#110d1f]/95 text-white backdrop-blur">
-      <div className="container-site flex h-16 items-center justify-between">
-        <Link href={m.home || "/"} className="text-xl font-extrabold tracking-tight text-white">
-          {SITE.name}<span className="text-[#a78bfa]">.</span>
-        </Link>
-        <nav aria-label="Main menu" className="flex items-center gap-6">
-          {(m.nav || []).map((n) => (
-            <Link key={n.href} href={n.href} className="hidden text-[15px] font-medium text-white/70 hover:text-white sm:inline">{n.label}</Link>
-          ))}
-          <a href={m.prefix === "/en" ? `${m.home}#contact` : "#contact"} className="btn !px-5 !py-2.5 bg-white text-brand hover:bg-brand-light">Contact us</a>
-        </nav>
-      </div>
-    </header>
+    <SiteHeader
+      home={home}
+      top={top}
+      contact={{ href: `${home}/contact`, label: "Contact us" }}
+      groups={groups}
+      labels={{ open: "Open menu", close: "Close menu", main: "Main menu", full: "Full menu", menu: "Menu" }}
+    />
   );
 }
