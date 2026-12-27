@@ -1,3 +1,6 @@
+import { EN_FULL_GB } from "@/data/enFullGb";
+import { EN_FULL_US } from "@/data/enFullUs";
+import { EN_FULL_CA } from "@/data/enFullCa";
 // English money pages, one folder per country (/en-gb, /en-us, /en-ca), rendered by EnServiceView.
 // Each page targets one keyword from seo/portfolio/04-services-keyword-map-2026-12-24.md and is written
 // for its own market: UK English for /en-gb/, US English for /en-us/, Canadian English for /en-ca/.
@@ -1395,7 +1398,7 @@ export const EN_PAGES = [
     "ogLocale": "en_CA",
     "country": "Canada",
     "schemaType": "AboutPage",
-    "metaTitle": "About Us: A Small SEO and Web Team for Canadian Businesses",
+    "metaTitle": "About Us: SEO and Web Team for Canadian Businesses",
     "metaDescription": "Meet the small team behind our SEO and web development work for Canadian businesses: who we are, how we work and what we will never do.",
     "h1": "About us",
     "tagline": "A small SEO and web development team that works directly with its clients.",
@@ -1874,6 +1877,7 @@ export const EN_PAGES = [
           "Each service has its own page with what is included, how it works and answers to common questions:"
         ],
         "bullets": [
+          "[SEO services for small business](/en-gb/seo-services-for-small-business): keyword research, service pages, local SEO and monthly reporting for small UK firms.",
           "[Local SEO services](/en-gb/local-seo-services): Google Business Profile, location pages, citations and reviews for UK service businesses.",
           "[Technical SEO services](/en-gb/technical-seo-services): indexing, site speed, schema and safe migrations.",
           "[SEO audit services](/en-gb/seo-audit-services): a full review of your site with a prioritised action plan.",
@@ -1896,7 +1900,8 @@ export const EN_PAGES = [
       {
         "h2": "Do you also build websites?",
         "body": [
-          "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier."
+          "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier.",
+          "See our [small business website design](/en-gb/small-business-website-design) page for platforms, the process and what a new site includes."
         ]
       },
       {
@@ -2005,6 +2010,7 @@ export const EN_PAGES = [
           "Each service has its own page with what is included, how it works and answers to common questions:"
         ],
         "bullets": [
+          "[SEO services for small business](/en-us/seo-services-for-small-business): keyword research, service pages, local SEO and monthly reporting for small US companies.",
           "[Technical SEO services](/en-us/technical-seo-services): Crawling, indexing, site speed, schema and site structure.",
           "[SEO audit services](/en-us/seo-audit-services): a full review of your site with a prioritized action plan.",
           "[SEO content writing services](/en-us/seo-content-writing-services): Service pages, landing pages and articles written and edited by people.",
@@ -2026,7 +2032,8 @@ export const EN_PAGES = [
       {
         "h2": "Do you also build websites?",
         "body": [
-          "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier."
+          "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier.",
+          "See our [small business web design services](/en-us/small-business-web-design-services) page for platforms, the process and what a new site includes."
         ]
       },
       {
@@ -2135,6 +2142,7 @@ export const EN_PAGES = [
           "Each service has its own page with what is included, how it works and answers to common questions:"
         ],
         "bullets": [
+          "[SEO services for small business](/en-ca/seo-services-for-small-business): keyword research, service pages, local SEO and monthly reporting for small Canadian businesses.",
           "[Local SEO company](/en-ca/local-seo-company): Google Business Profile, city pages, citations and reviews for Canadian businesses.",
           "[Technical SEO agency](/en-ca/technical-seo-agency): Audits, indexing fixes, site speed and bilingual site setup.",
           "[SEO audit services](/en-ca/seo-audit-services): a full review with local and bilingual checks and a prioritized plan.",
@@ -2157,7 +2165,8 @@ export const EN_PAGES = [
       {
         "h2": "Do you also build websites?",
         "body": [
-          "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier."
+          "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier.",
+          "See our [small business web design](/en-ca/small-business-web-design) page for platforms, the process and what a new site includes."
         ]
       },
       {
@@ -2652,5 +2661,8 @@ export const EN_PAGES = [
     mailSubject: "Free technical SEO check (UK)",
   },
 ];
+
+// Pages that give each English market the same set as the Swedish site (27 Dec 2026).
+EN_PAGES.push(...EN_FULL_GB, ...EN_FULL_US, ...EN_FULL_CA);
 
 export const getEnPage = (path) => EN_PAGES.find((p) => p.path === path);

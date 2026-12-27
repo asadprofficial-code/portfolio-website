@@ -11,7 +11,7 @@ export default function EnFooter() {
   const m = marketFromPath(usePathname());
   return (
     <footer className="bg-[#110d1f] text-white">
-      <div className="container-site grid gap-10 py-16 sm:grid-cols-3">
+      <div className="container-site grid gap-10 py-16 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="text-xl font-extrabold">{SITE.name}<span className="text-[#a78bfa]">.</span></p>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-white/60">
@@ -23,6 +23,16 @@ export default function EnFooter() {
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">Pages</p>
             <ul className="mt-4 space-y-2 text-sm text-white/75">
               {[{ href: `${m.home}/services`, label: "All services" }, ...(m.nav || []), { href: `${m.home}/about`, label: "About us" }, { href: `${m.home}/contact`, label: "Contact us" }, { href: `${m.home}/privacy-policy`, label: "Privacy policy" }].map((n) => (
+                <li key={n.href}><Link className="hover:text-white" href={n.href}>{n.label}</Link></li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {m.extra?.length > 0 && (
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">Guides and cities</p>
+            <ul className="mt-4 space-y-2 text-sm text-white/75">
+              {m.extra.map((n) => (
                 <li key={n.href}><Link className="hover:text-white" href={n.href}>{n.label}</Link></li>
               ))}
             </ul>
