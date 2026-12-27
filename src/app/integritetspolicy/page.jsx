@@ -1,3 +1,4 @@
+import HeroImage from "@/components/sections/HeroImage";
 import { SITE } from "@/lib/site";
 
 export const metadata = {
@@ -8,9 +9,17 @@ export const metadata = {
 
 export default function IntegritetspolicyPage() {
   return (
-    <section className="container-site max-w-3xl pt-14 sm:pt-20">
-      <h1 className="h1">Integritetspolicy</h1>
-      <div className="prose-site mt-8">
+    <>
+    <HeroImage
+      image="/img/about-hero.webp"
+      crumbs={[{ href: "/", label: "Hem" }, { label: "Integritetspolicy" }]}
+      title="Integritetspolicy"
+      tagline="Så behandlar vi dina personuppgifter."
+      description="Vilka uppgifter vi samlar in via kontaktformuläret, varför, hur länge vi sparar dem och vilka rättigheter du har enligt GDPR."
+      primary={{ href: "/kontakta-oss", label: "Kontakta oss" }}
+    />
+    <section className="container-site max-w-3xl py-16">
+      <div className="prose-site">
         <h2 className="h2 mb-3 mt-8 !text-xl">Personuppgiftsansvarig</h2>
         <p>{SITE.legalName} ansvarar för behandlingen av de personuppgifter som beskrivs här. Kontakt: <a className="text-brand" href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
 
@@ -33,5 +42,6 @@ export default function IntegritetspolicyPage() {
         <p>Du har rätt att begära utdrag, rättelse eller radering av dina uppgifter och att invända mot behandlingen. Kontakta oss via e-post. Du kan också lämna klagomål till Integritetsskyddsmyndigheten (IMY).</p>
       </div>
     </section>
+    </>
   );
 }

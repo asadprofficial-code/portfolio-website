@@ -1,3 +1,4 @@
+import HeroImage from "@/components/sections/HeroImage";
 import Image from "@/components/Img";
 import { VISIBLE_PROJECTS } from "@/data/projects";
 import CtaBand from "@/components/CtaBand";
@@ -11,12 +12,16 @@ export const metadata = {
 export default function ReferenserPage() {
   return (
     <>
-      <section className="container-site pt-14 sm:pt-20">
-        <p className="eyebrow">Referenser</p>
-        <h1 className="h1 mt-4">Projekt vi har arbetat med</h1>
-        <p className="lead mt-5 max-w-3xl">Shopify-butiker, webbplatser och SEO-uppdrag. Klicka dig vidare för att se sajterna live.</p>
-      </section>
-      <section className="container-site mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <HeroImage
+        image="/img/portfolio-hero.webp"
+        crumbs={[{ href: "/", label: "Hem" }, { label: "Referenser" }]}
+        title="Projekt vi har arbetat med"
+        tagline="Riktiga projekt som ni kan besöka live."
+        description="Shopify-butiker, webbplatser och SEO-uppdrag. Klicka dig vidare för att se sajterna."
+        primary={{ href: "/kontakta-oss", label: "Prata om ert projekt" }}
+        secondary={{ href: "#projekt", label: "Se projekten" }}
+      />
+      <section id="projekt" className="container-site grid scroll-mt-20 gap-6 py-16 sm:grid-cols-2 lg:grid-cols-3">
         {VISIBLE_PROJECTS.map((p) => (
           <article key={p.name} className="card !p-0 overflow-hidden">
             <div className="relative aspect-[4/3]">

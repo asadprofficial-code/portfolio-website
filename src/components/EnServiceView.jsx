@@ -4,6 +4,14 @@ import RichSection from "@/components/RichSection";
 import FaqList from "@/components/FaqList";
 import { hreflangFor } from "@/lib/i18n";
 import Img from "@/components/Img";
+import Link from "next/link";
+import ToolsStrip from "@/components/sections/ToolsStrip";
+import Steps from "@/components/sections/Steps";
+import ProjectsDark from "@/components/sections/ProjectsDark";
+import SupportBand from "@/components/sections/SupportBand";
+import CtaBand from "@/components/CtaBand";
+import { getEnPage } from "@/data/en";
+import { marketFromPath } from "@/lib/i18n";
 
 export function enMetadata(p) {
   return {
@@ -15,12 +23,11 @@ export function enMetadata(p) {
 }
 
 // Engelsk tjänstesida: hero, punktlista, sektioner med frågor som rubriker, FAQ och kontakt.
-export default function EnServiceView({ p }) {
-  // Hem, Om oss och Kontakt använder samma vy men annan schematyp och valfria delar.
+export function enSchema(p) {
   const main = p.schemaType
     ? { "@context": "https://schema.org", "@type": p.schemaType, name: p.h1, description: p.metaDescription, url: absoluteUrl(p.path), inLanguage: p.hreflang, about: { "@id": `${SITE.url}/#organization` } }
     : null;
-  const schema = [
+  return [
     main || {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -39,10 +46,25 @@ export default function EnServiceView({ p }) {
       mainEntity: p.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
     },
   ].filter(Boolean);
+}
+
+export default function EnServiceView({ p }) {
+  // Om oss, Kontakt och liknande använder samma vy men annan schematyp och valfria delar.
+  const schema = enSchema(p);
+  // Samma mönster som de svenska sidorna: tjänstesidor får hela uppsättningen sektioner,
+  // guider, priser och ordlista får kort hero och CTA-band, som den svenska GuideView.
+  const isService = !p.schemaType;
+  const isGuide = ["Article", "DefinedTermSet"].includes(p.schemaType) || p.path.endsWith("/pricing");
+  const isCollection = p.schemaType === "CollectionPage";
+  const isAbout = p.schemaType === "AboutPage";
+  const m = marketFromPath(p.path) || {};
+  const home = m.home || "";
+  const related = (m.nav || []).filter((n) => n.href !== p.path).map((n) => ({ ...n, page: getEnPage(n.href) })).filter((n) => n.page).slice(0, 5);
+  const stepItems = (p.steps || []).map((t) => ({ title: t }));
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <HeroImage image={p.heroImage} title={p.h1} tagline={p.tagline} description={p.intro}
+      <HeroImage image={p.heroImage} title={p.h1} tagline={p.tagline} description={p.intro} tall={!isGuide}
         primary={{ href: "#contact", label: p.ctaLabel }} secondary={p.steps?.length ? { href: "#how-it-works", label: "How it works" } : undefined} />
       <section className="bg-white py-16">
         <div className="container-site mx-auto max-w-3xl">
@@ -69,7 +91,7 @@ export default function EnServiceView({ p }) {
               </div>
             </section>
           )}
-          {p.steps?.length > 0 && (
+          {!isService && p.steps?.length > 0 && (
             <div id="how-it-works" className="scroll-mt-24">
               <RichSection sec={{ h2: p.stepsTitle, ordered: true, bullets: p.steps }} />
             </div>
@@ -77,6 +99,30 @@ export default function EnServiceView({ p }) {
           <FaqList items={p.faq} title="Frequently asked questions" />
         </div>
       </section>
+      {isService && <ToolsStrip title="Tools we work with" />}
+      {isService && stepItems.length > 0 && <Steps id="how-it-works" title={p.stepsTitle} steps={stepItems} stepLabel="Step" />}
+      {isService && <ProjectsDark title="Projects we have worked on" allHref={`${home}/our-work`} allLabel="All our work →" en />}
+      {isService && related.length > 0 && (
+        <section className="bg-white py-20">
+          <div className="container-site">
+            <h3 className="h2">More services</h3>
+            <div className="mt-8 grid gap-4 md:grid-cols-3">
+              {related.map((n) => (
+                <Link key={n.href} href={n.href} className="card transition-colors hover:border-brand">
+                  <p className="text-lg font-extrabold">{n.page.h1}</p>
+                  <p className="mt-2 text-sm text-ink-muted">{n.page.tagline}</p>
+                  <span className="mt-4 inline-block text-sm font-bold text-brand">Read more →</span>
+                </Link>
+              ))}
+              <Link href={`${home}/contact`} className="card transition-colors hover:border-brand">
+                <p className="text-lg font-extrabold">Not sure what you need?</p>
+                <p className="mt-2 text-sm text-ink-muted">Describe your situation and we will suggest a plan.</p>
+                <span className="mt-4 inline-block text-sm font-bold text-brand">Contact us →</span>
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
       <section id="contact" className="scroll-mt-20 bg-[#F5F7FA] py-20">
         <div className="container-site mx-auto max-w-3xl">
           <h2 className="h2">{p.contactTitle}</h2>
@@ -86,6 +132,9 @@ export default function EnServiceView({ p }) {
           </a>
         </div>
       </section>
+      {isService && <SupportBand title={`Need help with ${p.serviceType === "Website design" ? "your website" : "SEO"}?`} href={`${home}/contact`} label="Contact us" en />}
+      {(isGuide || isCollection) && <div className="pb-20"><CtaBand title="Want help with SEO or a new website?" href={`${home}/contact`} label="Contact us" en /></div>}
+      {isAbout && <SupportBand title="Want to work with us?" href={`${home}/contact`} label="Contact us" en />}
     </>
   );
 }

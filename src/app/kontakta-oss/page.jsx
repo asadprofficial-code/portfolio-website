@@ -1,3 +1,4 @@
+import HeroImage from "@/components/sections/HeroImage";
 import ContactForm from "@/components/ContactForm";
 import FaqList from "@/components/FaqList";
 import SectionHead from "@/components/sections/SectionHead";
@@ -39,15 +40,16 @@ function InfoCard({ title, children }) {
 export default function KontaktaOssPage() {
   return (
     <>
-      <section className="bg-[#081C2D] pb-40 pt-20 text-white">
-        <div className="container-site"><div className="hero-anim max-w-3xl">
-          <p className="eyebrow !text-[#7FD8B6]">Kontakt</p>
-          <h1 className="mt-3 text-[40px] font-extrabold leading-[0.98] tracking-[-0.05em] sm:text-[60px]">Kontakta oss</h1>
-          <p className="mt-5 text-lg text-white/70">Berätta vad ni behöver hjälp med så får ni ett förslag och en offert. {SITE.responseTime}</p>
-        </div></div>
-      </section>
+      <HeroImage
+        image="/img/services-hero.webp"
+        crumbs={[{ href: "/", label: "Hem" }, { label: "Kontakta oss" }]}
+        title="Kontakta oss"
+        tagline="Ni får ett förslag och en offert."
+        description={`Berätta vad ni behöver hjälp med. ${SITE.responseTime}`}
+        primary={{ href: "#meddelande", label: "Skicka ett meddelande" }}
+      />
 
-      <section className="-mt-28 pb-24">
+      <section id="meddelande" className="scroll-mt-20 py-20">
         <div className="container-site grid gap-8 lg:grid-cols-[1fr_1.5fr]">
           <div className="space-y-4">
             <InfoCard title="E-post"><a className="text-brand hover:underline" href={`mailto:${SITE.email}`}>{SITE.email}</a></InfoCard>

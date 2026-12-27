@@ -1,3 +1,4 @@
+import HeroImage from "@/components/sections/HeroImage";
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import { SERVICES } from "@/data/services";
@@ -133,22 +134,15 @@ export default function HomePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      {/* 1. Ljus centrerad hero */}
-      <section className="bg-[#F5F7FA] pb-20 pt-20 sm:pt-28">
-        <div className="container-site hero-anim text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-ink-muted">{SITE.name} · Webbyrå och SEO-byrå</p>
-          <h1 className="mx-auto mt-6 max-w-4xl text-[44px] font-extrabold leading-[0.95] tracking-[-0.055em] sm:text-[80px]">
-            Webbyrå och SEO-byrå för småföretag i hela Sverige
-          </h1>
-          <p className="lead mx-auto mt-7 max-w-2xl">
-            Vi bygger hemsidor och webbutiker som syns på Google och hjälper småföretag att få fler kunder med SEO. Ni pratar direkt med dem som gör jobbet och får en skriftlig offert innan vi börjar.
-          </p>
-          <div className="mt-9 flex flex-wrap justify-center gap-3">
-            <Link href="/kontakta-oss" className="btn bg-ink text-white hover:bg-brand">Boka ett kort videomöte</Link>
-            <Link href="#tjanster" className="btn-ghost">Se våra tjänster</Link>
-          </div>
-        </div>
-      </section>
+      {/* 1. Hero med bild (samma mönster som alla länder) */}
+      <HeroImage
+        image="/img/homepage-hero.webp"
+        title="Webbyrå och SEO-byrå för småföretag i hela Sverige"
+        tagline="Ni pratar direkt med dem som gör jobbet."
+        description="Vi bygger hemsidor och webbutiker som syns på Google och hjälper småföretag att få fler kunder med SEO. Ni får en skriftlig offert innan vi börjar."
+        primary={{ href: "/kontakta-oss", label: "Boka ett kort videomöte" }}
+        secondary={{ href: "#tjanster", label: "Se våra tjänster" }}
+      />
 
       {/* 2. Partnerrad → verktyg vi använder */}
       <ToolsStrip />

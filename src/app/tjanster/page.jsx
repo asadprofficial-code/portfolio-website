@@ -1,3 +1,4 @@
+import HeroImage from "@/components/sections/HeroImage";
 import Link from "next/link";
 import Image from "@/components/Img";
 import { SERVICES } from "@/data/services";
@@ -12,12 +13,16 @@ export const metadata = {
 export default function TjansterPage() {
   return (
     <>
-      <section className="container-site pt-14 sm:pt-20">
-        <p className="eyebrow">Tjänster</p>
-        <h1 className="h1 mt-4">Våra tjänster</h1>
-        <p className="lead mt-5 max-w-3xl">Vi arbetar med två saker: SEO som ger fler kunder och hemsidor som är byggda för att synas. Välj en tjänst för att läsa vad som ingår.</p>
-      </section>
-      <section className="container-site mt-12 grid gap-6 md:grid-cols-2">
+      <HeroImage
+        image="/img/services-hero.webp"
+        crumbs={[{ href: "/", label: "Hem" }, { label: "Tjänster" }]}
+        title="Våra tjänster"
+        tagline="SEO som ger fler kunder och hemsidor som är byggda för att synas."
+        description="Välj en tjänst för att läsa vad som ingår, eller kontakta oss så föreslår vi var ni ska börja."
+        primary={{ href: "/kontakta-oss", label: "Få en gratis SEO-koll" }}
+        secondary={{ href: "#tjanster-lista", label: "Se alla tjänster" }}
+      />
+      <section id="tjanster-lista" className="container-site grid scroll-mt-20 gap-6 py-16 md:grid-cols-2">
         {SERVICES.map((s) => (
           <Link key={s.slug} href={`/tjanster/${s.slug}`} className="card flex gap-5 transition-colors hover:border-brand">
             <div className="relative hidden h-28 w-28 shrink-0 overflow-hidden rounded-xl sm:block">
