@@ -51,6 +51,7 @@ const organizationSchema = [
       { "@type": "Country", name: "Canada" },
     ],
     knowsLanguage: ["sv", "en"],
+    knowsAbout: ["Sökmotoroptimering (SEO)", "Answer engine optimization (AEO)", "Generative engine optimization (GEO)", "Lokal SEO", "Teknisk SEO", "Webbutveckling"],
   },
   {
     "@context": "https://schema.org",

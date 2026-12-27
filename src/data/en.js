@@ -821,11 +821,11 @@ export const EN_PAGES = [
     schemaType: "WebPage",
     metaTitle: "SEO Consultant for UK Small Businesses",
     metaDescription:
-      "SEO consultant for UK small businesses: local SEO, SEO content writing and SaaS SEO, with direct contact, a clear plan and written quotes in GBP.",
+      "SEO consultant for UK small businesses: local SEO, content and AI search (AEO and GEO) for Google and ChatGPT, with written quotes in GBP.",
     h1: "SEO Consultant for UK Small Businesses",
     tagline: "Hands-on SEO from a small team: you speak to the people who do the work.",
     intro:
-      "An SEO consultant helps your business get more customers from Google by finding what holds your website back and fixing it in the right order. We are a small SEO consultancy working remotely with UK businesses. You get a plan built for your site, plain English reports and a written quote in GBP before any work starts.",
+      "An SEO consultant helps your business get more customers from Google by finding what holds your website back and fixing it in the right order. We are a small SEO consultancy working remotely with UK businesses. You get a plan built for your site, plain English reports and a written quote in GBP before any work starts. We also prepare your pages for AI search, so Google AI Overviews and ChatGPT can understand and mention your business.",
     heroImage: "/img/homepage-hero.webp",
     ctaLabel: "Get a free SEO check",
     bullets: [
@@ -844,6 +844,20 @@ export const EN_PAGES = [
         ],
       },
       {
+        h2: "Do you help businesses show up in AI search?",
+        body: [
+          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimisation (AEO) and generative engine optimisation (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers.",
+          "AI search builds on good SEO, so it is part of every plan rather than a separate product. The work covers:",
+        ],
+        bullets: [
+          "Answer-first pages: each question your buyers ask gets a short, clear answer before the detail.",
+          "Structured data (schema) so search engines and AI tools read your services and location correctly.",
+          "FAQ sections built from the questions your customers really ask.",
+          "The same business details on your website, Google Business Profile and directories.",
+          "Checks that AI crawlers can reach your site, and regular checks of how AI tools describe your business.",
+        ],
+      },
+      {
         h2: "Which SEO services do we offer in the UK?",
         body: ["These are the services we offer to UK businesses today:"],
         bullets: [
@@ -851,6 +865,7 @@ export const EN_PAGES = [
           "[SEO content writing services](/en-gb/seo-content-writing-services): service pages, blog posts and guides in UK English.",
           "[SaaS SEO agency](/en-gb/saas-seo-agency): keyword strategy, comparison and feature pages for software companies.",
           "SEO audits and technical SEO: indexing, site speed and structure, included in every plan.",
+          "AI search optimisation (AEO and GEO): answer-first pages, schema and FAQs so Google AI Overviews and ChatGPT can quote you.",
           "Web design and development: WordPress and custom websites built to rank from day one.",
         ],
       },
@@ -903,6 +918,8 @@ export const EN_PAGES = [
       { q: "Do you work with businesses outside London?", a: "Yes. We work remotely with businesses anywhere in the UK and meet by video call." },
       { q: "Can you also build or fix our website?", a: "Yes. We build and fix WordPress and custom websites, so SEO changes do not wait for another supplier." },
       { q: "Do you offer contracts?", a: "We do not require long contracts. The quote sets out what is included and for how long." },
+      { q: "What are AEO and GEO?", a: "AEO (answer engine optimisation) and GEO (generative engine optimisation) are the work that helps AI tools such as Google AI Overviews and ChatGPT find, understand and mention your business. They build on SEO rather than replace it." },
+      { q: "Can you guarantee that ChatGPT will recommend us?", a: "No. Nobody controls what AI tools say. We make your site clear, accurate and easy to quote, and we check regularly how AI tools describe you." },
       { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. We guarantee clear work and honest reporting." },
     ],
     contactTitle: "Get a free SEO check",
@@ -918,11 +935,11 @@ export const EN_PAGES = [
     schemaType: "WebPage",
     metaTitle: "SEO Consultant for Small and Growing US Businesses",
     metaDescription:
-      "Work with an SEO consultant who does the work: technical SEO, SEO content writing and SaaS SEO for US businesses, with clear plans and quotes in USD.",
+      "SEO consultant for US businesses: technical SEO, content, SaaS SEO and AI search (AEO and GEO) for Google and ChatGPT, with quotes in USD.",
     h1: "SEO Consultant for Small and Growing US Businesses",
     tagline: "Strategy and hands-on work from one small team, with no account managers in between.",
     intro:
-      "We are a small SEO consultancy that helps US businesses win more customers from organic search. We find what stops your site from ranking, fix it in order of impact and build the pages your buyers are looking for. You work directly with the people doing the work, and you get a written quote in USD before anything starts.",
+      "We are a small SEO consultancy that helps US businesses win more customers from organic search. We find what stops your site from ranking, fix it in order of impact and build the pages your buyers are looking for. You work directly with the people doing the work, and you get a written quote in USD before anything starts. We also prepare your pages for AI search, so Google AI Overviews and ChatGPT can understand and mention your business.",
     heroImage: "/img/homepage-hero.webp",
     ctaLabel: "Get a free SEO check",
     bullets: [
@@ -941,6 +958,20 @@ export const EN_PAGES = [
         ],
       },
       {
+        h2: "Do you help businesses show up in AI search?",
+        body: [
+          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimization (AEO) and generative engine optimization (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers.",
+          "AI search builds on good SEO, so it is part of every plan rather than a separate product. The work covers:",
+        ],
+        bullets: [
+          "Answer-first pages: each question your buyers ask gets a short, clear answer before the detail.",
+          "Structured data (schema) so search engines and AI tools read your services and location correctly.",
+          "FAQ sections built from the questions your customers really ask.",
+          "The same business details on your website, Google Business Profile and directories.",
+          "Checks that AI crawlers can reach your site, and regular checks of how AI tools describe your business.",
+        ],
+      },
+      {
         h2: "Which SEO services do we offer in the US?",
         body: ["Our services for US businesses:"],
         bullets: [
@@ -948,6 +979,7 @@ export const EN_PAGES = [
           "[SEO content writing services](/en-us/seo-content-writing-services): service pages, landing pages and articles written by people.",
           "[SaaS SEO consultant](/en-us/saas-seo-consultant): keyword strategy and comparison, feature and use case pages for software.",
           "SEO audits: a full review with a prioritized list of fixes.",
+          "AI search optimization (AEO and GEO): answer-first pages, schema and FAQs so Google AI Overviews and ChatGPT can quote you.",
           "Web design and development: fast WordPress and custom sites built with SEO in mind.",
         ],
       },
@@ -999,6 +1031,8 @@ export const EN_PAGES = [
       { q: "Do you work with clients in every state?", a: "Yes. We work remotely with businesses across the US and meet by video call." },
       { q: "Can you make technical changes to our website?", a: "Yes. We work on WordPress, Shopify, WooCommerce and Next.js sites, or brief your developer." },
       { q: "Do I have to sign a long contract?", a: "No. The quote lists what is included, and we do not require long-term commitments." },
+      { q: "What are AEO and GEO?", a: "AEO (answer engine optimization) and GEO (generative engine optimization) are the work that helps AI tools such as Google AI Overviews and ChatGPT find, understand and mention your business. They build on SEO rather than replace it." },
+      { q: "Can you guarantee that ChatGPT will recommend us?", a: "No. Nobody controls what AI tools say. We make your site clear, accurate and easy to quote, and we check regularly how AI tools describe you." },
       { q: "Can you guarantee first page rankings?", a: "No one can honestly guarantee rankings. We guarantee a clear plan and transparent reporting." },
     ],
     contactTitle: "Get a free SEO check",
@@ -1014,11 +1048,11 @@ export const EN_PAGES = [
     schemaType: "WebPage",
     metaTitle: "SEO Consultant for Canadian Small Businesses",
     metaDescription:
-      "SEO consultant for Canadian small businesses: local SEO, technical fixes and content, with direct contact, a clear plan and written quotes in CAD.",
+      "SEO consultant for Canadian small businesses: local SEO, technical fixes, content and AI search (AEO and GEO), with written quotes in CAD.",
     h1: "SEO Consultant for Canadian Small Businesses",
     tagline: "Personal SEO help for businesses across Canada, from the first audit to the monthly report.",
     intro:
-      "We are a small SEO consultancy helping Canadian businesses get found on Google by the customers who need them. We look at your website, your market and the businesses that outrank you, then fix what matters most first. You speak directly with the people doing the work, and you receive a written quote in CAD before anything begins.",
+      "We are a small SEO consultancy helping Canadian businesses get found on Google by the customers who need them. We look at your website, your market and the businesses that outrank you, then fix what matters most first. You speak directly with the people doing the work, and you receive a written quote in CAD before anything begins. We also prepare your pages for AI search, so Google AI Overviews and ChatGPT can understand and mention your business.",
     heroImage: "/img/homepage-hero.webp",
     ctaLabel: "Get a free SEO check",
     bullets: [
@@ -1037,6 +1071,20 @@ export const EN_PAGES = [
         ],
       },
       {
+        h2: "Do you help businesses show up in AI search?",
+        body: [
+          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimization (AEO) and generative engine optimization (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers.",
+          "AI search builds on good SEO, so it is part of every plan rather than a separate product. The work covers:",
+        ],
+        bullets: [
+          "Answer-first pages: each question your buyers ask gets a short, clear answer before the detail.",
+          "Structured data (schema) so search engines and AI tools read your services and location correctly.",
+          "FAQ sections built from the questions your customers really ask.",
+          "The same business details on your website, Google Business Profile and directories.",
+          "Checks that AI crawlers can reach your site, and regular checks of how AI tools describe your business.",
+        ],
+      },
+      {
         h2: "Which SEO services do we offer in Canada?",
         body: ["What we can do for Canadian businesses:"],
         bullets: [
@@ -1044,6 +1092,7 @@ export const EN_PAGES = [
           "Technical SEO: indexing, site speed and structure, included in every plan.",
           "SEO content writing: service pages and guides written for Canadian customers.",
           "French pages for Quebec and other French speaking markets, based on French keyword research.",
+          "AI search optimization (AEO and GEO): answer-first pages, schema and FAQs so Google AI Overviews and ChatGPT can quote you.",
           "Web design and development: WordPress and custom sites built to rank.",
         ],
       },
@@ -1095,6 +1144,8 @@ export const EN_PAGES = [
       { q: "Do you offer SEO in French?", a: "Yes. We plan French pages from French keyword research for Quebec and other French speaking markets." },
       { q: "Do you work with businesses across Canada?", a: "Yes. We work remotely with businesses in every province and territory." },
       { q: "Can you build or update our website?", a: "Yes. We build and fix WordPress and custom websites." },
+      { q: "What are AEO and GEO?", a: "AEO (answer engine optimization) and GEO (generative engine optimization) are the work that helps AI tools such as Google AI Overviews and ChatGPT find, understand and mention your business. They build on SEO rather than replace it." },
+      { q: "Can you guarantee that ChatGPT will recommend us?", a: "No. Nobody controls what AI tools say. We make your site clear, accurate and easy to quote, and we check regularly how AI tools describe you." },
       { q: "Can you guarantee rankings?", a: "No one can honestly guarantee rankings. We guarantee clear work and honest reporting." },
     ],
     contactTitle: "Get a free SEO check",
@@ -1894,6 +1945,7 @@ export const EN_PAGES = [
           "An SEO audit of your site and the competitors that rank above you.",
           "Technical checks: indexing, site speed and structure.",
           "Keyword research in your country's own search data.",
+          "AI search optimisation (AEO and GEO): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
           "A monthly report in plain language."
         ]
       },
@@ -2026,6 +2078,7 @@ export const EN_PAGES = [
           "An SEO audit of your site and the competitors that rank above you.",
           "Technical checks: indexing, site speed and structure.",
           "Keyword research in your country's own search data.",
+          "AI search optimization (AEO and GEO): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
           "A monthly report in plain language."
         ]
       },
@@ -2159,6 +2212,7 @@ export const EN_PAGES = [
           "An SEO audit of your site and the competitors that rank above you.",
           "Technical checks: indexing, site speed and structure.",
           "Keyword research in your country's own search data.",
+          "AI search optimization (AEO and GEO): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
           "A monthly report in plain language."
         ]
       },

@@ -290,6 +290,9 @@ export const EN_FULL_US = [
       { h2: "What is search intent?", body: ["The goal behind a search: to learn, compare or buy. A page ranks best when it matches the intent of its keyword."] },
       { h2: "What is a 301 redirect?", body: ["A permanent redirect from an old URL to a new one, which keeps most of the old page's ranking value."] },
       { h2: "What is domain authority?", body: ["A score from SEO tools that estimates how strong a site's backlink profile is. Google does not use these scores, but they help compare competitors."] },
+      { h2: "What is AEO?", body: ["Answer engine optimization: making your pages easy for answer engines such as Google AI Overviews, ChatGPT and Perplexity to read and quote. It relies on clear answers, FAQs and structured data."] },
+      { h2: "What is GEO?", body: ["Generative engine optimization: helping AI tools that write their own answers mention, describe and link to your business correctly. It builds on SEO with clear facts, consistent business details and content worth citing."] },
+      { h2: "What are Google AI Overviews?", body: ["The AI-written summaries Google shows above some search results, with links to the pages it used. Pages that rank well and answer the question clearly are more likely to be linked."] },
     ],
     faq: [
       { q: "What does SEO stand for?", a: "Search engine optimization: improving a website so it ranks higher in unpaid search results." },

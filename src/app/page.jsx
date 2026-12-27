@@ -63,7 +63,7 @@ const HOME_SECTIONS = [
     table: {
       head: ["Tjänst", "Det här ingår"],
       rows: [
-        ["SEO-byrå", "Sökordsanalys, teknisk SEO, innehåll, länkbygge, lokal SEO och månadsrapport"],
+        ["SEO-byrå", "Sökordsanalys, teknisk SEO, AI-sök (AEO och GEO), innehåll, länkbygge, lokal SEO och månadsrapport"],
         ["SEO-analys", "Gratis SEO-check eller komplett analys med prioriterad åtgärdslista"],
         ["Hemsida och webbutveckling", "Hemsidor i WordPress, webbutiker i Shopify och WooCommerce, skräddarsydda sajter i Next.js och React, landningssidor och underhåll"],
       ],
@@ -120,6 +120,7 @@ const FAQ = [
   { q: "Vad kostar det?", a: "Det beror på omfattningen. Efter en kort genomgång får ni en skriftlig offert innan arbetet börjar." },
   { q: "Kan ni förbättra en hemsida som redan finns?", a: "Ja. Vi tar över och förbättrar befintliga hemsidor och webbutiker och börjar alltid med en genomgång av det som finns." },
   { q: "Hur lång tid tar SEO?", a: "Tekniska förbättringar kan märkas efter några veckor, nytt innehåll tar oftast några månader. Vi mäter från första dagen." },
+  { q: "Hjälper ni oss att synas i AI-sök som ChatGPT?", a: "Ja. Med AEO (answer engine optimization) och GEO (generative engine optimization) skriver vi sidor med tydliga svar, lägger till strukturerad data och vanliga frågor, så att Google AI Overviews och ChatGPT lättare förstår och nämner er. Det bygger på vanlig SEO och ingår i våra SEO-uppdrag." },
   { q: "Arbetar ni med både SEO och hemsidor?", a: "Ja. Vi bygger hemsidor med SEO från start och kan sedan fortsätta med löpande SEO, så att ni bara har en leverantör." },
 ];
 
