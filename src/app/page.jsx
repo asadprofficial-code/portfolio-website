@@ -4,7 +4,7 @@ import EnHomeView from "@/components/EnHomeView";
 import { SITE } from "@/lib/site";
 
 const p = getEnPage("/");
-// Rotens mall gäller inte sidan i samma mapp, så namnet läggs till här.
+// Rotens titelmall gäller inte sidan i samma mapp, så namnet läggs till här.
 export const metadata = { ...enMetadata(p), title: { absolute: `${p.metaTitle} | ${SITE.name}` } };
 
 export default function Page() {

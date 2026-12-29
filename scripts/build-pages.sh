@@ -31,18 +31,14 @@ redirect() { # $1 = fil under out, $2 = mål (utan basadress), $3 = lang
   mkdir -p "$ROOT/out/$(dirname "$1")"
   printf '<!DOCTYPE html><html lang="%s"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><link rel="canonical" href="%s"><meta http-equiv="refresh" content="0; url=%s"></head><body><a href="%s">%s</a></body></html>\n' "$3" "$to" "$to" "$to" "$to" > "$ROOT/out/$1"
 }
-# Kanada låg förut i /en-ca: varje gammal /en-ca-adress pekar på samma sida i roten.
-(cd "$ROOT/out" && find . -name index.html -not -path './sv-se/*' -not -path './en-gb/*' -not -path './en-us/*' -not -path './_next/*' -not -path './404/*' -not -path './_not-found/*' | sed 's|^\./||') | while read -r f; do
-  rel="${f%index.html}"; redirect "en-ca/$f" "$rel" en-CA
-done
-# Svenska låg förut i roten: varje gammal svensk adress pekar på samma sida i /sv-se (startsidan är nu Kanada).
+# Svenska låg förut i roten: varje gammal svensk adress pekar på samma sida i /sv-se (startsidan är nu den engelska för hela världen).
 (cd "$ROOT/out/sv-se" && find . -mindepth 2 -name index.html | sed 's|^\./||') | while read -r f; do
   rel="${f%index.html}"; [ -e "$ROOT/out/$f" ] || redirect "$f" "sv-se/$rel" sv
 done
 for f in "${!OLD[@]}"; do redirect "$f" "${OLD[$f]}" sv; done
-# Rätt lang-attribut i den statiska HTML:en: roten är kanadensisk engelska, övriga mappar sitt eget språk
-for pair in "sv-se:sv" "en-gb:en-GB" "en-us:en-US" "en:en"; do
+# Rätt lang-attribut i den statiska HTML:en: roten är engelska, övriga mappar sitt eget språk
+for pair in "sv-se:sv" "en-gb:en-GB" "en-us:en-US" "en-ca:en-CA"; do
   dir="${pair%%:*}"; lang="${pair##*:}"
-  [ -d "$ROOT/out/$dir" ] && find "$ROOT/out/$dir" -name '*.html' -exec sed -i "s/<html lang=\"en-CA\"/<html lang=\"$lang\"/" {} +
+  [ -d "$ROOT/out/$dir" ] && find "$ROOT/out/$dir" -name '*.html' -exec sed -i "s/<html lang=\"en\"/<html lang=\"$lang\"/" {} +
 done
 echo "Klart: ./out"

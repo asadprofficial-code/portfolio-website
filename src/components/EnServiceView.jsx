@@ -36,7 +36,7 @@ export function enSchema(p) {
       description: p.metaDescription,
       url: absoluteUrl(p.path),
       inLanguage: p.hreflang,
-      areaServed: { "@type": "Country", name: p.country },
+      areaServed: p.country ? { "@type": "Country", name: p.country } : "Worldwide",
       provider: { "@id": `${SITE.url}/#organization` },
     },
     p.faq?.length > 0 && {

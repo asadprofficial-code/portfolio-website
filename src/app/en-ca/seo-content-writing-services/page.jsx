@@ -1,7 +1,7 @@
 import { getEnPage } from "@/data/en";
 import EnServiceView, { enMetadata } from "@/components/EnServiceView";
 
-const p = getEnPage("/web-design-toronto");
+const p = getEnPage("/en-ca/seo-content-writing-services");
 export const metadata = enMetadata(p);
 
 export default function Page() {

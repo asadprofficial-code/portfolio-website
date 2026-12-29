@@ -23,9 +23,9 @@ export const metadata = {
     template: `%s | ${SITE.name}`,
   },
   description:
-    "SEO and web design for small businesses in Canada, the UK, the US and Sweden. Websites that get found on Google, clear quotes and direct contact with the people doing the work.",
+    "SEO and web design for small businesses worldwide. Websites that get found on Google, clear quotes and direct contact with the people doing the work.",
   applicationName: SITE.name,
-  openGraph: { type: "website", locale: "en_CA", siteName: SITE.name, images: [absoluteUrl("/img/homepage-hero.webp")] },
+  openGraph: { type: "website", locale: "en_US", siteName: SITE.name, images: [absoluteUrl("/img/homepage-hero.webp")] },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   formatDetection: { telephone: false },
@@ -42,7 +42,7 @@ const organizationSchema = [
     url: absoluteUrl("/"),
     logo: absoluteUrl("/icon.svg"),
     email: SITE.email,
-    description: "SEO consultant and web design for small businesses in Canada, the UK, the US and Sweden.",
+    description: "SEO consultant and web design for small businesses worldwide, with country sites for the US, the UK, Canada and Sweden.",
     sameAs: [SITE.linkedin, SITE.fiverr].filter(Boolean),
     areaServed: [
       { "@type": "Country", name: "Canada" },
@@ -59,14 +59,14 @@ const organizationSchema = [
     "@id": `${SITE.url}/#website`,
     url: absoluteUrl("/"),
     name: SITE.name,
-    inLanguage: ["en-CA", "en-GB", "en-US", "sv-SE"],
+    inLanguage: ["en", "en-US", "en-GB", "en-CA", "sv-SE"],
     publisher: { "@id": `${SITE.url}/#organization` },
   },
 ];
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-CA">
+    <html lang="en">
       <body suppressHydrationWarning>
         {GA_ID && (
           <>
