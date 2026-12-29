@@ -1,0 +1,5 @@
+:HL["/portfolio-website/_next/static/chunks/3s09d5rh_cecl.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"small-business-web-design","h":64,"c":"$Q2"}]]
+0:{"b":"9o3xKpCOTeoI5m3-nK5t5","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
