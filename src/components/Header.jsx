@@ -1,6 +1,8 @@
 "use client";
 
 import SiteHeader from "@/components/SiteHeader";
+import { ARTICLE_MENU } from "@/data/articleMenu";
+import { isLive } from "@/lib/publish";
 
 // Sidhuvud för de svenska sidorna: fyra länkar och Kontakta oss i toppen,
 // resten av sidorna i burgermenyn (samma upplägg som de engelska länderna).
@@ -37,8 +39,7 @@ const GROUPS = [
       { href: "/sv-se/guide/sokmotoroptimering", label: "Guide: sökmotoroptimering" },
       { href: "/sv-se/guide/bygga-hemsida-foretag", label: "Guide: bygga hemsida" },
       { href: "/sv-se/ordlista", label: "SEO-ordlista" },
-      { href: "/sv-se/guide/varfor-syns-inte-min-hemsida-pa-google", label: "Varför syns inte hemsidan?" },
-      { href: "/sv-se/guide/vad-ar-on-page-seo", label: "Vad är on page SEO?" },
+      ...ARTICLE_MENU.filter((a) => isLive(a) && a.path.startsWith("/sv-se/")).map((a) => ({ href: a.path, label: a.label })),
     ],
   },
   {

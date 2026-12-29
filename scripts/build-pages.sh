@@ -9,6 +9,9 @@ restore() { [ -d "$PARK" ] && mv "$PARK" "$API"; }
 trap restore EXIT
 mv "$API" "$PARK"
 export GH_PAGES=1
+export NEXT_PUBLIC_BUILD_DATE="${NEXT_PUBLIC_BUILD_DATE:-$(date -u +%F)}"
+# Engelska artiklar: route-filer skapas bara för artiklar vars liveFrom har passerat (se src/data/enArticles.js)
+node "$ROOT/scripts/article-routes.mjs" "$NEXT_PUBLIC_BUILD_DATE"
 export NEXT_PUBLIC_BASE_PATH="${NEXT_PUBLIC_BASE_PATH:-/portfolio-website}"
 export NEXT_PUBLIC_SITE_URL="${NEXT_PUBLIC_SITE_URL:-https://asadprofficial-code.github.io/portfolio-website}"
 export NEXT_PUBLIC_GSC_VERIFICATION="${NEXT_PUBLIC_GSC_VERIFICATION:-}"

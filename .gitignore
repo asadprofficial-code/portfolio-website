@@ -8,3 +8,11 @@ out
 .DS_Store
 out
 .api-parked
+
+# Genereras av scripts/article-routes.mjs
+/src/app/en-gb/guides/what-are-seo-services/
+/src/app/en-us/guides/how-many-keywords-per-page/
+/src/app/en-ca/guides/how-long-does-local-seo-take/
+/src/app/en-gb/guides/keyword-research-for-seo/
+/src/app/en-us/guides/do-google-reviews-help-seo/
+/src/app/en-ca/guides/is-seo-still-relevant/

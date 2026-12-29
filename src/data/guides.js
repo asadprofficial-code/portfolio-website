@@ -1,4 +1,5 @@
 import { SV_ARTICLES } from "@/data/svArticles";
+import { isLive } from "@/lib/publish";
 // Guider (informativa sidor). Svaret först, rubriker som frågor och länkar till tjänstesidorna.
 export const GUIDES = [
   {
@@ -244,7 +245,7 @@ export const GUIDES = [
 ];
 
 // Artiklar 29 dec 2026
-GUIDES.push(...SV_ARTICLES);
+GUIDES.push(...SV_ARTICLES.filter(isLive));
 
 export function getGuide(slug) {
   return GUIDES.find((g) => g.slug === slug);

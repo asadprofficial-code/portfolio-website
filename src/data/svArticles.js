@@ -1,4 +1,5 @@
 // Svenska artiklar (29 dec 2026) från seo/portfolio/articles. Ett frågesökord per artikel, länkar till tjänstesidorna.
+// liveFrom: the page, its menu link and its sitemap entry appear in builds from that date (UTC).
 export const SV_ARTICLES = [
   {
     "slug": "varfor-syns-inte-min-hemsida-pa-google",
@@ -7,7 +8,7 @@ export const SV_ARTICLES = [
     "metaDescription": "Syns inte din hemsida på Google? Här är de vanligaste orsakerna, hur du kontrollerar varje sak själv och vad du gör för att börja synas.",
     "h1": "Varför syns inte min hemsida på Google?",
     "tagline": "Syns inte din hemsida på Google? Här är de vanligaste orsakerna, hur du kontrollerar varje sak själv och vad du gör för att börja synas.",
-    "published": "2026-12-29",
+    "published": "2027-01-10",
     "heroImage": "/img/seo-dashboard.webp",
     "ctaTitle": "Vill ni ha hjälp att synas på Google?",
     "answer": "De vanligaste orsakerna är att Google inte har hittat sidan än, att något på sajten blockerar Google, eller att sidan inte matchar det kunderna söker på. Allt går att kontrollera gratis på några minuter, och det mesta går att åtgärda. Börja med att söka på site:dinadress.se i Google. Får du inga träffar alls har Google inte indexerat sajten. Får du träffar men hittar inte dig själv på dina sökord är problemet ett annat: sajten finns i Google men rankar för lågt.",
@@ -111,7 +112,9 @@ export const SV_ARTICLES = [
         "q": "Räcker det att ha en hemsida för att synas?",
         "a": "Nej. Sajten måste vara indexerad, tekniskt i ordning och ha sidor som svarar på det kunderna söker på."
       }
-    ]
+    ],
+    "liveFrom": "2027-01-10",
+    "menuLabel": "Varför syns inte hemsidan?"
   },
   {
     "slug": "vad-ar-on-page-seo",
@@ -120,7 +123,7 @@ export const SV_ARTICLES = [
     "metaDescription": "On page SEO är det du gör på själva sidan för att ranka högre: titel, rubriker, text, bilder och länkar. Så går du igenom en sida steg för steg.",
     "h1": "Vad är on page SEO?",
     "tagline": "On page SEO är det du gör på själva sidan för att ranka högre: titel, rubriker, text, bilder och länkar.",
-    "published": "2026-12-29",
+    "published": "2027-01-14",
     "heroImage": "/img/seo-dashboard.webp",
     "ctaTitle": "Vill ni ha hjälp att synas på Google?",
     "answer": "On page SEO är allt du gör på själva sidan för att den ska ranka högre i Google: sidans titel, rubriker, text, bilder, interna länkar och hur snabbt den laddar. Det är den del av SEO som du har full kontroll över, eftersom allt sker på din egen sajt. Motsatsen är off page SEO, som handlar om det som händer utanför sajten, till exempel länkar från andra webbplatser och din Google Företagsprofil.",
@@ -238,6 +241,8 @@ export const SV_ARTICLES = [
         "q": "Kan jag göra on page SEO själv i WordPress?",
         "a": "Ja. Ett tillägg som Yoast eller Rank Math hjälper dig med titel, metabeskrivning och schema."
       }
-    ]
+    ],
+    "liveFrom": "2027-01-14",
+    "menuLabel": "Vad är on page SEO?"
   }
 ];

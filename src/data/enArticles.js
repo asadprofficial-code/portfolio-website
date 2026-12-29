@@ -1,4 +1,5 @@
 // Articles per country (29 Dec 2026), from seo/portfolio/articles. Each targets one question keyword and links to its service page.
+// liveFrom: the page, its menu link and its sitemap entry appear in builds from that date (UTC).
 export const EN_ARTICLES = [
   {
     "hreflang": "en-CA",
@@ -108,7 +109,9 @@ export const EN_ARTICLES = [
     ],
     "contactTitle": "Want us to look at your website?",
     "contactLead": "Email us your website address and your question. We will reply within one business day with the most important things to fix.",
-    "mailSubject": "SEO question (Canada)"
+    "mailSubject": "SEO question (Canada)",
+    "liveFrom": "2027-01-13",
+    "menuLabel": "How long local SEO takes"
   },
   {
     "hreflang": "en-CA",
@@ -211,7 +214,9 @@ export const EN_ARTICLES = [
     ],
     "contactTitle": "Want us to look at your website?",
     "contactLead": "Email us your website address and your question. We will reply within one business day with the most important things to fix.",
-    "mailSubject": "SEO question (Canada)"
+    "mailSubject": "SEO question (Canada)",
+    "liveFrom": "2027-01-17",
+    "menuLabel": "Is SEO still relevant?"
   },
   {
     "hreflang": "en-GB",
@@ -336,7 +341,9 @@ export const EN_ARTICLES = [
     ],
     "contactTitle": "Want us to look at your website?",
     "contactLead": "Email us your website address and your question. We will reply within one working day with the most important things to fix.",
-    "mailSubject": "SEO question (UK)"
+    "mailSubject": "SEO question (UK)",
+    "liveFrom": "2027-01-11",
+    "menuLabel": "What are SEO services?"
   },
   {
     "hreflang": "en-GB",
@@ -467,7 +474,9 @@ export const EN_ARTICLES = [
     ],
     "contactTitle": "Want us to look at your website?",
     "contactLead": "Email us your website address and your question. We will reply within one working day with the most important things to fix.",
-    "mailSubject": "SEO question (UK)"
+    "mailSubject": "SEO question (UK)",
+    "liveFrom": "2027-01-15",
+    "menuLabel": "Keyword research guide"
   },
   {
     "hreflang": "en-US",
@@ -582,7 +591,9 @@ export const EN_ARTICLES = [
     ],
     "contactTitle": "Want us to look at your website?",
     "contactLead": "Email us your website address and your question. We will reply within one business day with the most important things to fix.",
-    "mailSubject": "SEO question (US)"
+    "mailSubject": "SEO question (US)",
+    "liveFrom": "2027-01-12",
+    "menuLabel": "Keywords per page"
   },
   {
     "hreflang": "en-US",
@@ -693,6 +704,8 @@ export const EN_ARTICLES = [
     ],
     "contactTitle": "Want us to look at your website?",
     "contactLead": "Email us your website address and your question. We will reply within one business day with the most important things to fix.",
-    "mailSubject": "SEO question (US)"
+    "mailSubject": "SEO question (US)",
+    "liveFrom": "2027-01-16",
+    "menuLabel": "Do Google reviews help SEO?"
   }
 ];
