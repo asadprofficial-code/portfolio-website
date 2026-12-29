@@ -1,3 +1,4 @@
+import { SV_ARTICLES } from "@/data/svArticles";
 // Guider (informativa sidor). Svaret först, rubriker som frågor och länkar till tjänstesidorna.
 export const GUIDES = [
   {
@@ -241,6 +242,9 @@ export const GUIDES = [
     ],
   },
 ];
+
+// Artiklar 29 dec 2026
+GUIDES.push(...SV_ARTICLES);
 
 export function getGuide(slug) {
   return GUIDES.find((g) => g.slug === slug);

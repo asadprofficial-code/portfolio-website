@@ -37,6 +37,8 @@ const GROUPS = [
       { href: "/sv-se/guide/sokmotoroptimering", label: "Guide: sökmotoroptimering" },
       { href: "/sv-se/guide/bygga-hemsida-foretag", label: "Guide: bygga hemsida" },
       { href: "/sv-se/ordlista", label: "SEO-ordlista" },
+      { href: "/sv-se/guide/varfor-syns-inte-min-hemsida-pa-google", label: "Varför syns inte hemsidan?" },
+      { href: "/sv-se/guide/vad-ar-on-page-seo", label: "Vad är on page SEO?" },
     ],
   },
   {

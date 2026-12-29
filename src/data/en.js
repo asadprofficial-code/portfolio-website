@@ -2,6 +2,7 @@ import { EN_FULL_GB } from "@/data/enFullGb";
 import { EN_FULL_US } from "@/data/enFullUs";
 import { EN_FULL_CA } from "@/data/enFullCa";
 import { EN_GLOBAL } from "@/data/enGlobal";
+import { EN_ARTICLES } from "@/data/enArticles";
 // English money pages, one folder per country (/en-gb, /en-us, /en-ca), rendered by EnServiceView.
 // Each page targets one keyword from seo/portfolio/04-services-keyword-map-2026-12-24.md and is written
 // for its own market: UK English for /en-gb/, US English for /en-us/, Canadian English for /en-ca/.
@@ -2725,5 +2726,8 @@ EN_PAGES.push(...EN_FULL_GB, ...EN_FULL_US, ...EN_FULL_CA);
 
 // Worldwide pages in the root (29 Dec 2026).
 EN_PAGES.push(...EN_GLOBAL);
+
+// Articles per country (29 Dec 2026).
+EN_PAGES.push(...EN_ARTICLES);
 
 export const getEnPage = (path) => EN_PAGES.find((p) => p.path === path);
