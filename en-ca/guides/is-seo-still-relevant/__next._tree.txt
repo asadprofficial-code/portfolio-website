@@ -1,7 +1,0 @@
-:HL["/portfolio-website/_next/static/chunks/3s09d5rh_cecl.css","style"]
-:HC["/",""]
-4:[["children",{"s":"__PAGE__","h":160}]]
-3:[["children",{"s":"is-seo-still-relevant","h":96,"c":"$Q4"}]]
-2:[["children",{"s":"guides","h":96,"c":"$Q3"}]]
-1:[["children",{"s":"en-ca","h":64,"c":"$Q2"}]]
-0:{"b":"yF0KW5R_23AHr_MRqcuXA","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
