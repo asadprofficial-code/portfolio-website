@@ -23,7 +23,7 @@ export default function sitemap() {
     { path: "/kontakta-oss", priority: 0.7 },
     { path: "/integritetspolicy", priority: 0.2 },
   ];
-  const sv = routes.map((r) => ({ url: absoluteUrl(r.path), lastModified: now, changeFrequency: "monthly", priority: r.priority }));
+  const sv = routes.map((r) => ({ url: absoluteUrl(r.path), lastModified: now, changeFrequency: "monthly", priority: r.priority, alternates: { languages: hreflangFor(r.path) } }));
   const en = [...EN_PAGES, ...EN_GUIDES].map((p) => ({
     url: absoluteUrl(p.path), lastModified: now, changeFrequency: "monthly", priority: 0.8,
     alternates: { languages: hreflangFor(p.path) },

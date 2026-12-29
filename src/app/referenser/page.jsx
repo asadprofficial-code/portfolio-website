@@ -1,3 +1,4 @@
+import { hreflangFor } from "@/lib/i18n";
 import HeroImage from "@/components/sections/HeroImage";
 import Image from "@/components/Img";
 import { VISIBLE_PROJECTS } from "@/data/projects";
@@ -6,7 +7,7 @@ import CtaBand from "@/components/CtaBand";
 export const metadata = {
   title: "Referenser: hemsidor, webbutiker och SEO",
   description: "Se projekt vi har arbetat med: SEO för svenska företag som Techknight, Nytt Tak, Bilping och Rut Assistans samt hemsidor och webbutiker.",
-  alternates: { canonical: "/referenser" },
+  alternates: { canonical: "/referenser", languages: hreflangFor("/referenser") },
 };
 
 export default function ReferenserPage() {

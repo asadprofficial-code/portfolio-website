@@ -309,9 +309,9 @@ export const EN_FULL_US = [
     ...US,
     path: "/en-us/our-work",
     schemaType: "CollectionPage",
-    metaTitle: "Our Work: Websites, Online Stores and SEO Projects",
+    metaTitle: "Our Work: Websites and SEO Projects for US Clients",
     metaDescription:
-      "Websites, online stores and SEO projects we have worked on, from Shopify stores and WordPress sites to ongoing SEO for service businesses.",
+      "Websites, online stores and SEO projects we have worked on, and what we now do for US businesses: SEO, technical fixes, content and web design.",
     h1: "Our Work: Websites and SEO Projects",
     tagline: "Real projects we have built or worked on. Visit the live sites to see them.",
     intro:

@@ -21,38 +21,40 @@ export function marketFromPath(pathname = "/") {
   return MARKETS.find((m) => inMarket(p, m)) || MARKETS[0];
 }
 
+// Marknaden för en adress utan basePath: ett engelskt prefix, annars svenska (roten).
+const marketOf = (p) => MARKETS.find((m) => inMarket(p, m)) || MARKETS[0];
+
 export const isEnglish = (pathname) => marketFromPath(pathname).prefix !== "";
 
 // Sidor med samma syfte på olika marknader. Varje sida i en grupp får hreflang till alla andra i gruppen.
 // En sida som inte finns i någon grupp får bara en hreflang till sig själv.
 export const HREFLANG_GROUPS = [
-  // Första sidan i gruppen blir x-default, t.ex. ["/en-us/seo-services", "/en-gb/seo-services"].
-  ["/en-us/seo-services-for-small-business", "/en-gb/seo-services-for-small-business", "/en-ca/seo-services-for-small-business"],
-  ["/en-us/small-business-web-design-services", "/en-gb/small-business-website-design", "/en-ca/small-business-web-design"],
-  ["/en-us/pricing", "/en-gb/pricing", "/en-ca/pricing"],
-  ["/en-us/seo-glossary", "/en-gb/seo-glossary", "/en-ca/seo-glossary"],
-  ["/en-us/our-work", "/en-gb/our-work", "/en-ca/our-work"],
+  // Första sidan i gruppen blir x-default. Svenska (roten) är huvudsajten och står därför först.
+  ["/", "/en-us", "/en-gb", "/en-ca"],
+  ["/tjanster", "/en-us/services", "/en-gb/services", "/en-ca/services"],
+  ["/tjanster/seo", "/en-us/seo-services-for-small-business", "/en-gb/seo-services-for-small-business", "/en-ca/seo-services-for-small-business"],
+  ["/tjanster/seo-analys", "/en-us/seo-audit-services", "/en-gb/seo-audit-services", "/en-ca/seo-audit-services"],
+  ["/tjanster/webbdesign", "/en-us/small-business-web-design-services", "/en-gb/small-business-website-design", "/en-ca/small-business-web-design"],
+  ["/priser", "/en-us/pricing", "/en-gb/pricing", "/en-ca/pricing"],
+  ["/ordlista", "/en-us/seo-glossary", "/en-gb/seo-glossary", "/en-ca/seo-glossary"],
+  ["/referenser", "/en-us/our-work", "/en-gb/our-work", "/en-ca/our-work"],
+  ["/om-oss", "/en-us/about", "/en-gb/about", "/en-ca/about"],
+  ["/kontakta-oss", "/en-us/contact", "/en-gb/contact", "/en-ca/contact"],
+  ["/integritetspolicy", "/en-us/privacy-policy", "/en-gb/privacy-policy", "/en-ca/privacy-policy"],
+  ["/guide/bygga-hemsida-foretag", "/en-us/guides/how-to-build-a-website-for-a-small-business", "/en-gb/guides/how-to-create-a-business-website", "/en-ca/guides/how-to-build-a-website-for-a-small-business"],
   ["/en-us/guides/seo-checklist", "/en-gb/guides/seo-checklist", "/en-ca/guides/seo-checklist"],
-  ["/en-us/guides/how-to-build-a-website-for-a-small-business", "/en-gb/guides/how-to-create-a-business-website", "/en-ca/guides/how-to-build-a-website-for-a-small-business"],
   ["/en-us/seo-content-writing-services", "/en-gb/seo-content-writing-services", "/en-ca/seo-content-writing-services"],
   ["/en-us/saas-seo-consultant", "/en-gb/saas-seo-agency", "/en-ca/saas-seo-consultant"],
   ["/en-us/technical-seo-services", "/en-gb/technical-seo-services", "/en-ca/technical-seo-agency"],
-  ["/en-us/seo-audit-services", "/en-gb/seo-audit-services", "/en-ca/seo-audit-services"],
   ["/en-gb/local-seo-services", "/en-ca/local-seo-company"],
-  ["/en-us/services", "/en-gb/services", "/en-ca/services"],
-  ["/en-us/privacy-policy", "/en-gb/privacy-policy", "/en-ca/privacy-policy"],
-  ["/en-us", "/en-gb", "/en-ca"],
-  ["/en-us/about", "/en-gb/about", "/en-ca/about"],
-  ["/en-us/contact", "/en-gb/contact", "/en-ca/contact"],
 ];
 
-// hreflang för en engelsk sida: sig själv, plus sidorna med samma syfte på andra marknader.
+// hreflang för en sida (svensk eller engelsk): sig själv, plus sidorna med samma syfte på andra marknader.
 export function hreflangFor(path) {
   const group = HREFLANG_GROUPS.find((g) => g.includes(path)) || [path];
   const languages = {};
   for (const p of group) {
-    const m = MARKETS.find((x) => inMarket(p, x));
-    if (m) languages[m.hreflang] = absoluteUrl(p);
+    languages[marketOf(p).hreflang] = absoluteUrl(p);
   }
   // En delad guide (hreflang "en") är även x-default.
   if (group.length > 1 || languages.en) languages["x-default"] = absoluteUrl(group[0]);

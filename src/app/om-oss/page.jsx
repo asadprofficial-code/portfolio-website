@@ -1,3 +1,4 @@
+import { hreflangFor } from "@/lib/i18n";
 import Link from "next/link";
 import Img from "@/components/Img";
 import { SITE } from "@/lib/site";
@@ -12,7 +13,7 @@ import FaqList from "@/components/FaqList";
 export const metadata = {
   title: "Om oss: SEO och webbdesign för småföretag",
   description: "Vi är en liten byrå som arbetar med SEO och webbdesign för småföretag i hela Sverige. Tydlig offert, direktkontakt och möten via video.",
-  alternates: { canonical: "/om-oss" },
+  alternates: { canonical: "/om-oss", languages: hreflangFor("/om-oss") },
 };
 
 // Bara uppgifter som är sanna i dag. Lägg till org.nr, grundår m.m. när de finns.

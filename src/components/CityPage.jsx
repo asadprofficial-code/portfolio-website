@@ -1,3 +1,4 @@
+import { hreflangFor } from "@/lib/i18n";
 import { getCityPage } from "@/data/cities";
 import { absoluteUrl } from "@/lib/site";
 import ServiceView from "@/components/ServiceView";
@@ -8,7 +9,7 @@ export function cityMetadata(slug) {
   return {
     title: c.metaTitle,
     description: c.metaDescription,
-    alternates: { canonical: c.path },
+    alternates: { canonical: c.path, languages: hreflangFor(c.path) },
     openGraph: { title: c.metaTitle, description: c.metaDescription, images: [absoluteUrl(c.heroImage)] },
   };
 }

@@ -1,3 +1,4 @@
+import { hreflangFor } from "@/lib/i18n";
 import HeroImage from "@/components/sections/HeroImage";
 import ContactForm from "@/components/ContactForm";
 import FaqList from "@/components/FaqList";
@@ -7,7 +8,7 @@ import { SITE } from "@/lib/site";
 export const metadata = {
   title: "Kontakta oss för ett förslag och en offert",
   description: "Berätta om ert projekt så återkommer vi inom en arbetsdag med ett förslag. Vi är en webbyrå och SEO-byrå för småföretag i hela Sverige.",
-  alternates: { canonical: "/kontakta-oss" },
+  alternates: { canonical: "/kontakta-oss", languages: hreflangFor("/kontakta-oss") },
 };
 
 const NEXT = [

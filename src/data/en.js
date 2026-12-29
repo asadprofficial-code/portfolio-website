@@ -1536,7 +1536,7 @@ export const EN_PAGES = [
     "country": "Canada",
     "schemaType": "ContactPage",
     "metaTitle": "Contact Us: Free SEO Check for Canadian Businesses",
-    "metaDescription": "Contact our SEO and web team by email. Send your website address and get a free SEO check within one business day, with no obligation.",
+    "metaDescription": "Contact our SEO and web team from anywhere in Canada. Email your website address and get a free SEO check within one business day, in CAD.",
     "h1": "Contact us",
     "tagline": "Send us your website and we will reply within one business day.",
     "intro": "The quickest way to reach us is by email. Tell us your website address and what you would like to improve, and we will reply within one business day with a few concrete suggestions and, if you want, a time for a short video call.",
@@ -1956,6 +1956,7 @@ export const EN_PAGES = [
           "See our [small business website design](/en-gb/small-business-website-design) page for platforms, the process and what a new site includes."
         ]
       },
+      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-gb/pricing): what changes the cost of SEO and a website, and how our written quotes work.", "[SEO checklist](/en-gb/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to create a business website](/en-gb/guides/how-to-create-a-business-website): the steps from first plan to launch.", "[SEO glossary](/en-gb/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-gb/our-work) and [about us](/en-gb/about): real projects and the team behind them."]},
       {
         "h2": "Where should you start?",
         "body": [
@@ -1987,7 +1988,7 @@ export const EN_PAGES = [
     "ogLocale": "en_GB",
     "country": "United Kingdom",
     "schemaType": "WebPage",
-    "metaTitle": "Privacy Policy",
+    "metaTitle": "Privacy Policy: How We Handle Your Data (UK)",
     "metaDescription": "How we handle personal information you send us by email, how long we keep it, which cookies we use and your rights under UK GDPR.",
     "h1": "Privacy policy",
     "tagline": "How we handle the information you send us.",
@@ -2089,6 +2090,7 @@ export const EN_PAGES = [
           "See our [small business web design services](/en-us/small-business-web-design-services) page for platforms, the process and what a new site includes."
         ]
       },
+      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-us/pricing): what changes the cost of SEO and a website, and how our written quotes work.", "[SEO checklist](/en-us/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to build a website for a small business](/en-us/guides/how-to-build-a-website-for-a-small-business): the steps from first plan to launch.", "[SEO glossary](/en-us/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-us/our-work) and [about us](/en-us/about): real projects and the team behind them."]},
       {
         "h2": "Where should you start?",
         "body": [
@@ -2120,7 +2122,7 @@ export const EN_PAGES = [
     "ogLocale": "en_US",
     "country": "United States",
     "schemaType": "WebPage",
-    "metaTitle": "Privacy Policy",
+    "metaTitle": "Privacy Policy: How We Handle Your Data (US)",
     "metaDescription": "How we handle personal information you send us by email, how long we keep it, which cookies we use and your rights.",
     "h1": "Privacy policy",
     "tagline": "How we handle the information you send us.",
@@ -2223,6 +2225,7 @@ export const EN_PAGES = [
           "See our [small business web design](/en-ca/small-business-web-design) page for platforms, the process and what a new site includes."
         ]
       },
+      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-ca/pricing): what changes the cost of SEO and a website, and how our written quotes work.", "[SEO checklist](/en-ca/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to build a website for a small business](/en-ca/guides/how-to-build-a-website-for-a-small-business): the steps from first plan to launch.", "[SEO glossary](/en-ca/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-ca/our-work) and [about us](/en-ca/about): real projects and the team behind them."]},
       {
         "h2": "Where should you start?",
         "body": [
@@ -2254,7 +2257,7 @@ export const EN_PAGES = [
     "ogLocale": "en_CA",
     "country": "Canada",
     "schemaType": "WebPage",
-    "metaTitle": "Privacy Policy",
+    "metaTitle": "Privacy Policy: How We Handle Your Data (Canada)",
     "metaDescription": "How we handle personal information you send us by email, how long we keep it, which cookies we use and your rights under PIPEDA.",
     "h1": "Privacy policy",
     "tagline": "How we handle the information you send us.",

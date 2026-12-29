@@ -1,10 +1,11 @@
+import { hreflangFor } from "@/lib/i18n";
 import HeroImage from "@/components/sections/HeroImage";
 import { SITE } from "@/lib/site";
 
 export const metadata = {
-  title: "Integritetspolicy",
+  title: "Integritetspolicy: så hanterar vi dina personuppgifter",
   description: "Så behandlar vi personuppgifter som du lämnar via kontaktformuläret, hur länge vi sparar dem, vilka cookies vi använder och dina rättigheter enligt GDPR.",
-  alternates: { canonical: "/integritetspolicy" },
+  alternates: { canonical: "/integritetspolicy", languages: hreflangFor("/integritetspolicy") },
 };
 
 export default function IntegritetspolicyPage() {

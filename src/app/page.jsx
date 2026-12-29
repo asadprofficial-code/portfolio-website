@@ -1,3 +1,4 @@
+import { hreflangFor } from "@/lib/i18n";
 import HeroImage from "@/components/sections/HeroImage";
 import Link from "next/link";
 import { SITE } from "@/lib/site";
@@ -15,7 +16,7 @@ import StatsBand from "@/components/StatsBand";
 // 6 bildkort → SEO-text → siffror → 4 stora tjänstekort → tjänstelänkar → projekt med filter →
 // tekniker med flikar → FAQ. (Kundcitat och blogg läggs till när det finns riktiga sådana.)
 
-export const metadata = { alternates: { canonical: "/" } };
+export const metadata = { alternates: { canonical: "/", languages: hreflangFor("/") } };
 
 const ICON_PATHS = {
   search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm9 16-4.35-4.35",

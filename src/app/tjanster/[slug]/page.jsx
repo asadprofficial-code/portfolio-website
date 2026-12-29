@@ -1,3 +1,4 @@
+import { hreflangFor } from "@/lib/i18n";
 import { notFound } from "next/navigation";
 import { SERVICES, getService } from "@/data/services";
 import { absoluteUrl } from "@/lib/site";
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }) {
   return {
     title: s.metaTitle,
     description: s.metaDescription,
-    alternates: { canonical: `/tjanster/${s.slug}` },
+    alternates: { canonical: `/tjanster/${s.slug}`, languages: hreflangFor(`/tjanster/${s.slug}`) },
     openGraph: { title: s.metaTitle, description: s.metaDescription, images: [absoluteUrl(s.heroImage || s.image)] },
   };
 }

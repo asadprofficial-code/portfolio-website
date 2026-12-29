@@ -1,3 +1,4 @@
+import { hreflangFor } from "@/lib/i18n";
 import { SITE, absoluteUrl } from "@/lib/site";
 import HeroImage from "@/components/sections/HeroImage";
 import RichSection from "@/components/RichSection";
@@ -10,7 +11,7 @@ export function guideMetadata(g, path) {
   return {
     title: g.metaTitle,
     description: g.metaDescription,
-    alternates: { canonical: path },
+    alternates: { canonical: path, languages: hreflangFor(path) },
     openGraph: { type: "article", title: g.metaTitle, description: g.metaDescription, images: [absoluteUrl(g.heroImage)] },
   };
 }
