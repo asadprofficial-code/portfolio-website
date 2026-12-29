@@ -58,7 +58,7 @@ export default function EnServiceView({ p }) {
   const isCollection = p.schemaType === "CollectionPage";
   const isAbout = p.schemaType === "AboutPage";
   const m = marketFromPath(p.path) || {};
-  const home = m.home || "";
+  const home = m.prefix || "";
   const related = (m.nav || []).filter((n) => n.href !== p.path).map((n) => ({ ...n, page: getEnPage(n.href) })).filter((n) => n.page).slice(0, 5);
   const stepItems = (p.steps || []).map((t) => ({ title: t }));
   return (

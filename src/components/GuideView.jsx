@@ -12,7 +12,7 @@ export function guideMetadata(g, path) {
     title: g.metaTitle,
     description: g.metaDescription,
     alternates: { canonical: path, languages: hreflangFor(path) },
-    openGraph: { type: "article", title: g.metaTitle, description: g.metaDescription, images: [absoluteUrl(g.heroImage)] },
+    openGraph: { type: "article", locale: "sv_SE", title: g.metaTitle, description: g.metaDescription, images: [absoluteUrl(g.heroImage)] },
   };
 }
 

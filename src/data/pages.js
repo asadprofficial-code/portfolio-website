@@ -16,7 +16,7 @@ export const PRISER = {
       h2: "Vad kostar en hemsida för ett företag?",
       body: [
         "En hemsida som en webbyrå bygger kostar ofta mellan 25 000 och 350 000 kr. Den stora skillnaden beror på hur många sidor sajten har, om den ska ha bokning, inloggning eller webbutik, och hur mycket design och texter som ska tas fram från början.",
-        "Bygger ni själva i en hemsidebyggare kostar det från några hundralappar i månaden, men då gör ni också jobbet själva. Läs mer om skillnaderna på sidan om [hemsida för företag](/tjanster/webbdesign).",
+        "Bygger ni själva i en hemsidebyggare kostar det från några hundralappar i månaden, men då gör ni också jobbet själva. Läs mer om skillnaderna på sidan om [hemsida för företag](/sv-se/tjanster/webbdesign).",
       ],
     },
     {
@@ -34,7 +34,7 @@ export const PRISER = {
       h2: "Vad kostar sökmotoroptimering?",
       body: [
         "Löpande SEO hos svenska byråer ligger ofta mellan 3 000 och 15 000 kr i månaden eller mer. Konsulter som tar timpris tar ofta mellan 600 och 1 500 kr i timmen. En SEO-analys som engångsjobb kostar mindre och ger en prioriterad åtgärdslista.",
-        "Läs mer om vad som ingår på sidorna om [SEO för företag](/tjanster/seo) och [SEO-analys](/tjanster/seo-analys).",
+        "Läs mer om vad som ingår på sidorna om [SEO för företag](/sv-se/tjanster/seo) och [SEO-analys](/sv-se/tjanster/seo-analys).",
       ],
     },
     {

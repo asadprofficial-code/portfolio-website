@@ -15,21 +15,21 @@ export default function Footer() {
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">Tjänster</p>
           <ul className="mt-4 space-y-2 text-sm text-white/75">
             {SERVICES.map((s) => (
-              <li key={s.slug}><Link className="hover:text-white" href={`/tjanster/${s.slug}`}>{s.name}</Link></li>
+              <li key={s.slug}><Link className="hover:text-white" href={`/sv-se/tjanster/${s.slug}`}>{s.name}</Link></li>
             ))}
-            <li><Link className="hover:text-white" href="/tjanster">Alla tjänster</Link></li>
+            <li><Link className="hover:text-white" href="/sv-se/tjanster">Alla tjänster</Link></li>
           </ul>
         </div>
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">Företaget</p>
           <ul className="mt-4 space-y-2 text-sm text-white/75">
-            <li><Link className="hover:text-white" href="/om-oss">Om oss</Link></li>
-            <li><Link className="hover:text-white" href="/referenser">Referenser</Link></li>
-            <li><Link className="hover:text-white" href="/priser">Priser</Link></li>
-            <li><Link className="hover:text-white" href="/guide/sokmotoroptimering">Guide till SEO</Link></li>
-            <li><Link className="hover:text-white" href="/ordlista">SEO-ordlista</Link></li>
-            <li><Link className="hover:text-white" href="/kontakta-oss">Kontakta oss</Link></li>
-            <li><Link className="hover:text-white" href="/integritetspolicy">Integritetspolicy</Link></li>
+            <li><Link className="hover:text-white" href="/sv-se/om-oss">Om oss</Link></li>
+            <li><Link className="hover:text-white" href="/sv-se/referenser">Referenser</Link></li>
+            <li><Link className="hover:text-white" href="/sv-se/priser">Priser</Link></li>
+            <li><Link className="hover:text-white" href="/sv-se/guide/sokmotoroptimering">Guide till SEO</Link></li>
+            <li><Link className="hover:text-white" href="/sv-se/ordlista">SEO-ordlista</Link></li>
+            <li><Link className="hover:text-white" href="/sv-se/kontakta-oss">Kontakta oss</Link></li>
+            <li><Link className="hover:text-white" href="/sv-se/integritetspolicy">Integritetspolicy</Link></li>
           </ul>
         </div>
         <div>
@@ -45,7 +45,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-site flex flex-col gap-4 py-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-white/45">© {new Date().getFullYear()} {SITE.legalName}</p>
-          <CountrySwitcher current="" />
+          <CountrySwitcher current="/sv-se" />
         </div>
       </div>
     </footer>

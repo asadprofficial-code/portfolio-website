@@ -2,7 +2,7 @@ import Link from "next/link";
 import Img from "@/components/Img";
 import { VISIBLE_PROJECTS } from "@/data/projects";
 
-export default function ProjectsDark({ title = "Projekt vi har arbetat med", limit = 3, allHref = "/referenser", allLabel = "Alla referenser →", en = false }) {
+export default function ProjectsDark({ title = "Projekt vi har arbetat med", limit = 3, allHref = "/sv-se/referenser", allLabel = "Alla referenser →", en = false }) {
   return (
     <section className="bg-[#F5F7FA] py-20">
       <div className="container-site">

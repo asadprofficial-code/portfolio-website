@@ -13,7 +13,7 @@ const workBullets = (projects) =>
 export const EN_FULL_CA = [
   {
     ...CA,
-    path: "/en-ca/seo-services-for-small-business",
+    path: "/seo-services-for-small-business",
     serviceType: "Search engine optimization",
     metaTitle: "SEO Services for Small Business in Canada",
     metaDescription:
@@ -60,13 +60,13 @@ export const EN_FULL_CA = [
       {
         h2: "Do you offer local SEO in Canada?",
         body: [
-          "Yes. For businesses that serve a city or region, local SEO is often the quickest win. See our [local SEO company](/en-ca/local-seo-company) page for what is included.",
+          "Yes. For businesses that serve a city or region, local SEO is often the quickest win. See our [local SEO company](/local-seo-company) page for what is included.",
         ],
       },
       {
         h2: "Can you build or fix our website as well?",
         body: [
-          "Yes. We build websites too, so we make the technical changes ourselves. If your site is slow or outdated, start with our [small business web design](/en-ca/small-business-web-design).",
+          "Yes. We build websites too, so we make the technical changes ourselves. If your site is slow or outdated, start with our [small business web design](/small-business-web-design).",
         ],
       },
       {
@@ -100,7 +100,7 @@ export const EN_FULL_CA = [
   },
   {
     ...CA,
-    path: "/en-ca/small-business-web-design",
+    path: "/small-business-web-design",
     serviceType: "Website design",
     metaTitle: "Small Business Web Design in Canada",
     metaDescription:
@@ -158,7 +158,7 @@ export const EN_FULL_CA = [
       {
         h2: "What happens after launch?",
         body: [
-          "You can update the site yourself or ask us for changes. Many clients continue with [SEO services](/en-ca/seo-services-for-small-business) once the site is live.",
+          "You can update the site yourself or ask us for changes. Many clients continue with [SEO services](/seo-services-for-small-business) once the site is live.",
         ],
       },
       {"h2": "What does every website we build include?", "bullets": ["A page plan based on Canadian keyword research.", "Mobile-first design tested on real phones.", "Contact forms, click-to-call numbers and clear calls to action.", "Structured data for your business and services.", "A privacy policy that follows Canadian privacy rules.", "Google Search Console and Analytics set up at launch.", "A short training session so you can edit the site yourself."]},
@@ -181,7 +181,7 @@ export const EN_FULL_CA = [
   },
   {
     ...CA,
-    path: "/en-ca/pricing",
+    path: "/pricing",
     schemaType: "WebPage",
     metaTitle: "Website Design Cost and SEO Pricing in Canada",
     metaDescription:
@@ -264,7 +264,7 @@ export const EN_FULL_CA = [
   },
   {
     ...CA,
-    path: "/en-ca/seo-glossary",
+    path: "/seo-glossary",
     schemaType: "DefinedTermSet",
     metaTitle: "SEO Terms Explained: A Plain-Language SEO Glossary",
     metaDescription:
@@ -287,8 +287,8 @@ export const EN_FULL_CA = [
       { h2: "What is alt text?", body: ["A short description of an image that helps screen reader users and search engines."] },
       { h2: "What is a nofollow link?", body: ["A link marked so it passes no ranking value. Paid links should be marked sponsored."] },
       { h2: "What are Core Web Vitals?", body: ["Google's metrics for loading speed, responsiveness and visual stability on real devices."] },
-      { h2: "What is the local pack?", body: ["The map with three businesses Google shows for local searches. See our [local SEO company](/en-ca/local-seo-company) page."] },
-      { h2: "What is an SEO audit?", body: ["A review of a site's technical health, content and links that ends with a prioritized fix list. See our [SEO audit services](/en-ca/seo-audit-services)."] },
+      { h2: "What is the local pack?", body: ["The map with three businesses Google shows for local searches. See our [local SEO company](/local-seo-company) page."] },
+      { h2: "What is an SEO audit?", body: ["A review of a site's technical health, content and links that ends with a prioritized fix list. See our [SEO audit services](/seo-audit-services)."] },
       { h2: "What is search intent?", body: ["The goal behind a search: to learn, compare or buy. A page ranks best when it matches that goal."] },
       { h2: "What is AEO?", body: ["Answer engine optimization: making your pages easy for answer engines such as Google AI Overviews, ChatGPT and Perplexity to read and quote. It relies on clear answers, FAQs and structured data."] },
       { h2: "What is GEO?", body: ["Generative engine optimization: helping AI tools that write their own answers mention, describe and link to your business correctly. It builds on SEO with clear facts, consistent business details and content worth citing."] },
@@ -307,7 +307,7 @@ export const EN_FULL_CA = [
   },
   {
     ...CA,
-    path: "/en-ca/our-work",
+    path: "/our-work",
     schemaType: "CollectionPage",
     metaTitle: "Our Work: Websites and SEO Projects for Canadian Clients",
     metaDescription:
@@ -323,7 +323,7 @@ export const EN_FULL_CA = [
       {
         h2: "What do we do for Canadian businesses?",
         body: [
-          "For Canadian clients we offer [SEO for small businesses](/en-ca/seo-services-for-small-business), [local SEO](/en-ca/local-seo-company), [technical SEO](/en-ca/technical-seo-agency), [content writing](/en-ca/seo-content-writing-services), [SaaS SEO](/en-ca/saas-seo-consultant) and [web design](/en-ca/small-business-web-design), in English and, when needed, French.",
+          "For Canadian clients we offer [SEO for small businesses](/seo-services-for-small-business), [local SEO](/local-seo-company), [technical SEO](/technical-seo-agency), [content writing](/seo-content-writing-services), [SaaS SEO](/saas-seo-consultant) and [web design](/small-business-web-design), in English and, when needed, French.",
         ],
       },
     ],
@@ -339,7 +339,7 @@ export const EN_FULL_CA = [
   },
   {
     ...CA,
-    path: "/en-ca/guides/seo-checklist",
+    path: "/guides/seo-checklist",
     schemaType: "Article",
     metaTitle: "SEO Checklist for Small Business Websites in Canada",
     metaDescription:
@@ -393,7 +393,7 @@ export const EN_FULL_CA = [
           "No broken internal links or redirect chains.",
           "Structured data for your business and services.",
         ],
-        after: ["Need help? Our [technical SEO agency](/en-ca/technical-seo-agency) page explains what we fix."],
+        after: ["Need help? Our [technical SEO agency](/technical-seo-agency) page explains what we fix."],
       },
       {
         h2: "What extra checks apply to English and French sites?",
@@ -430,7 +430,7 @@ export const EN_FULL_CA = [
   },
   {
     ...CA,
-    path: "/en-ca/guides/how-to-build-a-website-for-a-small-business",
+    path: "/guides/how-to-build-a-website-for-a-small-business",
     schemaType: "Article",
     metaTitle: "How to Build a Website for a Small Business in Canada",
     metaDescription:
@@ -483,7 +483,7 @@ export const EN_FULL_CA = [
       {
         h2: "How do you make the site easy to find on Google?",
         body: [
-          "Choose one main keyword per page, use it in the title and H1, answer customer questions and link service pages from the homepage. Our [SEO checklist](/en-ca/guides/seo-checklist) lists every check in order.",
+          "Choose one main keyword per page, use it in the title and H1, answer customer questions and link service pages from the homepage. Our [SEO checklist](/guides/seo-checklist) lists every check in order.",
         ],
       },
       {
@@ -513,7 +513,7 @@ export const EN_FULL_CA = [
   },
   {
     ...CA,
-    path: "/en-ca/seo-company-toronto",
+    path: "/seo-company-toronto",
     serviceType: "Search engine optimization",
     metaTitle: "SEO Company for Toronto Businesses",
     metaDescription:
@@ -561,7 +561,7 @@ export const EN_FULL_CA = [
       {
         h2: "Do you work in other Canadian cities?",
         body: [
-          "Yes. We also work with businesses in [Calgary](/en-ca/seo-agency-calgary), and we build websites for Toronto businesses through our [web design Toronto](/en-ca/web-design-toronto) service.",
+          "Yes. We also work with businesses in [Calgary](/seo-agency-calgary), and we build websites for Toronto businesses through our [web design Toronto](/web-design-toronto) service.",
         ],
       },
       {"h2": "Which Toronto businesses do we work with?", "body": ["Toronto is Canada's financial centre, with Bay Street, a large tech sector, major hospitals and universities, and a construction boom across the GTA. It is also one of the most multilingual cities in the world. Most of our clients are smaller businesses that serve local customers: contractors, clinics, cleaners, real estate teams, accountants and consultants.", "They compete with large agencies' clients for the same searches, and usually win on focused pages and a strong Google Business Profile rather than budget."]},
@@ -588,7 +588,7 @@ export const EN_FULL_CA = [
   },
   {
     ...CA,
-    path: "/en-ca/seo-agency-calgary",
+    path: "/seo-agency-calgary",
     serviceType: "Search engine optimization",
     metaTitle: "SEO Agency for Calgary Businesses",
     metaDescription:
@@ -636,7 +636,7 @@ export const EN_FULL_CA = [
       {
         h2: "Do you work elsewhere in Canada?",
         body: [
-          "Yes. We also help businesses in [Toronto](/en-ca/seo-company-toronto) and across Canada through our [local SEO company](/en-ca/local-seo-company) service.",
+          "Yes. We also help businesses in [Toronto](/seo-company-toronto) and across Canada through our [local SEO company](/local-seo-company) service.",
         ],
       },
       {"h2": "Which Calgary businesses do we work with?", "body": ["Calgary is home to many energy company head offices, and it also has strong construction, agriculture, logistics and tech sectors, plus a busy tourism season around the Calgary Stampede. Most of our clients are smaller service businesses: trades, clinics, cleaners, real estate teams and professional firms that rely on local searches.", "They usually need a few strong pages and a complete Google Business Profile more than a large monthly retainer."]},
@@ -663,7 +663,7 @@ export const EN_FULL_CA = [
   },
   {
     ...CA,
-    path: "/en-ca/web-design-toronto",
+    path: "/web-design-toronto",
     serviceType: "Website design",
     metaTitle: "Web Design for Toronto Businesses",
     metaDescription:
@@ -717,7 +717,7 @@ export const EN_FULL_CA = [
             ["Custom code", "Speed, security and full control matter most"],
           ],
         },
-        after: ["See our [small business web design](/en-ca/small-business-web-design) page or [SEO for Toronto businesses](/en-ca/seo-company-toronto)."],
+        after: ["See our [small business web design](/small-business-web-design) page or [SEO for Toronto businesses](/seo-company-toronto)."],
       },
       {"h2": "Which Toronto businesses do we build websites for?", "body": ["We build for small and medium businesses across Toronto and the GTA: contractors, clinics, restaurants, studios, real estate teams and professional firms. Most need a clear, fast website that brings calls and form enquiries, and some need English and French versions or pages for customers who speak other languages."]},
       {"h2": "What does every website we build include?", "bullets": ["A page plan based on what customers search for in Toronto and the GTA.", "One page per main service, each with its own title, headings and call to action.", "Fast loading on mobile, tested against Core Web Vitals.", "Contact forms and click-to-call phone numbers.", "Structured data for your business and services.", "A privacy policy that follows Canadian privacy rules.", "Google Search Console and Analytics set up at launch."]},

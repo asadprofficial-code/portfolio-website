@@ -17,23 +17,32 @@ export NEXT_PUBLIC_FORM_ENDPOINT="${NEXT_PUBLIC_FORM_ENDPOINT:-https://formsubmi
 touch "$ROOT/out/.nojekyll"          # annars ignorerar GitHub Pages mappen _next
 # Gamla .html-adresser → nya sidor (meta refresh + canonical)
 declare -A OLD=(
-  [services.html]=tjanster/ [shopify-development.html]=tjanster/webbdesign/
-  [web-development.html]=tjanster/webbdesign/ [seo.html]=tjanster/seo/
-  [social-media-marketing.html]=tjanster/ [content-writing.html]=tjanster/seo/
-  [ecommerce-optimization.html]=tjanster/webbdesign/ [portfolio.html]=referenser/
-  [tjanster/shopify-utveckling/index.html]=tjanster/webbdesign/ [tjanster/webbutveckling/index.html]=tjanster/webbdesign/
-  [tjanster/e-handelsoptimering/index.html]=tjanster/webbdesign/ [tjanster/innehall/index.html]=tjanster/seo/
-  [tjanster/sociala-medier/index.html]=tjanster/ [tjanster/e-handel/index.html]=tjanster/webbdesign/
-  [about.html]=om-oss/ [team.html]=om-oss/ [blog.html]=""
+  [services.html]=sv-se/tjanster/ [shopify-development.html]=sv-se/tjanster/webbdesign/
+  [web-development.html]=sv-se/tjanster/webbdesign/ [seo.html]=sv-se/tjanster/seo/
+  [social-media-marketing.html]=sv-se/tjanster/ [content-writing.html]=sv-se/tjanster/seo/
+  [ecommerce-optimization.html]=sv-se/tjanster/webbdesign/ [portfolio.html]=sv-se/referenser/
+  [tjanster/shopify-utveckling/index.html]=sv-se/tjanster/webbdesign/ [tjanster/webbutveckling/index.html]=sv-se/tjanster/webbdesign/
+  [tjanster/e-handelsoptimering/index.html]=sv-se/tjanster/webbdesign/ [tjanster/innehall/index.html]=sv-se/tjanster/seo/
+  [tjanster/sociala-medier/index.html]=sv-se/tjanster/ [tjanster/e-handel/index.html]=sv-se/tjanster/webbdesign/
+  [about.html]=sv-se/om-oss/ [team.html]=sv-se/om-oss/ [blog.html]=sv-se/
 )
-for f in "${!OLD[@]}"; do
-  to="$NEXT_PUBLIC_SITE_URL/${OLD[$f]}"
-  mkdir -p "$ROOT/out/$(dirname "$f")"
-  printf '<!DOCTYPE html><html lang="sv"><head><meta charset="utf-8"><title>Flyttad</title><link rel="canonical" href="%s"><meta http-equiv="refresh" content="0; url=%s"></head><body><a href="%s">Sidan har flyttat</a></body></html>\n' "$to" "$to" "$to" > "$ROOT/out/$f"
+redirect() { # $1 = fil under out, $2 = mål (utan basadress), $3 = lang
+  local to="$NEXT_PUBLIC_SITE_URL/$2"
+  mkdir -p "$ROOT/out/$(dirname "$1")"
+  printf '<!DOCTYPE html><html lang="%s"><head><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><link rel="canonical" href="%s"><meta http-equiv="refresh" content="0; url=%s"></head><body><a href="%s">%s</a></body></html>\n' "$3" "$to" "$to" "$to" "$to" > "$ROOT/out/$1"
+}
+# Kanada låg förut i /en-ca: varje gammal /en-ca-adress pekar på samma sida i roten.
+(cd "$ROOT/out" && find . -name index.html -not -path './sv-se/*' -not -path './en-gb/*' -not -path './en-us/*' -not -path './_next/*' -not -path './404/*' -not -path './_not-found/*' | sed 's|^\./||') | while read -r f; do
+  rel="${f%index.html}"; redirect "en-ca/$f" "$rel" en-CA
 done
-# Rätt lang-attribut i den statiska HTML:en för de engelska mapparna
-for pair in "en-gb:en-GB" "en-us:en-US" "en-ca:en-CA" "en:en"; do
+# Svenska låg förut i roten: varje gammal svensk adress pekar på samma sida i /sv-se (startsidan är nu Kanada).
+(cd "$ROOT/out/sv-se" && find . -mindepth 2 -name index.html | sed 's|^\./||') | while read -r f; do
+  rel="${f%index.html}"; [ -e "$ROOT/out/$f" ] || redirect "$f" "sv-se/$rel" sv
+done
+for f in "${!OLD[@]}"; do redirect "$f" "${OLD[$f]}" sv; done
+# Rätt lang-attribut i den statiska HTML:en: roten är kanadensisk engelska, övriga mappar sitt eget språk
+for pair in "sv-se:sv" "en-gb:en-GB" "en-us:en-US" "en:en"; do
   dir="${pair%%:*}"; lang="${pair##*:}"
-  [ -d "$ROOT/out/$dir" ] && find "$ROOT/out/$dir" -name '*.html' -exec sed -i "s/<html lang=\"sv\"/<html lang=\"$lang\"/" {} +
+  [ -d "$ROOT/out/$dir" ] && find "$ROOT/out/$dir" -name '*.html' -exec sed -i "s/<html lang=\"en-CA\"/<html lang=\"$lang\"/" {} +
 done
 echo "Klart: ./out"

@@ -29,7 +29,7 @@ export default function CookieConsent() {
     <div role="dialog" aria-label="Cookies" className="fixed inset-x-3 bottom-3 z-50 mx-auto max-w-xl rounded-2xl border border-line bg-white p-5 shadow-xl">
       <p className="text-sm leading-relaxed text-ink-muted">
         Vi använder Google Analytics för att se hur sajten används. Statistiken aktiveras bara om du godkänner.{" "}
-        <Link href="/integritetspolicy" className="text-brand underline">Läs mer</Link>
+        <Link href="/sv-se/integritetspolicy" className="text-brand underline">Läs mer</Link>
       </p>
       <div className="mt-4 flex gap-3">
         <button type="button" className="btn-primary !py-2" onClick={() => choose("granted")}>Godkänn</button>

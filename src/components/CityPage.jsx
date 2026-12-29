@@ -10,7 +10,7 @@ export function cityMetadata(slug) {
     title: c.metaTitle,
     description: c.metaDescription,
     alternates: { canonical: c.path, languages: hreflangFor(c.path) },
-    openGraph: { title: c.metaTitle, description: c.metaDescription, images: [absoluteUrl(c.heroImage)] },
+    openGraph: { locale: "sv_SE", title: c.metaTitle, description: c.metaDescription, images: [absoluteUrl(c.heroImage)] },
   };
 }
 
@@ -23,8 +23,8 @@ export default function CityPage({ slug }) {
       area={{ "@type": "City", name: c.city }}
       serviceSlug={c.parent}
       crumbs={[
-        { href: "/", label: "Hem" },
-        { href: `/tjanster/${c.parent}`, label: c.parentName },
+        { href: "/sv-se", label: "Hem" },
+        { href: `/sv-se/tjanster/${c.parent}`, label: c.parentName },
         { label: c.city },
       ]}
     />

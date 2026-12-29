@@ -14,17 +14,17 @@ export default function EnHeader() {
   if (m.prefix === "/en") {
     return <SiteHeader home={home} top={[]} contact={{ href: `${home}#contact`, label: "Contact us" }} groups={[]} labels={{ open: "Open menu", close: "Close menu", main: "Main menu", full: "Full menu", menu: "Menu" }} />;
   }
-  const top = [findNav("SEO"), findNav("Web design"), { href: `${home}/our-work`, label: "Our work" }, { href: `${home}/about`, label: "About us" }].filter(Boolean);
+  const top = [findNav("SEO"), findNav("Web design"), { href: `${m.prefix}/our-work`, label: "Our work" }, { href: `${m.prefix}/about`, label: "About us" }].filter(Boolean);
   const groups = [
-    { title: "Services", items: [{ href: `${home}/services`, label: "All services" }, ...nav] },
+    { title: "Services", items: [{ href: `${m.prefix}/services`, label: "All services" }, ...nav] },
     { title: "Pricing, guides and cities", items: (m.extra || []).filter((n) => n.label !== "Our work") },
-    { title: "Company", items: [{ href: `${home}/our-work`, label: "Our work" }, { href: `${home}/about`, label: "About us" }, { href: `${home}/contact`, label: "Contact us" }, { href: `${home}/privacy-policy`, label: "Privacy policy" }] },
+    { title: "Company", items: [{ href: `${m.prefix}/our-work`, label: "Our work" }, { href: `${m.prefix}/about`, label: "About us" }, { href: `${m.prefix}/contact`, label: "Contact us" }, { href: `${m.prefix}/privacy-policy`, label: "Privacy policy" }] },
   ];
   return (
     <SiteHeader
       home={home}
       top={top}
-      contact={{ href: `${home}/contact`, label: "Contact us" }}
+      contact={{ href: `${m.prefix}/contact`, label: "Contact us" }}
       groups={groups}
       labels={{ open: "Open menu", close: "Close menu", main: "Main menu", full: "Full menu", menu: "Menu" }}
     />

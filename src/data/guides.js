@@ -54,7 +54,7 @@ export const GUIDES = [
           ],
         },
         after: [
-          "Läs mer om hur vi arbetar med alla fyra delarna på sidan om vår [SEO-tjänst](/tjanster/seo), och om lokal SEO på sidorna om [SEO i Göteborg](/seo-byra-goteborg) och [SEO i Stockholm](/seo-byra-stockholm).",
+          "Läs mer om hur vi arbetar med alla fyra delarna på sidan om vår [SEO-tjänst](/sv-se/tjanster/seo), och om lokal SEO på sidorna om [SEO i Göteborg](/sv-se/seo-byra-goteborg) och [SEO i Stockholm](/sv-se/seo-byra-stockholm).",
         ],
       },
       {
@@ -70,7 +70,7 @@ export const GUIDES = [
           "Se vilka webbplatser som länkar till er och till konkurrenterna.",
           "Samla allt i en åtgärdslista, sorterad efter effekt och arbetsinsats.",
         ],
-        after: ["Vill ni ha hjälp kan ni beställa en [gratis SEO-check](/tjanster/seo-analys), så skickar vi de viktigaste förbättringarna för er sajt."],
+        after: ["Vill ni ha hjälp kan ni beställa en [gratis SEO-check](/sv-se/tjanster/seo-analys), så skickar vi de viktigaste förbättringarna för er sajt."],
       },
       {
         h2: "Vad är effektiv sökmotoroptimering?",
@@ -114,7 +114,7 @@ export const GUIDES = [
           "AI-tjänster hämtar sina svar från webbsidor som redan rankar och som är lätta att citera. Samma grund som för vanlig SEO gäller därför: sidor som Google kan läsa och som svarar tydligt på frågan.",
           "Det hjälper att börja varje avsnitt med ett kort, direkt svar, att använda frågor som rubriker och att skriva fakta som går att kontrollera, som priser, tider och steg.",
         ],
-        after: ["Stöter du på ord du inte känner igen? Se vår [SEO-ordlista](/ordlista)."],
+        after: ["Stöter du på ord du inte känner igen? Se vår [SEO-ordlista](/sv-se/ordlista)."],
       },
     ],
     faq: [
@@ -157,7 +157,7 @@ export const GUIDES = [
         h2: "Ska du använda en hemsidebyggare, WordPress eller en webbyrå?",
         body: [
           "En hemsidebyggare som Wix eller Webnode är snabbast att komma igång med och kostar från några hundralappar i månaden, men du är begränsad till verktygets funktioner. WordPress är gratis att använda och mycket flexibelt, men domän och webbhotell köps separat och sajten behöver uppdateras löpande.",
-          "En webbyrå tar mest betalt men gör jobbet åt dig och bygger in SEO från början. Valet beror på hur mycket tid du har, hur mycket sajten ska klara och hur viktig den är för att få kunder. Läs mer om skillnaderna på sidan om [hemsida för företag](/tjanster/webbdesign).",
+          "En webbyrå tar mest betalt men gör jobbet åt dig och bygger in SEO från början. Valet beror på hur mycket tid du har, hur mycket sajten ska klara och hur viktig den är för att få kunder. Läs mer om skillnaderna på sidan om [hemsida för företag](/sv-se/tjanster/webbdesign).",
         ],
       },
       {
@@ -208,14 +208,14 @@ export const GUIDES = [
         h2: "Hur får man hemsidan att synas på Google?",
         body: [
           "Anslut sajten till Google Search Console så att du ser om sidorna är indexerade och vilka sökningar de syns för. Se till att sajten laddar snabbt på mobilen och att varje sida har en tydlig titel och rubrik.",
-          "Har ni lokala kunder är en komplett Google Företagsprofil lika viktig som själva hemsidan. Läs mer i vår [guide till sökmotoroptimering](/guide/sokmotoroptimering).",
+          "Har ni lokala kunder är en komplett Google Företagsprofil lika viktig som själva hemsidan. Läs mer i vår [guide till sökmotoroptimering](/sv-se/guide/sokmotoroptimering).",
         ],
       },
       {
         h2: "Vad kostar det att bygga en hemsida för företag?",
         body: [
           "Att bygga själv i en hemsidebyggare kostar från några hundralappar i månaden. Byråbyggda hemsidor kostar ofta mellan 25 000 och 350 000 kr, beroende på antal sidor och funktioner. Till det kommer löpande kostnader för domän, webbhotell och underhåll.",
-          "Se vad som påverkar priset på vår sida om [priser för SEO och hemsidor](/priser).",
+          "Se vad som påverkar priset på vår sida om [priser för SEO och hemsidor](/sv-se/priser).",
         ],
       },
       {

@@ -56,7 +56,7 @@ export default function EnGuideView({ g }) {
           <h2 className="h2">Want help with your SEO?</h2>
           <p className="lead mt-3">Pick your country to see how we can help, or email us your website URL for a free check.</p>
           <div className="mt-6 flex flex-wrap gap-3">
-            {MARKETS.filter((m) => m.label && m.live && m.prefix).map((m) => (
+            {MARKETS.filter((m) => m.label && m.live && m.lang.startsWith("en")).map((m) => (
               <Link key={m.prefix} href={m.home} className="btn-primary">{m.label}</Link>
             ))}
             <a href={`mailto:${SITE.email}`} className="btn-primary">Email {SITE.email}</a>

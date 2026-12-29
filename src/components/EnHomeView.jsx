@@ -38,8 +38,8 @@ const TECH = [
 ];
 
 export default function EnHomeView({ p }) {
-  const m = MARKETS.find((x) => x.prefix === p.path) || {};
-  const home = p.path;
+  const m = MARKETS.find((x) => x.home === p.path) || {};
+  const home = m.prefix ?? p.path;
   const nav = m.nav || [];
   const services = nav.map((n) => ({ ...n, page: getEnPage(n.href) })).filter((n) => n.page);
   const optimise = p.hreflang === "en-GB" ? "Optimised" : "Optimized";

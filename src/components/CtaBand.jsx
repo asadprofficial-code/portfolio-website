@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 
-export default function CtaBand({ title = "Berätta vad ni behöver hjälp med", text, href = "/kontakta-oss", label = "Kontakta oss", en = false }) {
+export default function CtaBand({ title = "Berätta vad ni behöver hjälp med", text, href = "/sv-se/kontakta-oss", label = "Kontakta oss", en = false }) {
   return (
     <section className="container-site mt-20">
       <div className="rounded-3xl bg-brand px-6 py-12 text-center text-white sm:px-12">

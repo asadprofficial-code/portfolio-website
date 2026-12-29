@@ -47,7 +47,7 @@ export default function ServiceView({ s, path, crumbs, area = { "@type": "Countr
         title={s.h1}
         tagline={s.tagline}
         description={s.intro}
-        primary={s.primaryCta || { href: "/kontakta-oss", label: "Kontakta oss" }}
+        primary={s.primaryCta || { href: "/sv-se/kontakta-oss", label: "Kontakta oss" }}
         secondary={{ href: "#sa-fungerar-det", label: "Så fungerar det" }}
       />
 
@@ -69,7 +69,7 @@ export default function ServiceView({ s, path, crumbs, area = { "@type": "Countr
       <Steps id="sa-fungerar-det" title={s.stepsTitle} steps={s.steps} />
       {s.alts.map((a, i) => (
         <ImageText key={a.title} level="h3" image={a.image} title={a.title} body={a.body} reverse={a.reverse}
-          cta={{ href: "/kontakta-oss", label: "Få ett förslag" }} muted={i % 2 === 1} />
+          cta={{ href: "/sv-se/kontakta-oss", label: "Få ett förslag" }} muted={i % 2 === 1} />
       ))}
       <CenteredText title={s.centeredTitle} body={s.centeredBody} />
       <ProjectsDark title={`Projekt där vi har arbetat med ${s.projectsLabel || s.name}`} />

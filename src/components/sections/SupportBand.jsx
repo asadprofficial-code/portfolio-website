@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 
-export default function SupportBand({ title = "Redo att växa online?", text, href = "/kontakta-oss", label = "Kontakta oss", en = false }) {
+export default function SupportBand({ title = "Redo att växa online?", text, href = "/sv-se/kontakta-oss", label = "Kontakta oss", en = false }) {
   return (
     <section className="relative overflow-hidden bg-[#081C2D] py-24 text-center text-white">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(31,122,99,.35),transparent_60%)]" aria-hidden />

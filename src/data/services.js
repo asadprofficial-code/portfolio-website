@@ -67,7 +67,7 @@ export const SERVICES = [
           "Arbetet brukar delas i två delar: det som görs på den egna sajten (teknik, struktur och innehåll) och det som händer utanför den (länkar och omnämnanden från andra webbplatser).",
           "En SEO-byrå tar hand om båda delarna. Målet är inte en bra ranking i sig, utan att rätt personer hittar er när de jämför, väljer leverantör eller vill boka. Därför börjar vi med era affärsmål och arbetar baklänges: vilka tjänster ska ge mest intäkter, vilka sökningar leder dit och vilka sidor behöver bli bättre.",
         ],
-        after: ["Vill ni först förstå grunderna? Läs vår [guide till sökmotoroptimering](/guide/sokmotoroptimering)."],
+        after: ["Vill ni först förstå grunderna? Läs vår [guide till sökmotoroptimering](/sv-se/guide/sokmotoroptimering)."],
       },
       {
         h2: "Hur går ett SEO-uppdrag till?",
@@ -81,14 +81,14 @@ export const SERVICES = [
           "Löpande arbete: nya texter, förbättringar och länkar, med en rapport och ett videomöte varje månad.",
         ],
         after: [
-          "Eftersom vi även [bygger webbplatser](/tjanster/webbdesign) gör vi de tekniska ändringarna själva. Ni behöver inte skicka vidare en lista till någon annan utvecklare.",
+          "Eftersom vi även [bygger webbplatser](/sv-se/tjanster/webbdesign) gör vi de tekniska ändringarna själva. Ni behöver inte skicka vidare en lista till någon annan utvecklare.",
         ],
       },
       {
         h2: "Varför börjar allt med en SEO-analys?",
         body: [
           "Alla uppdrag börjar med en SEO-analys: en genomgång av teknik, indexering, sökord, innehåll och länkar, jämfört med de företag som syns före er i dag. Ni får en prioriterad åtgärdslista där varje åtgärd är sorterad efter effekt och arbetsinsats.",
-          "Analysen kan också köpas separat. Läs mer om vad som ingår, eller beställ en gratis SEO-check, på sidan om [SEO-analys](/tjanster/seo-analys). Vill ni hellre ha en personlig kontakt som gör jobbet, läs om hur vi arbetar som [SEO-konsult](/tjanster/seo-konsult).",
+          "Analysen kan också köpas separat. Läs mer om vad som ingår, eller beställ en gratis SEO-check, på sidan om [SEO-analys](/sv-se/tjanster/seo-analys). Vill ni hellre ha en personlig kontakt som gör jobbet, läs om hur vi arbetar som [SEO-konsult](/sv-se/tjanster/seo-konsult).",
         ],
       },
       {
@@ -138,7 +138,7 @@ export const SERVICES = [
         body: [
           "Har ni kunder i ett visst område, som en ort, en kommun eller en region, är lokal SEO ofta det snabbaste sättet att få fler samtal. Det handlar om att synas i Google Maps och i kartrutan överst i sökresultatet.",
           "Vi går igenom och fyller i er Google Företagsprofil, ser till att namn, adress och telefonnummer är lika överallt, hjälper er att få fler omdömen och bygger sidor på sajten som beskriver ert område.",
-          "Läs mer om hur vi arbetar som [SEO-byrå i Göteborg](/seo-byra-goteborg) och som [SEO-byrå i Stockholm](/seo-byra-stockholm).",
+          "Läs mer om hur vi arbetar som [SEO-byrå i Göteborg](/sv-se/seo-byra-goteborg) och som [SEO-byrå i Stockholm](/sv-se/seo-byra-stockholm).",
         ],
       },
       {
@@ -162,7 +162,7 @@ export const SERVICES = [
             ["Engångsinsats", "En avgränsad uppgift, till exempel teknisk SEO eller en flytt av sajten", "Ni har ett specifikt problem som ska lösas"],
           ],
         },
-        after: ["Efter en kort genomgång får ni en skriftlig offert. Ni betalar aldrig för arbete ni inte har godkänt. Se mer om vad som påverkar priset under [priser](/priser)."],
+        after: ["Efter en kort genomgång får ni en skriftlig offert. Ni betalar aldrig för arbete ni inte har godkänt. Se mer om vad som påverkar priset under [priser](/sv-se/priser)."],
       },
       {
         h2: "Hur lång tid tar SEO?",
@@ -277,7 +277,7 @@ export const SERVICES = [
           "En SEO-analys är en hälsokontroll av din webbplats. Vi går igenom allt som påverkar hur Google hittar, förstår och rankar dina sidor, och jämför med de sajter som ligger före dig i sökresultaten.",
           "Resultatet är inte en lång lista med fel, utan en prioriterad åtgärdslista: vad du ska göra först för att få mer organisk trafik, och varför.",
         ],
-        after: ["Vill du veta hur en analys går till steg för steg? Läs vår [guide till sökmotoroptimering](/guide/sokmotoroptimering)."],
+        after: ["Vill du veta hur en analys går till steg för steg? Läs vår [guide till sökmotoroptimering](/sv-se/guide/sokmotoroptimering)."],
       },
       {
         h2: "Vad kontrollerar vi i en SEO-analys?",
@@ -332,7 +332,7 @@ export const SERVICES = [
         h2: "Vad kostar en SEO-analys?",
         body: [
           "Den gratis SEO-checken kostar ingenting. En komplett SEO-analys är ett projekt med fast pris som beror på hur stor webbplatsen är och hur många sökord och konkurrenter vi ska gå igenom. Ni får alltid priset i en skriftlig offert innan vi börjar.",
-          "Vill ni sedan ha hjälp löpande kan analysen bli starten på ett samarbete med vår [SEO-byrå](/tjanster/seo).",
+          "Vill ni sedan ha hjälp löpande kan analysen bli starten på ett samarbete med vår [SEO-byrå](/sv-se/tjanster/seo).",
         ],
       },
     ],
@@ -421,7 +421,7 @@ export const SERVICES = [
         h2: "Vad ingår när ni anlitar oss som SEO-konsult?",
         body: ["Upplägget anpassas efter er sajt, men arbetet bygger på samma delar:"],
         bullets: [
-          "SEO-analys: indexering, laddningstid, sökord, innehåll och länkar. Läs mer om vår [SEO-analys](/tjanster/seo-analys).",
+          "SEO-analys: indexering, laddningstid, sökord, innehåll och länkar. Läs mer om vår [SEO-analys](/sv-se/tjanster/seo-analys).",
           "Sökordsanalys: vilka sökord kunderna använder, hur svåra de är och vilken sida som ska ranka på vilket sökord.",
           "Teknisk SEO: robots.txt, sitemap, omdirigeringar, strukturerad data och Core Web Vitals.",
           "Innehåll: tjänstesidor, guider och texter som svarar först och förklarar sedan.",
@@ -433,7 +433,7 @@ export const SERVICES = [
         h2: "Vad är skillnaden mellan en SEO-konsult och en SEO-byrå?",
         body: [
           "En SEO-byrå har ofta flera roller, som säljare, projektledare och specialister, och arbetar med standardpaket. En SEO-konsult arbetar närmare kunden, ofta som en del av teamet, och tar ansvar för hela arbetet själv.",
-          "Vi är ett litet team, så ni får det bästa av båda: direktkontakt med de som gör jobbet och kompetens inom både SEO och webbutveckling. Vill ni ha ett större upplägg kan ni läsa om våra tjänster inom [SEO för företag](/tjanster/seo).",
+          "Vi är ett litet team, så ni får det bästa av båda: direktkontakt med de som gör jobbet och kompetens inom både SEO och webbutveckling. Vill ni ha ett större upplägg kan ni läsa om våra tjänster inom [SEO för företag](/sv-se/tjanster/seo).",
         ],
       },
       {
@@ -470,7 +470,7 @@ export const SERVICES = [
         h2: "Vad kostar en SEO-konsult?",
         body: [
           "Priset beror på hur stor sajten är, hur mycket som behöver göras och hur hård konkurrensen är. Ni kan börja med en analys till fast pris och sedan välja om ni vill ha löpande hjälp.",
-          "Ni får en skriftlig offert efter ett kort möte, och ni betalar bara för arbete som ni har godkänt. Läs mer om prisnivåer på sidan [Priser](/priser).",
+          "Ni får en skriftlig offert efter ett kort möte, och ni betalar bara för arbete som ni har godkänt. Läs mer om prisnivåer på sidan [Priser](/sv-se/priser).",
         ],
       },
     ],
@@ -642,7 +642,7 @@ export const SERVICES = [
         h2: "Hur bygger vi en hemsida som syns i Google och AI-sök?",
         body: [
           "Det är mycket billigare att bygga rätt från början än att rätta till det i efterhand. Därför får varje sida en tydlig rubrikstruktur, titel och metabeskrivning, snabb laddning, en sitemap och strukturerad data.",
-          "Byter ni från en gammal sajt flyttar vi med de gamla adresserna med omdirigeringar, så att ni inte tappar den trafik ni redan har. Vill ni sedan växa vidare kan vi fortsätta med [löpande SEO](/tjanster/seo).",
+          "Byter ni från en gammal sajt flyttar vi med de gamla adresserna med omdirigeringar, så att ni inte tappar den trafik ni redan har. Vill ni sedan växa vidare kan vi fortsätta med [löpande SEO](/sv-se/tjanster/seo).",
         ],
       },
       {
@@ -652,7 +652,7 @@ export const SERVICES = [
           "Som jämförelse kostar enkla hemsidebyggare från några hundralappar i månaden, medan byråbyggda hemsidor ofta ligger mellan 25 000 och 350 000 kr.",
           "Efter första mötet får ni en skriftlig offert. Vill ni lägga till något längre fram får ni en ny offert innan vi gör det.",
         ],
-        after: ["Se vad som påverkar priset under [priser](/priser), eller läs vår [guide till att bygga hemsida för företag](/guide/bygga-hemsida-foretag) om ni funderar på att bygga själva."],
+        after: ["Se vad som påverkar priset under [priser](/sv-se/priser), eller läs vår [guide till att bygga hemsida för företag](/sv-se/guide/bygga-hemsida-foretag) om ni funderar på att bygga själva."],
       },
       {
         h2: "Hur lång tid tar ett hemsideprojekt?",
@@ -681,7 +681,7 @@ export const SERVICES = [
           "Gammal sajt stängs utan omdirigeringar. Då försvinner sidor som redan hade placeringar och länkar.",
           "Ingen äger uppdateringen. En hemsida som inte uppdateras på flera år tappar både förtroende och synlighet.",
         ],
-        after: ["Vill ni veta hur er nuvarande sajt står sig innan ni bygger nytt? Börja med en [gratis SEO-analys](/tjanster/seo-analys)."],
+        after: ["Vill ni veta hur er nuvarande sajt står sig innan ni bygger nytt? Börja med en [gratis SEO-analys](/sv-se/tjanster/seo-analys)."],
       },
       {
         h2: "Vad händer med underhåll och support efter lansering?",
@@ -700,7 +700,7 @@ export const SERVICES = [
           "Att SEO finns med från början och inte är ett dyrt tillägg.",
           "Vad som händer efter lansering: support, ändringar och uppdateringar.",
         ],
-        after: ["En bra leverantör förklarar varför den föreslår en viss lösning, inte bara hur den ser ut.", "Har ni företaget i Västsverige? Läs om vår [webbyrå i Göteborg](/webbyra-goteborg)."],
+        after: ["En bra leverantör förklarar varför den föreslår en viss lösning, inte bara hur den ser ut.", "Har ni företaget i Västsverige? Läs om vår [webbyrå i Göteborg](/sv-se/webbyra-goteborg)."],
       },
     ],
     faq: [

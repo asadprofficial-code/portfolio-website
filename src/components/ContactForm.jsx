@@ -180,7 +180,7 @@ export default function ContactForm({ defaultService = "" }) {
       <div>
         <label className="flex items-start gap-3 text-sm text-ink-muted">
           <input type="checkbox" className="mt-1 h-4 w-4 accent-[#1F7A63]" checked={form.consent} onChange={set("consent")} aria-invalid={!!errors.consent} />
-          <span>Jag godkänner att mina uppgifter används för att besvara förfrågan, enligt <Link href="/integritetspolicy" className="text-brand underline">integritetspolicyn</Link>.</span>
+          <span>Jag godkänner att mina uppgifter används för att besvara förfrågan, enligt <Link href="/sv-se/integritetspolicy" className="text-brand underline">integritetspolicyn</Link>.</span>
         </label>
         {err("consent")}
       </div>

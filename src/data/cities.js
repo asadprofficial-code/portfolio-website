@@ -2,7 +2,7 @@
 // Bara sanna lokala fakta: vi har inget kontor i städerna och arbetar på distans, och det står på varje sida.
 export const CITY_PAGES = [
   {
-    path: "/seo-byra-goteborg",
+    path: "/sv-se/seo-byra-goteborg",
     parent: "seo",
     parentName: "SEO",
     city: "Göteborg",
@@ -114,7 +114,7 @@ export const CITY_PAGES = [
       },
       {
         h2: "Vad ingår i vår sökmotoroptimering i Göteborg?",
-        body: ["Arbetet följer samma ordning som i [vår SEO-tjänst](/tjanster/seo), med fokus på er region:"],
+        body: ["Arbetet följer samma ordning som i [vår SEO-tjänst](/sv-se/tjanster/seo), med fokus på er region:"],
         ordered: true,
         bullets: [
           "SEO-analys: teknik, indexering, innehåll och länkar, jämfört med de företag som rankar i Göteborg i dag.",
@@ -125,7 +125,7 @@ export const CITY_PAGES = [
           "Rapport varje månad: vad som har gjorts, vad som har förändrats och vad som händer härnäst.",
         ],
         after: [
-          "Vet ni inte var ni står i dag kan ni börja med en [gratis SEO-check](/tjanster/seo-analys).",
+          "Vet ni inte var ni står i dag kan ni börja med en [gratis SEO-check](/sv-se/tjanster/seo-analys).",
         ],
       },
       {
@@ -169,16 +169,16 @@ export const CITY_PAGES = [
           "Kräver lång bindningstid innan ni har sett något resultat.",
           "Bara byter ut stadens namn på färdiga sidor. Google kan se sidor som saknar riktigt innehåll om orten.",
         ],
-        after: ["Läs gärna mer om hur vi bygger [hemsidor för företag](/tjanster/webbdesign) och om vår [webbyrå i Göteborg](/webbyra-goteborg)."],
+        after: ["Läs gärna mer om hur vi bygger [hemsidor för företag](/sv-se/tjanster/webbdesign) och om vår [webbyrå i Göteborg](/sv-se/webbyra-goteborg)."],
       },
       {
         h2: "Arbetar ni även i andra städer?",
         body: ["Ja. Vi hjälper företag i hela Sverige och har egna sidor för de städer där efterfrågan är störst:"],
         bullets: [
-          "[SEO-byrå i Stockholm](/seo-byra-stockholm) för företag i Storstockholm.",
-          "[Webbyrå i Göteborg](/webbyra-goteborg) om ni behöver en ny hemsida som är byggd för att synas.",
-          "[SEO för hela Sverige](/tjanster/seo) om era kunder inte finns på en enda ort.",
-          "[Gratis SEO-check](/tjanster/seo-analys) om ni först vill se var sajten står i dag.",
+          "[SEO-byrå i Stockholm](/sv-se/seo-byra-stockholm) för företag i Storstockholm.",
+          "[Webbyrå i Göteborg](/sv-se/webbyra-goteborg) om ni behöver en ny hemsida som är byggd för att synas.",
+          "[SEO för hela Sverige](/sv-se/tjanster/seo) om era kunder inte finns på en enda ort.",
+          "[Gratis SEO-check](/sv-se/tjanster/seo-analys) om ni först vill se var sajten står i dag.",
         ],
       },
     ],
@@ -195,7 +195,7 @@ export const CITY_PAGES = [
     ],
   },
   {
-    path: "/seo-byra-stockholm",
+    path: "/sv-se/seo-byra-stockholm",
     parent: "seo",
     parentName: "SEO",
     city: "Stockholm",
@@ -308,7 +308,7 @@ export const CITY_PAGES = [
       },
       {
         h2: "Vad ingår i vår sökmotoroptimering i Stockholm?",
-        body: ["Arbetet följer samma ordning som i [vår SEO-tjänst](/tjanster/seo), med fokus på Stockholm:"],
+        body: ["Arbetet följer samma ordning som i [vår SEO-tjänst](/sv-se/tjanster/seo), med fokus på Stockholm:"],
         ordered: true,
         bullets: [
           "SEO-analys: teknik, indexering, innehåll och länkar, jämfört med de företag som rankar i Stockholm i dag.",
@@ -319,7 +319,7 @@ export const CITY_PAGES = [
           "Rapport varje månad: vad som har gjorts, vad som har förändrats och vad som händer härnäst.",
         ],
         after: [
-          "Vet ni inte var ni står i dag kan ni börja med en [gratis SEO-check](/tjanster/seo-analys).",
+          "Vet ni inte var ni står i dag kan ni börja med en [gratis SEO-check](/sv-se/tjanster/seo-analys).",
         ],
       },
       {
@@ -363,16 +363,16 @@ export const CITY_PAGES = [
           "Kräver lång bindningstid innan ni har sett något resultat.",
           "Säljer paket med länkar i stället för en plan för er sajt.",
         ],
-        after: ["Har ni kunder i västra Sverige också? Läs om vår [SEO-byrå i Göteborg](/seo-byra-goteborg)."],
+        after: ["Har ni kunder i västra Sverige också? Läs om vår [SEO-byrå i Göteborg](/sv-se/seo-byra-goteborg)."],
       },
       {
         h2: "Arbetar ni även i andra städer?",
         body: ["Ja. Vi hjälper företag i hela Sverige och har egna sidor för de städer där efterfrågan är störst:"],
         bullets: [
-          "[SEO-byrå i Göteborg](/seo-byra-goteborg) för företag i Göteborgsregionen.",
-          "[Webbyrå i Göteborg](/webbyra-goteborg) om ni behöver en ny hemsida som är byggd för att synas.",
-          "[SEO för hela Sverige](/tjanster/seo) om era kunder inte finns på en enda ort.",
-          "[Gratis SEO-check](/tjanster/seo-analys) om ni först vill se var sajten står i dag.",
+          "[SEO-byrå i Göteborg](/sv-se/seo-byra-goteborg) för företag i Göteborgsregionen.",
+          "[Webbyrå i Göteborg](/sv-se/webbyra-goteborg) om ni behöver en ny hemsida som är byggd för att synas.",
+          "[SEO för hela Sverige](/sv-se/tjanster/seo) om era kunder inte finns på en enda ort.",
+          "[Gratis SEO-check](/sv-se/tjanster/seo-analys) om ni först vill se var sajten står i dag.",
         ],
       },
     ],
@@ -389,7 +389,7 @@ export const CITY_PAGES = [
     ],
   },
   {
-    path: "/webbyra-goteborg",
+    path: "/sv-se/webbyra-goteborg",
     parent: "webbdesign",
     parentName: "Webbdesign",
     city: "Göteborg",
@@ -499,13 +499,13 @@ export const CITY_PAGES = [
             ["Next.js", "Skräddarsydda och mycket snabba sajter", "Kräver utvecklare för större ändringar"],
           ],
         },
-        after: ["Läs mer om plattformarna och vad som skiljer dem på sidan om [hemsida för företag](/tjanster/webbdesign)."],
+        after: ["Läs mer om plattformarna och vad som skiljer dem på sidan om [hemsida för företag](/sv-se/tjanster/webbdesign)."],
       },
       {
         h2: "Hur bygger vi en hemsida som syns i Göteborg?",
         body: [
           "Vi börjar med att ta reda på vad era kunder söker efter och var de finns. Många i Göteborgsregionen söker med ort i stället för stad, till exempel Mölndal, Partille, Kungälv eller Kungsbacka. Sidstrukturen byggs efter det: en sida per tjänst och egna sidor för orter där ni har riktiga uppdrag att visa.",
-          "Byter ni från en gammal sajt flyttar vi med de gamla adresserna med omdirigeringar, så att ni inte tappar den trafik ni redan har. Vill ni sedan växa vidare kan vi fortsätta med [SEO i Göteborg](/seo-byra-goteborg).",
+          "Byter ni från en gammal sajt flyttar vi med de gamla adresserna med omdirigeringar, så att ni inte tappar den trafik ni redan har. Vill ni sedan växa vidare kan vi fortsätta med [SEO i Göteborg](/sv-se/seo-byra-goteborg).",
         ],
       },
       {
@@ -531,7 +531,7 @@ export const CITY_PAGES = [
         bullets: [
           "Ni uppdaterar sajten själva, och hör av er när ni behöver hjälp med något större.",
           "Vi sköter uppdateringar av plattform, tillägg och säkerhetskopior löpande.",
-          "Vi fortsätter med [SEO i Göteborg](/seo-byra-goteborg) så att sajten växer i sökresultaten.",
+          "Vi fortsätter med [SEO i Göteborg](/sv-se/seo-byra-goteborg) så att sajten växer i sökresultaten.",
         ],
         after: ["Vad som ingår och vad det kostar står i offerten, så att ni vet det innan projektet börjar."],
       },
@@ -553,15 +553,15 @@ export const CITY_PAGES = [
           "Att SEO ingår från början, inte som ett tillägg efter lansering.",
           "Vad som händer efter lansering: support, ändringar och uppdateringar.",
         ],
-        after: ["Se exempel på vårt arbete under [referenser](/referenser)."],
+        after: ["Se exempel på vårt arbete under [referenser](/sv-se/referenser)."],
       },
       {
         h2: "Arbetar ni även i andra städer?",
         body: ["Ja. Vi bygger hemsidor och arbetar med SEO för företag i hela Sverige:"],
         bullets: [
-          "[Hemsida för företag](/tjanster/webbdesign) om ni vill läsa mer om hur vi bygger, oavsett ort.",
-          "[SEO-byrå i Göteborg](/seo-byra-goteborg) om ni redan har en sajt och vill synas bättre.",
-          "[SEO-byrå i Stockholm](/seo-byra-stockholm) för företag i Storstockholm.",
+          "[Hemsida för företag](/sv-se/tjanster/webbdesign) om ni vill läsa mer om hur vi bygger, oavsett ort.",
+          "[SEO-byrå i Göteborg](/sv-se/seo-byra-goteborg) om ni redan har en sajt och vill synas bättre.",
+          "[SEO-byrå i Stockholm](/sv-se/seo-byra-stockholm) för företag i Storstockholm.",
         ],
       },
     ],

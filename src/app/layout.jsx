@@ -19,13 +19,13 @@ export const viewport = { themeColor: "#081C2D" };
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Webbyrå och SEO-byrå för småföretag i hela Sverige | ASAD",
+    default: "SEO Consultant and Web Design for Small Businesses | ASAD",
     template: `%s | ${SITE.name}`,
   },
   description:
-    "Webbyrå och SEO-byrå för småföretag i hela Sverige. Hemsidor som syns på Google, tydlig offert och direktkontakt med dem som gör jobbet.",
+    "SEO and web design for small businesses in Canada, the UK, the US and Sweden. Websites that get found on Google, clear quotes and direct contact with the people doing the work.",
   applicationName: SITE.name,
-  openGraph: { type: "website", locale: "sv_SE", siteName: SITE.name, images: [absoluteUrl("/img/homepage-hero.webp")] },
+  openGraph: { type: "website", locale: "en_CA", siteName: SITE.name, images: [absoluteUrl("/img/homepage-hero.webp")] },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   formatDetection: { telephone: false },
@@ -42,16 +42,16 @@ const organizationSchema = [
     url: absoluteUrl("/"),
     logo: absoluteUrl("/icon.svg"),
     email: SITE.email,
-    description: "Webbyrå och SEO-byrå för småföretag i hela Sverige: SEO, hemsidor och webbutveckling.",
+    description: "SEO consultant and web design for small businesses in Canada, the UK, the US and Sweden.",
     sameAs: [SITE.linkedin, SITE.fiverr].filter(Boolean),
     areaServed: [
-      { "@type": "Country", name: "Sverige" },
+      { "@type": "Country", name: "Canada" },
       { "@type": "Country", name: "United Kingdom" },
       { "@type": "Country", name: "United States" },
-      { "@type": "Country", name: "Canada" },
+      { "@type": "Country", name: "Sweden" },
     ],
-    knowsLanguage: ["sv", "en"],
-    knowsAbout: ["Sökmotoroptimering (SEO)", "Answer engine optimization (AEO)", "Generative engine optimization (GEO)", "Lokal SEO", "Teknisk SEO", "Webbutveckling"],
+    knowsLanguage: ["en", "sv"],
+    knowsAbout: ["Search engine optimization (SEO)", "Answer engine optimization (AEO)", "Generative engine optimization (GEO)", "Local SEO", "Technical SEO", "Web development"],
   },
   {
     "@context": "https://schema.org",
@@ -59,14 +59,14 @@ const organizationSchema = [
     "@id": `${SITE.url}/#website`,
     url: absoluteUrl("/"),
     name: SITE.name,
-    inLanguage: ["sv-SE", "en-GB", "en-US", "en-CA"],
+    inLanguage: ["en-CA", "en-GB", "en-US", "sv-SE"],
     publisher: { "@id": `${SITE.url}/#organization` },
   },
 ];
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="sv">
+    <html lang="en-CA">
       <body suppressHydrationWarning>
         {GA_ID && (
           <>

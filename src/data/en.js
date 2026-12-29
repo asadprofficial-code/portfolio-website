@@ -3,7 +3,7 @@ import { EN_FULL_US } from "@/data/enFullUs";
 import { EN_FULL_CA } from "@/data/enFullCa";
 // English money pages, one folder per country (/en-gb, /en-us, /en-ca), rendered by EnServiceView.
 // Each page targets one keyword from seo/portfolio/04-services-keyword-map-2026-12-24.md and is written
-// for its own market: UK English for /en-gb/, US English for /en-us/, Canadian English for /en-ca/.
+// for its own market: UK English for /en-gb/, US English for /en-us/, Canadian English for /.
 // No prices, reviews, logos or results that we cannot show. Add a page here and a route file under src/app/{folder}/... to publish it.
 export const EN_PAGES = [
   {
@@ -250,7 +250,7 @@ export const EN_PAGES = [
     mailSubject: "Free local SEO check (UK)",
   },
   {
-    path: "/en-ca/local-seo-company",
+    path: "/local-seo-company",
     hreflang: "en-CA",
     ogLocale: "en_CA",
     country: "Canada",
@@ -1041,7 +1041,7 @@ export const EN_PAGES = [
     mailSubject: "Free SEO check (US)",
   },
   {
-    path: "/en-ca",
+    path: "/",
     hreflang: "en-CA",
     ogLocale: "en_CA",
     country: "Canada",
@@ -1088,7 +1088,7 @@ export const EN_PAGES = [
         h2: "Which SEO services do we offer in Canada?",
         body: ["What we can do for Canadian businesses:"],
         bullets: [
-          "[Local SEO company](/en-ca/local-seo-company): Google Business Profile, city pages, citations and reviews.",
+          "[Local SEO company](/local-seo-company): Google Business Profile, city pages, citations and reviews.",
           "Technical SEO: indexing, site speed and structure, included in every plan.",
           "SEO content writing: service pages and guides written for Canadian customers.",
           "French pages for Quebec and other French speaking markets, based on French keyword research.",
@@ -1444,7 +1444,7 @@ export const EN_PAGES = [
     "mailSubject": "Free SEO check (US)"
   },
   {
-    "path": "/en-ca/about",
+    "path": "/about",
     "hreflang": "en-CA",
     "ogLocale": "en_CA",
     "country": "Canada",
@@ -1530,7 +1530,7 @@ export const EN_PAGES = [
     "mailSubject": "Hello (Canada)"
   },
   {
-    "path": "/en-ca/contact",
+    "path": "/contact",
     "hreflang": "en-CA",
     "ogLocale": "en_CA",
     "country": "Canada",
@@ -1590,7 +1590,7 @@ export const EN_PAGES = [
   },
   // ---------- Canada service pages (batch 4) ----------
   {
-    path: "/en-ca/technical-seo-agency",
+    path: "/technical-seo-agency",
     hreflang: "en-CA",
     ogLocale: "en_CA",
     country: "Canada",
@@ -1670,7 +1670,7 @@ export const EN_PAGES = [
         h2: "How long until technical fixes show results?",
         body: [
           "Some fixes work within days, such as removing an accidental block on important pages. Most changes take a few weeks, because Google has to recrawl the affected pages first. Larger sites take longer.",
-          "Technical SEO removes what holds your site back. It works best alongside strong pages and local signals, which our [local SEO company service](/en-ca/local-seo-company) covers.",
+          "Technical SEO removes what holds your site back. It works best alongside strong pages and local signals, which our [local SEO company service](/local-seo-company) covers.",
         ],
       },
       {
@@ -1702,7 +1702,7 @@ export const EN_PAGES = [
     mailSubject: "Free technical SEO check (Canada)",
   },
   {
-    path: "/en-ca/seo-content-writing-services",
+    path: "/seo-content-writing-services",
     hreflang: "en-CA",
     ogLocale: "en_CA",
     country: "Canada",
@@ -1775,7 +1775,7 @@ export const EN_PAGES = [
         h2: "Is the content written by AI?",
         body: [
           "No. We use tools for research, such as collecting questions and checking topic coverage, but people write and edit every piece. Generic AI text rarely ranks or converts, and it misses the details only your business has.",
-          "If your site also has crawling or speed issues, our [technical SEO agency service](/en-ca/technical-seo-agency) fixes those first, so the new content can rank.",
+          "If your site also has crawling or speed issues, our [technical SEO agency service](/technical-seo-agency) fixes those first, so the new content can rank.",
         ],
       },
       {
@@ -1806,7 +1806,7 @@ export const EN_PAGES = [
     mailSubject: "Free content review (Canada)",
   },
   {
-    path: "/en-ca/saas-seo-consultant",
+    path: "/saas-seo-consultant",
     hreflang: "en-CA",
     ogLocale: "en_CA",
     country: "Canada",
@@ -2178,7 +2178,7 @@ export const EN_PAGES = [
     "mailSubject": "Privacy question"
   },
   {
-    "path": "/en-ca/services",
+    "path": "/services",
     "hreflang": "en-CA",
     "ogLocale": "en_CA",
     "country": "Canada",
@@ -2197,12 +2197,12 @@ export const EN_PAGES = [
           "Each service has its own page with what is included, how it works and answers to common questions:"
         ],
         "bullets": [
-          "[SEO services for small business](/en-ca/seo-services-for-small-business): keyword research, service pages, local SEO and monthly reporting for small Canadian businesses.",
-          "[Local SEO company](/en-ca/local-seo-company): Google Business Profile, city pages, citations and reviews for Canadian businesses.",
-          "[Technical SEO agency](/en-ca/technical-seo-agency): Audits, indexing fixes, site speed and bilingual site setup.",
-          "[SEO audit services](/en-ca/seo-audit-services): a full review with local and bilingual checks and a prioritized plan.",
-          "[SEO content writing services](/en-ca/seo-content-writing-services): Service, city and blog pages in Canadian English, with French where needed.",
-          "[SaaS SEO consultant](/en-ca/saas-seo-consultant): Keyword strategy and pages that bring in trials and demos for software companies."
+          "[SEO services for small business](/seo-services-for-small-business): keyword research, service pages, local SEO and monthly reporting for small Canadian businesses.",
+          "[Local SEO company](/local-seo-company): Google Business Profile, city pages, citations and reviews for Canadian businesses.",
+          "[Technical SEO agency](/technical-seo-agency): Audits, indexing fixes, site speed and bilingual site setup.",
+          "[SEO audit services](/seo-audit-services): a full review with local and bilingual checks and a prioritized plan.",
+          "[SEO content writing services](/seo-content-writing-services): Service, city and blog pages in Canadian English, with French where needed.",
+          "[SaaS SEO consultant](/saas-seo-consultant): Keyword strategy and pages that bring in trials and demos for software companies."
         ]
       },
       {
@@ -2222,10 +2222,10 @@ export const EN_PAGES = [
         "h2": "Do you also build websites?",
         "body": [
           "Yes. We build and improve WordPress and custom websites, including online stores, so SEO changes can be made straight away instead of waiting for another supplier.",
-          "See our [small business web design](/en-ca/small-business-web-design) page for platforms, the process and what a new site includes."
+          "See our [small business web design](/small-business-web-design) page for platforms, the process and what a new site includes."
         ]
       },
-      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-ca/pricing): what changes the cost of SEO and a website, and how our written quotes work.", "[SEO checklist](/en-ca/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to build a website for a small business](/en-ca/guides/how-to-build-a-website-for-a-small-business): the steps from first plan to launch.", "[SEO glossary](/en-ca/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-ca/our-work) and [about us](/en-ca/about): real projects and the team behind them."]},
+      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/pricing): what changes the cost of SEO and a website, and how our written quotes work.", "[SEO checklist](/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to build a website for a small business](/guides/how-to-build-a-website-for-a-small-business): the steps from first plan to launch.", "[SEO glossary](/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/our-work) and [about us](/about): real projects and the team behind them."]},
       {
         "h2": "Where should you start?",
         "body": [
@@ -2252,7 +2252,7 @@ export const EN_PAGES = [
     "mailSubject": "Free SEO check (Canada)"
   },
   {
-    "path": "/en-ca/privacy-policy",
+    "path": "/privacy-policy",
     "hreflang": "en-CA",
     "ogLocale": "en_CA",
     "country": "Canada",
@@ -2521,7 +2521,7 @@ export const EN_PAGES = [
     mailSubject: "Free mini SEO audit (US)",
   },
   {
-    path: "/en-ca/seo-audit-services",
+    path: "/seo-audit-services",
     hreflang: "en-CA",
     ogLocale: "en_CA",
     country: "Canada",
@@ -2591,7 +2591,7 @@ export const EN_PAGES = [
       {
         h2: "What happens after the audit?",
         body: [
-          "You can carry out the plan yourself, with your developer or with us. We can fix technical issues through our [technical SEO agency service](/en-ca/technical-seo-agency) and build local visibility with our [local SEO company service](/en-ca/local-seo-company).",
+          "You can carry out the plan yourself, with your developer or with us. We can fix technical issues through our [technical SEO agency service](/technical-seo-agency) and build local visibility with our [local SEO company service](/local-seo-company).",
         ],
       },
       {
