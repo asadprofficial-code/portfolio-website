@@ -97,6 +97,7 @@ function build(path) {
   const h = m.home;
   return {
     path,
+    home: h,
     lang: "en",
     hreflang: m.hreflang,
     ogLocale: m.ogLocale,

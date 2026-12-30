@@ -5,6 +5,7 @@ import RichSection from "@/components/RichSection";
 import FaqList from "@/components/FaqList";
 import SupportBand from "@/components/sections/SupportBand";
 import Img from "@/components/Img";
+import Link from "next/link";
 import KeyFacts from "@/components/KeyFacts";
 
 // Teamsida (src/data/team.js): en kort hero, ett kort per person, sektioner, FAQ och kontakt.
@@ -28,7 +29,7 @@ export function teamSchema(p) {
     jobTitle: t.role,
     description: t.text,
     image: absoluteUrl(t.image),
-    url: `${absoluteUrl(p.path)}#${t.key}`,
+    url: absoluteUrl(`${p.home}/${t.key}`),
     worksFor: { "@id": `${SITE.url}/#organization` },
     knowsAbout: t.knowsAbout,
     ...(t.linkedin ? { sameAs: [t.linkedin] } : {}),
@@ -87,7 +88,7 @@ export default function TeamView({ p }) {
                     <Img src={t.image} alt={`${t.name}, ${t.role}`} fill sizes="(min-width: 1024px) 270px, (min-width: 640px) 45vw, 90vw" className="object-cover" />
                     {t.owner && <span className="absolute left-3 top-3 rounded-full bg-brand px-3 py-1 text-xs font-bold text-white">{p.ownerLabel}</span>}
                   </div>
-                  <h3 className="mt-4 text-center text-lg font-bold">{t.name}</h3>
+                  <h3 className="mt-4 text-center text-lg font-bold"><Link href={`${p.home}/${t.key}`} className="hover:text-[#7FD8B6]">{t.name}</Link></h3>
                   <p className="text-center text-sm text-[#7FD8B6]">{t.role}</p>
                   <div className="mb-2 mt-4 flex min-h-9 justify-center gap-2">
                     {t.linkedin && (

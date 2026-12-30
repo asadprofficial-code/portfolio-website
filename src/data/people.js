@@ -23,7 +23,7 @@ const L = (m) => {
   const p = MK[m].prefix;
   return {
     home: p || "/",
-    pricing: `${p}/pricing`, about: `${p}/about`, contact: `${p}/contact`, work: `${p}/our-work`,
+    pricing: `${p}/pricing`, about: `${p}/about`, team: `${p}/team`, contact: `${p}/contact`, work: `${p}/our-work`,
     seo: `${p}/seo-services-for-small-business`, audit: `${p}/seo-audit-services`, content: `${p}/seo-content-writing-services`,
     technical: m === "ca" ? "/en-ca/technical-seo-agency" : `${p}/technical-seo-services`,
     web: { root: "/small-business-web-design", us: "/en-us/small-business-web-design-services", gb: "/en-gb/small-business-website-design", ca: "/en-ca/small-business-web-design" }[m],
@@ -215,7 +215,7 @@ function page(key, m) {
         "A mention or a recommendation in ChatGPT, Gemini or any other AI tool.",
         "Bought reviews, fake reviews or paid links that put your site at risk.",
       ],
-      after: [`What you get instead is a clear plan, steady work and honest monthly reports. You can see the kind of projects the team works on in ${link("our work", l.work)}.`],
+      after: [`What you get instead is a clear plan, steady work and honest monthly reports. You can meet ${link("the whole team", l.team)} and see the kind of projects we work on in ${link("our work", l.work)}.`],
     },
   ];
   if (PROOF[key].length) {
@@ -299,7 +299,7 @@ function buildSchema(p, { absoluteUrl, SITE }) {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl(L(p.market).home) },
-        { "@type": "ListItem", position: 2, name: "About us", item: absoluteUrl(L(p.market).about) },
+        { "@type": "ListItem", position: 2, name: "Our team", item: absoluteUrl(L(p.market).team) },
         { "@type": "ListItem", position: 3, name: who.name, item: url },
       ],
     },
