@@ -133,6 +133,7 @@ export const SERVICES = [
           "Allt fler ställer sina frågor till ChatGPT, Gemini eller Perplexity, och Google visar AI-översikter överst i många sökningar. Då räcker det inte att ranka. Ert företag behöver också vara den källa som AI-tjänsten väljer att citera.",
           "Arbetet kallas GEO (generative engine optimization) och bygger på samma grund som vanlig SEO: sidor som svarar direkt på frågan, rubriker formulerade som frågor, fakta med tydliga källor och att ert företag nämns på andra trovärdiga sajter.",
         ],
+        after: ["Läs mer om hur vi arbetar som [AI SEO-byrå](/sv-se/tjanster/ai-seo), med [AEO](/sv-se/tjanster/aeo) och som [GEO-byrå](/sv-se/tjanster/geo)."],
       },
       {
         h2: "När behöver ni lokal SEO och en Google Företagsprofil?",

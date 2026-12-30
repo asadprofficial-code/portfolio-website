@@ -33,7 +33,7 @@ export const EN_GLOBAL = [
       {
         "h2": "Do you help businesses show up in AI search?",
         "body": [
-          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimization (AEO) and generative engine optimization (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers.",
+          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimization (AEO) and generative engine optimization (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers. See our [AI SEO services](/ai-seo-services), or read about [AEO](/answer-engine-optimization-services) and [GEO](/generative-engine-optimization-services).",
           "AI search builds on good SEO, so it is part of every plan rather than a separate product. The work covers:"
         ],
         "bullets": [
@@ -178,7 +178,7 @@ export const EN_GLOBAL = [
           "An SEO audit of your site and the competitors that rank above you.",
           "Technical checks: indexing, site speed and structure.",
           "Keyword research in your country's own search data.",
-          "AI search optimization (AEO and GEO): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
+          "[AI search optimization (AEO and GEO)](/ai-seo-services): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
           "A monthly report in plain language."
         ]
       },
@@ -1280,13 +1280,13 @@ export const EN_GLOBAL = [
       {
         "h2": "What is AEO?",
         "body": [
-          "Answer engine optimization: making your pages easy for answer engines such as Google AI Overviews, ChatGPT and Perplexity to read and quote. It relies on clear answers, FAQs and structured data."
+          "Answer engine optimization: making your pages easy for answer engines such as Google AI Overviews, ChatGPT and Perplexity to read and quote. It relies on clear answers, FAQs and structured data. See our [AEO services](/answer-engine-optimization-services)."
         ]
       },
       {
         "h2": "What is GEO?",
         "body": [
-          "Generative engine optimization: helping AI tools that write their own answers mention, describe and link to your business correctly. It builds on SEO with clear facts, consistent business details and content worth citing."
+          "Generative engine optimization: helping AI tools that write their own answers mention, describe and link to your business correctly. It builds on SEO with clear facts, consistent business details and content worth citing. See our [GEO services](/generative-engine-optimization-services)."
         ]
       },
       {

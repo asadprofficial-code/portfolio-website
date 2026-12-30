@@ -36,6 +36,8 @@ export default function ServiceView({ s, path, crumbs, area = { "@type": "Countr
       "@type": "FAQPage",
       mainEntity: s.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
     },
+    // Extra nodes a page can add (AI-söksidorna: WebPage med dateModified).
+    ...(s.extraSchema ? s.extraSchema(path, { absoluteUrl, SITE }) : []),
   ];
 
   return (

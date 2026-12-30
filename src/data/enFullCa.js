@@ -207,8 +207,8 @@ export const EN_FULL_CA = [
       { h2: "What is the local pack?", body: ["The map with three businesses Google shows for local searches. See our [local SEO company](/en-ca/local-seo-company) page."] },
       { h2: "What is an SEO audit?", body: ["A review of a site's technical health, content and links that ends with a prioritized fix list. See our [SEO audit services](/en-ca/seo-audit-services)."] },
       { h2: "What is search intent?", body: ["The goal behind a search: to learn, compare or buy. A page ranks best when it matches that goal."] },
-      { h2: "What is AEO?", body: ["Answer engine optimization: making your pages easy for answer engines such as Google AI Overviews, ChatGPT and Perplexity to read and quote. It relies on clear answers, FAQs and structured data."] },
-      { h2: "What is GEO?", body: ["Generative engine optimization: helping AI tools that write their own answers mention, describe and link to your business correctly. It builds on SEO with clear facts, consistent business details and content worth citing."] },
+      { h2: "What is AEO?", body: ["Answer engine optimization: making your pages easy for answer engines such as Google AI Overviews, ChatGPT and Perplexity to read and quote. It relies on clear answers, FAQs and structured data. See our [AI SEO agency](/en-ca/ai-seo-agency)."] },
+      { h2: "What is GEO?", body: ["Generative engine optimization: helping AI tools that write their own answers mention, describe and link to your business correctly. It builds on SEO with clear facts, consistent business details and content worth citing. See our [GEO services](/en-ca/generative-engine-optimization-services)."] },
       { h2: "What are Google AI Overviews?", body: ["The AI-written summaries Google shows above some search results, with links to the pages it used. Pages that rank well and answer the question clearly are more likely to be linked."] },
     ],
     faq: [

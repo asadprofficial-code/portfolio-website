@@ -851,7 +851,7 @@ export const EN_PAGES = [
       {
         h2: "Do you help businesses show up in AI search?",
         body: [
-          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimisation (AEO) and generative engine optimisation (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers.",
+          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimisation (AEO) and generative engine optimisation (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers. See our [AI SEO agency](/en-gb/ai-seo-agency), or read about [AEO](/en-gb/answer-engine-optimisation-services) and [GEO](/en-gb/generative-engine-optimisation-agency).",
           "AI search builds on good SEO, so it is part of every plan rather than a separate product. The work covers:",
         ],
         bullets: [
@@ -965,7 +965,7 @@ export const EN_PAGES = [
       {
         h2: "Do you help businesses show up in AI search?",
         body: [
-          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimization (AEO) and generative engine optimization (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers.",
+          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimization (AEO) and generative engine optimization (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers. See our [AI SEO services](/en-us/ai-seo-services), or read about [AEO](/en-us/aeo-services) and [GEO](/en-us/generative-engine-optimization-services).",
           "AI search builds on good SEO, so it is part of every plan rather than a separate product. The work covers:",
         ],
         bullets: [
@@ -1078,7 +1078,7 @@ export const EN_PAGES = [
       {
         h2: "Do you help businesses show up in AI search?",
         body: [
-          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimization (AEO) and generative engine optimization (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers.",
+          "Yes. More buyers now ask Google AI Overviews, ChatGPT and Perplexity before they visit a website. Answer engine optimization (AEO) and generative engine optimization (GEO) help those tools find your business, understand what you offer and mention or link to you in their answers. See our [AI SEO agency](/en-ca/ai-seo-agency) and our [GEO services](/en-ca/generative-engine-optimization-services).",
           "AI search builds on good SEO, so it is part of every plan rather than a separate product. The work covers:",
         ],
         bullets: [
@@ -1950,7 +1950,7 @@ export const EN_PAGES = [
           "An SEO audit of your site and the competitors that rank above you.",
           "Technical checks: indexing, site speed and structure.",
           "Keyword research in your country's own search data.",
-          "AI search optimisation (AEO and GEO): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
+          "[AI search optimisation (AEO and GEO)](/en-gb/ai-seo-agency): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
           "A monthly report in plain language."
         ]
       },
@@ -2084,7 +2084,7 @@ export const EN_PAGES = [
           "An SEO audit of your site and the competitors that rank above you.",
           "Technical checks: indexing, site speed and structure.",
           "Keyword research in your country's own search data.",
-          "AI search optimization (AEO and GEO): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
+          "[AI search optimization (AEO and GEO)](/en-us/ai-seo-services): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
           "A monthly report in plain language."
         ]
       },
@@ -2219,7 +2219,7 @@ export const EN_PAGES = [
           "An SEO audit of your site and the competitors that rank above you.",
           "Technical checks: indexing, site speed and structure.",
           "Keyword research in your country's own search data.",
-          "AI search optimization (AEO and GEO): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
+          "[AI search optimization (AEO and GEO)](/en-ca/ai-seo-agency): answer-first content, schema and FAQs for Google AI Overviews and ChatGPT.",
           "A monthly report in plain language."
         ]
       },

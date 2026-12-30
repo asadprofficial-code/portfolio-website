@@ -320,9 +320,9 @@ function aeo(m) {
 // ---------- 3. GEO services ----------
 const GEO_META = {
   root: { metaTitle: "Generative Engine Optimization Services (GEO) With Prices", metaDescription: `Generative engine optimization services: get your business named in ChatGPT, Gemini, Perplexity and Google AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services" },
-  us: { metaTitle: "Generative Engine Optimization Services for US Businesses", metaDescription: `GEO services for US businesses: get named and recommended in ChatGPT, Gemini, Perplexity and Google AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for US Businesses" },
+  us: { metaTitle: "Generative Engine Optimization Services for US Businesses", metaDescription: `Generative engine optimization services for US businesses: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for US Businesses" },
   gb: { metaTitle: "Generative Engine Optimisation Agency UK: GEO With Prices", metaDescription: `Generative engine optimisation agency for UK businesses: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Agency for UK Businesses" },
-  ca: { metaTitle: "Generative Engine Optimization Services in Canada (GEO)", metaDescription: `GEO services for Canadian businesses: get named and recommended in ChatGPT, Gemini, Perplexity and Google AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for Canadian Businesses" },
+  ca: { metaTitle: "Generative Engine Optimization Services in Canada (GEO)", metaDescription: `Generative engine optimization services in Canada: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for Canadian Businesses" },
 };
 
 function geo(m) {
@@ -376,7 +376,7 @@ function geo(m) {
     { q: "What is generative engine optimization (GEO)?", a: DEF.geo },
     { q: "Is GEO the same as AEO?", a: "They overlap. GEO focuses on your business being named and recommended in AI tools such as ChatGPT and Perplexity. AEO focuses on your page being quoted as the answer, for example in an AI Overview. We do both in one plan." },
     { q: "Does GEO replace SEO?", a: "No. AI tools lean on pages that search engines can crawl and trust, so GEO builds on SEO. If your site is not indexed, it is very unlikely to be cited." },
-    { q: "How much do GEO services cost?", a: `GEO is part of our monthly SEO plans, which cost ${priceRange} a month by website size. The AI visibility audit is ${AUDIT_INCLUDED}.` },
+    { q: "How much do generative engine optimization services cost?", a: `GEO is part of our monthly SEO plans, which cost ${priceRange} a month by website size. The AI visibility audit is ${AUDIT_INCLUDED}.` },
     noGuaranteeFaq,
     { q: "How do I get my business recommended by ChatGPT?", a: "Make sure ChatGPT's search crawler (OAI-SearchBot) can reach your site, state your services and facts clearly on your own pages, and get mentioned on the lists, directories and review sites that come up for your field. That is the core of our GEO work." },
     { q: "How long does GEO take?", a: "Fixes on your own site can be picked up within weeks. Mentions on other websites usually take a few months to build and to show up in AI answers." },
@@ -419,6 +419,7 @@ function buildSchema(p, { absoluteUrl, SITE }) {
       inLanguage: p.hreflang,
       dateModified: UPDATED_ISO,
       isPartOf: { "@id": `${SITE.url}/#website` },
+      primaryImageOfPage: { "@type": "ImageObject", url: absoluteUrl(p.heroImage), caption: "Illustration of an SEO dashboard with organic traffic, keyword rankings and top keywords" },
       about: { "@id": `${url}#service` },
       mainEntity: { "@id": `${url}#service` },
     },
@@ -461,11 +462,121 @@ function buildSchema(p, { absoluteUrl, SITE }) {
   ];
 }
 
+
+// ---------- shared sections added after the SERP research of 30 Dec (gaps in the top pages) ----------
+const signsSection = (type) => ({
+  h2: type === "aeo" ? "Are your pages missing from AI answers?" : "Is your business missing from AI answers?",
+  body: ["These are the signs we see most often when a business is invisible in AI search:"],
+  bullets: [
+    "AI tools name three competitors when someone asks for a provider like you, and not you.",
+    "You rank on page one, but the AI Overview above the results quotes another website.",
+    "ChatGPT or Gemini gets your services, prices or location wrong.",
+    "Your rankings hold steady while clicks from Google fall.",
+    "Your key pages are missing from Bing, which Microsoft Copilot depends on.",
+    "Your robots.txt or firewall blocks the crawlers that AI search tools use.",
+  ],
+  after: ["If two or more of these sound familiar, the AI visibility audit is the place to start."],
+});
+
+const platformsSection = () => ({
+  h2: "Which AI platforms do you optimize for?",
+  body: ["We cover the AI tools your buyers are most likely to use. Each one finds its sources in a different way, so the checks differ too:"],
+  table: {
+    head: ["AI platform", "Where its answers come from", "What we check"],
+    rows: [
+      ["Google AI Overviews and AI Mode", "Google's own search index", "Indexing, snippet eligibility and answer-first passages"],
+      ["Gemini", "Google Search", "The same Google basics, plus clear facts about your business"],
+      ["ChatGPT search", "Pages that OpenAI's OAI-SearchBot can crawl", "Crawler access, clear facts and mentions on other sites"],
+      ["Perplexity", "Pages that PerplexityBot can crawl, often lists and reviews", "Crawler access and mentions on lists and review sites"],
+      ["Microsoft Copilot", "Bing's index", "Bing Webmaster Tools, Bing indexing and IndexNow"],
+    ],
+  },
+  after: ["You do not need different content for each AI tool. Clear pages, open crawler access and a business that other sites mention work across all of them."],
+});
+
+const measureSection = () => ({
+  h2: "How do you measure AI visibility?",
+  bullets: [
+    "The same buyer questions checked in each AI tool every month: are you named, quoted or missing, and who is named instead.",
+    "Visits from AI tools in Google Analytics 4, including ChatGPT links, which carry utm_source=chatgpt.com.",
+    "Bing Webmaster Tools' AI Performance report, which shows how often Copilot and Bing's AI answers cite your pages.",
+    "Search Console for the Google results that AI Overviews build on, and the enquiries your pages bring in.",
+  ],
+  after: ["AI answers change from one day to the next, so we judge progress over several months, not by single answers."],
+});
+
+const chooseSection = (type, m) => {
+  const what = type === "aeo" ? (m === "us" ? "an AEO agency" : "an answer engine optimization agency") : type === "geo" ? (m === "gb" ? "a GEO agency" : "a generative engine optimization agency") : m === "ca" ? "between AI SEO agencies" : "an AI SEO agency";
+  return {
+    h2: `How do you choose ${what}?`,
+    body: [`Before you sign with ${what.replace(/^between /, "one of several ")}, ask these questions. They are the same ones we would want a client to ask us:`],
+    bullets: [
+      "Will they show you the actual questions they test and the AI answers they get, not only a score?",
+      "Do they promise first place in ChatGPT or Google? No one can, so treat a guarantee as a warning sign.",
+      "Do they make the fixes on your site, or only send a report?",
+      "Are the prices published, and is AI search an extra charge on top of SEO?",
+      "How do they earn mentions? Paid links and fake reviews can harm you.",
+      "Who does the work, and can you talk to them directly?",
+    ],
+  };
+};
+
+// Supporting keywords from 06 section 4, one natural line on the matching page.
+const KW_LINE = {
+  hub: {
+    root: "Some clients call this AI search optimization services, others hire an AI SEO consultant. The work is the same: you work directly with the two owners of the agency.",
+    us: "Some US clients call this AI search optimization services, others look for an AI SEO consultant. The work is the same, and you work directly with the two owners of the agency.",
+    gb: "Some UK clients look for an AI search agency or an AI SEO consultancy. We are a small AI SEO agency working with UK businesses, so you deal directly with the two owners.",
+    ca: "Canadian clients compare several AI SEO agencies before they choose. We are a small team, so you work directly with the two owners.",
+  },
+  aeo: {
+    root: "Looking for an answer engine optimization agency or AEO consulting? Every plan includes the AEO work described here.",
+    us: "Looking for an AEO agency, AEO consulting or affordable AEO services? Every plan includes the AEO work described here, from $150 a month.",
+    gb: "Looking for an AEO agency or an answer engine optimisation agency in the UK? Every plan includes the AEO work described here.",
+  },
+  geo: {
+    root: "Some call it GEO services or LLM SEO. Whatever the name, a generative engine optimization agency should do the work described here.",
+    us: "Some call it GEO services or LLM SEO. Whatever the name, a generative engine optimization agency or GEO company should do the work described here.",
+    gb: "Some UK clients look for a GEO agency, generative engine optimisation services or a ChatGPT SEO agency. The work described here covers all three.",
+    ca: "Some call it GEO services or LLM SEO. Whatever the name, a generative engine optimization agency should do the work described here.",
+  },
+};
+
+const MORE_FAQ = {
+  hub: [
+    { q: "Do I still need normal SEO?", a: "Yes. AI tools lean on pages that search engines can crawl and trust, so SEO is the base that AI search builds on. Our plans include both." },
+    { q: "My clicks from Google fell after AI Overviews appeared. Can AI SEO help?", a: "It can help you be the source the AI Overview quotes, which brings back some visits and puts your name in front of buyers. We track both clicks and AI mentions so you can see what changes." },
+  ],
+  aeo: [
+    { q: "Do I need new content for AEO?", a: "Usually not at first. Most AEO work rewrites the service, pricing and FAQ pages you already have so they answer questions directly. New pages come later, only where buyers ask a question none of your pages answer." },
+    { q: "Do I need different content for each AI tool?", a: "No. A page with a clear answer, plain facts and open crawler access works for Google, ChatGPT, Perplexity and Copilot alike." },
+    { q: "Will AEO hurt my Google rankings?", a: "No. Answer-first pages with clear headings are what Google recommends for people as well, so the same changes help normal rankings." },
+  ],
+  geo: [
+    { q: "Do we need new content for GEO?", a: "Not always. We start with the pages you have and your profiles on other sites. New content comes where buyers ask questions that nothing on your site answers." },
+    { q: "Which AI platforms do you optimize for?", a: "Google AI Overviews and AI Mode, ChatGPT, Gemini, Perplexity and Microsoft Copilot. Each finds its sources differently, so the audit checks each one." },
+    { q: "Can you find out why AI tools leave us out or get our facts wrong?", a: "Yes. The audit shows which sources the AI answers rely on and where your details are missing or out of date, and the monthly work fixes what we can control." },
+  ],
+};
+
+function enrich(type, m, page) {
+  const secs = [...page.sections];
+  const def = { ...secs[1], after: [...(Array.isArray(secs[1].after) ? secs[1].after : secs[1].after ? [secs[1].after] : []), KW_LINE[type][m]] };
+  secs[1] = def;
+  secs.splice(2, 0, signsSection(type));
+  const auditAt = secs.findIndex((x) => x.h2.startsWith("What is in the AI visibility audit"));
+  secs.splice(auditAt, 0, platformsSection());
+  if (type !== "geo") secs.splice(auditAt + 2, 0, measureSection());
+  secs.push(chooseSection(type, m));
+  const faq = [...page.faq, ...MORE_FAQ[type]];
+  return { ...page, sections: secs, faq };
+}
+
 const BUILDERS = { hub, aeo, geo };
 
 export const AI_PAGES = Object.entries(AI_PATHS).flatMap(([type, paths]) =>
   Object.entries(paths).map(([m, path]) => {
-    let page = BUILDERS[type](m);
+    let page = enrich(type, m, BUILDERS[type](m));
     if (m === "gb") page = gb(page);
     return {
       ...page,

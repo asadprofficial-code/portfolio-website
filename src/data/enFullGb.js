@@ -209,8 +209,8 @@ export const EN_FULL_GB = [
       { h2: "What is an SEO audit?", body: ["A review of a website's technical health, content and links, ending with a list of fixes in priority order. See our [SEO audit services](/en-gb/seo-audit-services)."] },
       { h2: "What is search intent?", body: ["The reason behind a search: to learn something, to compare options or to buy. A page ranks best when it matches the intent of its keyword."] },
       { h2: "What is a 301 redirect?", body: ["A permanent redirect from an old URL to a new one. It keeps most of the old page's ranking value when a site is redesigned or moved."] },
-      { h2: "What is AEO?", body: ["Answer engine optimisation: making your pages easy for answer engines such as Google AI Overviews, ChatGPT and Perplexity to read and quote. It relies on clear answers, FAQs and structured data."] },
-      { h2: "What is GEO?", body: ["Generative engine optimisation: helping AI tools that write their own answers mention, describe and link to your business correctly. It builds on SEO with clear facts, consistent business details and content worth citing."] },
+      { h2: "What is AEO?", body: ["Answer engine optimisation: making your pages easy for answer engines such as Google AI Overviews, ChatGPT and Perplexity to read and quote. It relies on clear answers, FAQs and structured data. See our [AEO services](/en-gb/answer-engine-optimisation-services)."] },
+      { h2: "What is GEO?", body: ["Generative engine optimisation: helping AI tools that write their own answers mention, describe and link to your business correctly. It builds on SEO with clear facts, consistent business details and content worth citing. See our [GEO services](/en-gb/generative-engine-optimisation-agency)."] },
       { h2: "What are Google AI Overviews?", body: ["The AI-written summaries Google shows above some search results, with links to the pages it used. Pages that rank well and answer the question clearly are more likely to be linked."] },
     ],
     faq: [

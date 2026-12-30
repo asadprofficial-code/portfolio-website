@@ -3,6 +3,9 @@
 // it is part of every plan. One-off work (a single page, a rewrite, a migration) is quoted per job.
 // Change the numbers in PLANS and every pricing page updates.
 
+// AI SEO hub per pricing page (src/data/aiSearch.js; kept here to avoid a circular import).
+const AI_HUB = { "/pricing": "/ai-seo-services", "/en-gb/pricing": "/en-gb/ai-seo-agency", "/en-us/pricing": "/en-us/ai-seo-services", "/en-ca/pricing": "/en-ca/ai-seo-agency" };
+
 export const PLANS = [
   {
     name: "Small project",
@@ -157,6 +160,7 @@ function build(path) {
           "On-page SEO: titles, meta descriptions, headings and internal links.",
           `[Content](${h}/seo-content-writing-services): new pages or rewrites for the keywords that bring you customers.`,
           `Google Business Profile work for businesses that serve local customers.`,
+          `AI search: [AEO and GEO](${AI_HUB[path]}) so Google AI Overviews and ChatGPT can quote and name you, with an AI visibility audit in the first month.`,
           "A monthly report in plain English: what we did, what changed and what comes next.",
         ],
       },

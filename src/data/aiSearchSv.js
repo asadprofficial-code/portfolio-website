@@ -95,7 +95,7 @@ const gemensamt = {
   draft: true,
 };
 
-export const AI_SV_SERVICES = [
+const BAS = [
   {
     ...gemensamt,
     slug: "ai-seo",
@@ -311,3 +311,103 @@ export const AI_SV_SERVICES = [
     ],
   },
 ];
+
+// Avsnitt som de bästa sidorna har och som saknades (SERP-genomgång 30 dec 2026).
+const tecken = (aeo) => ({
+  h2: aeo ? "Saknas era sidor i AI-svaren?" : "Saknas ert företag i AI-svaren?",
+  body: ["Det här är de vanligaste tecknen på att ett företag inte syns i AI-sök:"],
+  bullets: [
+    "AI-tjänster nämner tre konkurrenter när någon frågar efter en leverantör som er, men inte er.",
+    "Ni ligger på första sidan, men AI-översikten ovanför resultaten citerar en annan sajt.",
+    "ChatGPT eller Gemini har fel om era tjänster, priser eller var ni finns.",
+    "Placeringarna står still medan klicken från Google minskar.",
+    "Era viktigaste sidor saknas i Bing, som Microsoft Copilot bygger på.",
+    "Er robots.txt eller brandvägg stänger ute sökrobotarna som AI-sök använder.",
+  ],
+  after: ["Känner ni igen två eller fler av punkterna är AI-synlighetsanalysen rätt första steg."],
+});
+
+const plattformar = {
+  h2: "Vilka AI-tjänster optimerar ni för?",
+  body: ["Varje AI-tjänst hittar sina källor på sitt sätt, så kontrollerna skiljer sig åt:"],
+  table: {
+    head: ["AI-tjänst", "Var svaren kommer ifrån", "Det vi kontrollerar"],
+    rows: [
+      ["Googles AI-översikter och AI-läge", "Googles eget index", "Indexering, utdrag och sidor som svarar direkt"],
+      ["Gemini", "Google-sök", "Samma Google-grund och tydliga fakta om er"],
+      ["ChatGPT-sök", "Sidor som OpenAI:s OAI-SearchBot kan läsa", "Robotåtkomst, tydliga fakta och omnämnanden"],
+      ["Perplexity", "Sidor som PerplexityBot kan läsa, ofta listor och recensioner", "Robotåtkomst och omnämnanden i listor"],
+      ["Microsoft Copilot", "Bings index", "Bing Webmaster Tools, indexering och IndexNow"],
+    ],
+  },
+  after: ["Ni behöver inte olika texter för varje AI-tjänst. Tydliga sidor, öppen robotåtkomst och ett företag som andra nämner fungerar i alla."],
+};
+
+const matning = {
+  h2: "Hur mäter ni synlighet i AI-svar?",
+  bullets: [
+    "Samma kundfrågor kontrolleras i varje AI-tjänst varje månad: nämns ni, citeras ni eller saknas ni.",
+    "Besök från AI-tjänster i Google Analytics 4, bland annat ChatGPT-länkar med utm_source=chatgpt.com.",
+    "Rapporten AI Performance i Bing Webmaster Tools, som visar hur ofta Copilot citerar era sidor.",
+    "Search Console för de Google-resultat som AI-översikterna bygger på.",
+  ],
+  after: ["AI-svar ändras från dag till dag, så vi bedömer utvecklingen över flera månader."],
+};
+
+const valja = (vad) => ({
+  h2: `Hur väljer ni ${vad}?`,
+  body: ["Ställ de här frågorna innan ni skriver på. Det är samma frågor vi själva vill att våra kunder ställer:"],
+  bullets: [
+    "Visar byrån de faktiska frågorna och AI-svaren, och inte bara ett betyg?",
+    "Lovar byrån förstaplatsen i ChatGPT eller Google? Det kan ingen, så se en garanti som en varningssignal.",
+    "Gör byrån ändringarna på er sajt, eller skickar den bara en rapport?",
+    "Är priserna publicerade, och kostar AI-sök extra ovanpå SEO?",
+    "Hur skaffar byrån omnämnanden? Köpta länkar och falska recensioner kan skada er.",
+    "Vem gör jobbet, och kan ni prata direkt med dem?",
+  ],
+});
+
+const MER_FAQ = {
+  "ai-seo": [
+    { q: "Våra klick från Google minskade när AI-översikterna kom. Kan AI SEO hjälpa?", a: "AI SEO kan göra er till källan som AI-översikten citerar, vilket ger tillbaka en del besök och visar ert namn för köparna. Vi följer både klick och AI-omnämnanden." },
+    { q: "Vilka AI-tjänster optimerar ni för?", a: "Googles AI-översikter och AI-läge, ChatGPT, Gemini, Perplexity och Microsoft Copilot." },
+  ],
+  aeo: [
+    { q: "Behöver vi nya texter för AEO?", a: "Oftast inte till en början. AEO-arbetet skriver om de tjänste-, pris- och FAQ-sidor ni redan har så att de svarar direkt. Nya sidor kommer bara där kunderna frågar något som ingen sida svarar på." },
+    { q: "Skadar AEO våra placeringar i Google?", a: "Nej. Sidor som svarar direkt och har tydliga rubriker är det Google rekommenderar för läsare också, så samma ändringar hjälper vanlig SEO." },
+  ],
+  geo: [
+    { q: "Kan ni ta reda på varför AI-tjänster utelämnar oss eller har fel om oss?", a: "Ja. Analysen visar vilka källor AI-svaren bygger på och var era uppgifter saknas eller är inaktuella, och det löpande arbetet rättar det vi kan påverka." },
+    { q: "Vilka AI-tjänster optimerar ni för?", a: "Googles AI-översikter och AI-läge, ChatGPT, Gemini, Perplexity och Microsoft Copilot." },
+  ],
+};
+
+const VALJ = { "ai-seo": "en AI SEO-byrå", aeo: "en byrå för AEO", geo: "en GEO-byrå" };
+
+// Schema utöver ServiceView: en WebPage med dateModified och koppling till Service och organisationen.
+function extraSchema(path, { absoluteUrl, SITE }) {
+  const url = absoluteUrl(path);
+  return [{
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: this.metaTitle,
+    description: this.metaDescription,
+    inLanguage: "sv-SE",
+    dateModified: "2026-12-30",
+    isPartOf: { "@id": `${SITE.url}/#website` },
+    primaryImageOfPage: { "@type": "ImageObject", url: absoluteUrl(this.heroImage), caption: "Illustration av en SEO-panel med organisk trafik, sökordsplaceringar och toppsökord" },
+    publisher: { "@id": `${SITE.url}/#organization` },
+  }];
+}
+
+export const AI_SV_SERVICES = BAS.map((s) => {
+  const secs = [...s.sections];
+  secs.splice(2, 0, tecken(s.slug === "aeo"));
+  const at = secs.findIndex((x) => x.h2.startsWith("Vad ingår i AI-synlighetsanalysen"));
+  secs.splice(at, 0, plattformar);
+  if (s.slug !== "geo") secs.splice(at + 2, 0, matning);
+  secs.push(valja(VALJ[s.slug]));
+  return { ...s, sections: secs, faq: [...s.faq, ...MER_FAQ[s.slug]], extraSchema };
+});
