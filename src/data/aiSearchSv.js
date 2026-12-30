@@ -3,10 +3,8 @@
 // Sökord: svenska köpare söker "seo byrå", inte AEO eller GEO (se 06-aeo-geo-competitors-by-market). Konkurrenterna kallar det
 // "AI SEO byrå", "GEO", "AI-sök" och "synas i AI-svar". Kunden TechKnight äger "Vad är GEO" och "synlighet i AI-sök", så de
 // fraserna används inte som rubriker eller titlar här: det här är tjänstesidor, inte guider.
-// Priser som på /sv-se/priser: USD per månad. Analyspriset sätts av Asad (AI_AUDIT_PRICE i aiSearch.js).
-import { AI_AUDIT_PRICE } from "./aiSearch.js";
-
-const analysPris = () => (AI_AUDIT_PRICE ? `${AI_AUDIT_PRICE}, en gång` : "[fast pris sätts senare]");
+// Priser som på /sv-se/priser: USD per månad. AI-synlighetsanalysen ingår första månaden i alla paket (Asad, 30 dec 2026).
+const INGAR = "ingår första månaden i alla paket, utan extra kostnad";
 const UPPDATERAD = "30 december 2026";
 const VERKTYG = "Googles AI-översikter och AI-läge, ChatGPT, Gemini, Perplexity och Microsoft Copilot";
 const PRIS = "$150 till $1 200+ i månaden";
@@ -18,7 +16,7 @@ const fakta = (forsta) => ({
     rows: [
       forsta,
       ["Vilka AI-tjänster?", VERKTYG],
-      ["Första steget", `AI-synlighetsanalys, ${analysPris()}`],
+      ["Första steget", `AI-synlighetsanalys, ${INGAR}`],
       ["Pris per månad", `${PRIS}, efter hur stor sajten är`],
       ["Offert", "Skriftlig offert innan arbetet börjar"],
       ["Garantier", "Inga. Ingen styr vad AI-tjänster svarar"],
@@ -29,7 +27,7 @@ const fakta = (forsta) => ({
 
 const analys = (fokus) => ({
   h2: `Vad ingår i AI-synlighetsanalysen${fokus ? ` för ${fokus}` : ""}?`,
-  body: [`Analysen är första steget och har ett fast pris: ${analysPris()}. Den visar var AI-tjänster nämner ert företag i dag, var de nämner era konkurrenter i stället och vad som ska göras först.`],
+  body: [`Analysen är första steget och ${INGAR}. Den visar var AI-tjänster nämner ert företag i dag, var de nämner era konkurrenter i stället och vad som ska göras först.`],
   bullets: [
     "Vi tar fram de frågor era kunder ställer innan de väljer leverantör, och ni godkänner listan.",
     `Vi ställer frågorna i ${VERKTYG} och noterar om ert företag nämns, citeras eller saknas.`,
@@ -91,9 +89,9 @@ const gemensamt = {
     { image: "/img/content-writing-workspace.webp", title: "Samma grund som SEO", body: "AI-tjänster bygger sina svar på sidor som sökmotorer kan läsa och lita på. Därför gör vi AI-sök och SEO i samma paket, och samma ändringar hjälper båda." },
     { image: "/img/web-dev-workspace.webp", title: "Vi gör ändringarna själva", body: "Vi bygger webbplatser och gör de tekniska ändringarna själva i WordPress, Shopify och Next.js, så att ni slipper skicka listor vidare till en utvecklare.", reverse: true },
   ],
-  primaryCta: { href: "#kontakt", label: "Boka AI-synlighetsanalys" },
-  formTitle: "Boka en AI-synlighetsanalys",
-  formLead: "Skicka er webbadress och vilka tjänster ni vill bli hittade för. Vi svarar inom en arbetsdag med nästa steg och priset för analysen.",
+  primaryCta: { href: "#kontakt", label: "Börja med en AI-synlighetsanalys" },
+  formTitle: "Kom igång med en AI-synlighetsanalys",
+  formLead: "Skicka er webbadress och vilka tjänster ni vill bli hittade för. Vi svarar inom en arbetsdag med nästa steg och en skriftlig offert.",
   draft: true,
 };
 
@@ -102,16 +100,16 @@ export const AI_SV_SERVICES = [
     ...gemensamt,
     slug: "ai-seo",
     name: "AI SEO",
-    short: "SEO för både Google och AI-svar: AEO och GEO i samma paket, med fast analyspris.",
+    short: "SEO för både Google och AI-svar: AEO och GEO i samma paket, med AI-analysen inräknad.",
     projectsLabel: "SEO",
     supportTitle: "Hjälp med AI SEO?",
     metaTitle: "AI SEO-byrå: syns i ChatGPT och Googles AI-översikter",
     metaDescription: "AI SEO-byrå för företag som vill nämnas i ChatGPT, Gemini och Googles AI-översikter. SEO, AEO och GEO i samma paket från $150 i månaden.",
     h1: "AI SEO-byrå för företag som vill nämnas i AI-svar",
     tagline: "Bli nämnd när kunderna frågar AI, inte bara rankad i de blå länkarna.",
-    intro: `Vi är en AI SEO-byrå som hjälper företag att synas när kunder frågar Google, ChatGPT, Gemini eller Perplexity vem de ska anlita. Varje paket innehåller SEO, AEO och GEO för ${PRIS} och börjar med en AI-synlighetsanalys till fast pris.`,
+    intro: `Vi är en AI SEO-byrå som hjälper företag att synas när kunder frågar Google, ChatGPT, Gemini eller Perplexity vem de ska anlita. Varje paket innehåller SEO, AEO och GEO för ${PRIS} och börjar med en AI-synlighetsanalys första månaden.`,
     bullets: [
-      "AI-synlighetsanalys till fast pris innan något månadsarbete.",
+      "AI-synlighetsanalys första månaden, inräknad i priset.",
       "SEO, AEO och GEO i ett paket, med publicerade priser.",
       "Sidor som börjar med svaret och tydliga fakta som AI kan citera.",
       "Omnämnanden i listor, kataloger och branschsajter, utan köpta länkar.",
@@ -170,7 +168,7 @@ export const AI_SV_SERVICES = [
     ],
     faq: [
       { q: "Vad är AI SEO?", a: "Sökmotoroptimering för både Googles vanliga resultat och svaren som AI-tjänster skriver. Det består av vanlig SEO plus AEO och GEO." },
-      { q: "Vad kostar AI SEO?", a: `AI-sök ingår i våra SEO-paket, som kostar ${PRIS} efter sajtens storlek. AI-synlighetsanalysen kostar ${analysPris()}.` },
+      { q: "Vad kostar AI SEO?", a: `AI-sök ingår i våra SEO-paket, som kostar ${PRIS} efter sajtens storlek. AI-synlighetsanalysen ${INGAR}.` },
       ingenGaranti,
       { q: "Hur lång tid tar det?", a: "Ändringar på era egna sidor kan synas när sökmotorerna har läst om dem, ofta inom några veckor. Omnämnanden på andra sajter tar oftast några månader." },
       { q: "Behöver vi en llms.txt-fil?", a: "Google skriver att llms.txt inte påverkar Google-sök eller dess AI-funktioner. Den skadar inte, men vi säljer den inte som en lösning." },
@@ -185,7 +183,7 @@ export const AI_SV_SERVICES = [
     projectsLabel: "SEO",
     supportTitle: "Hjälp med AEO?",
     metaTitle: "AEO-tjänster: bli svaret i AI-översikter och ChatGPT",
-    metaDescription: "AEO för företag: vi gör era sidor till svaret som Googles AI-översikter och ChatGPT citerar. Fast analyspris, paket från $150 i månaden.",
+    metaDescription: "AEO för företag: vi gör era sidor till svaret som Googles AI-översikter och ChatGPT citerar. Analys ingår, paket från $150 i månaden.",
     h1: "AEO: bli svaret som Google och AI-tjänster citerar",
     tagline: "Gör er sida till svaret, inte bara ett av tio blå länkar.",
     intro: `AEO (answer engine optimization) betyder att era sidor skrivs och märks upp så att Googles AI-översikter, utvalda utdrag och AI-tjänster som ChatGPT väljer just ert svar. Vi skriver om era viktigaste sidor med svaret först, lägger till tydliga fakta och frågor, och följer upp vilka frågor som nu citerar er. AEO ingår i alla paket för ${PRIS}.`,
@@ -193,7 +191,7 @@ export const AI_SV_SERVICES = [
       "Sidor som börjar med ett direkt svar som AI kan citera.",
       "Faktaruta och FAQ med schema som stämmer med sidan.",
       "Frågeanalys i Google och i AI-tjänster.",
-      "Analys till fast pris först, sedan paket med publicerade priser.",
+      "AI-analys första månaden, sedan paket med publicerade priser.",
       "Inga garantier, bara ärlig mätning varje månad.",
     ],
     centeredTitle: "Svaret först, detaljerna sedan",
@@ -233,7 +231,7 @@ export const AI_SV_SERVICES = [
     faq: [
       { q: "Vad är AEO?", a: "Answer engine optimization: arbetet med att göra era sidor till det svar som Googles AI-översikter, utvalda utdrag och AI-tjänster väljer och citerar." },
       { q: "Är AEO samma sak som GEO?", a: "De överlappar. AEO handlar om att er sida citeras som svaret. GEO handlar om att AI-tjänster som ChatGPT nämner och rekommenderar ert företag. Vi gör båda i samma paket." },
-      { q: "Vad kostar AEO?", a: `AEO ingår i våra SEO-paket, som kostar ${PRIS} efter sajtens storlek. AI-synlighetsanalysen kostar ${analysPris()}.` },
+      { q: "Vad kostar AEO?", a: `AEO ingår i våra SEO-paket, som kostar ${PRIS} efter sajtens storlek. AI-synlighetsanalysen ${INGAR}.` },
       ingenGaranti,
       { q: "Hjälper FAQ-schema fortfarande?", a: "Google visar FAQ-utdrag bara för ett fåtal sajter, men frågorna och svaren på sidan hjälper ändå sökmotorer och AI-tjänster att förstå den. Vi lägger bara till schema som stämmer med texten på sidan." },
       { q: "Hur snart syns det?", a: "Omskrivna sidor kan plockas upp när de har lästs om, ofta inom några veckor. Vissa frågor tar längre tid, och en del svar bygger på andra sajter, därför arbetar vi också med omnämnanden." },
@@ -247,12 +245,12 @@ export const AI_SV_SERVICES = [
     projectsLabel: "SEO",
     supportTitle: "Hjälp med GEO?",
     metaTitle: "GEO-byrå: bli rekommenderad av ChatGPT och Perplexity",
-    metaDescription: "GEO-byrå för företag som vill nämnas i ChatGPT, Gemini, Perplexity och Googles AI-läge. Fast analyspris, paket från $150 i månaden.",
+    metaDescription: "GEO-byrå för företag som vill nämnas i ChatGPT, Gemini, Perplexity och Googles AI-läge. Analys ingår, paket från $150 i månaden.",
     h1: "GEO-byrå: få AI-tjänster att rekommendera ert företag",
     tagline: "Bli nämnd och rekommenderad när kunderna frågar AI.",
     intro: `Vi är en GEO-byrå som hjälper företag att nämnas i ChatGPT, Gemini, Perplexity och Googles AI-läge. Vi gör era företagsuppgifter tydliga på sajten, ser till att ni nämns på de webbplatser som AI-tjänsterna litar på, och kontrollerar varje månad vem AI rekommenderar för era kunders frågor. GEO ingår i alla paket för ${PRIS}.`,
     bullets: [
-      "Analys till fast pris av vad AI-tjänster säger om er i dag.",
+      "Analys av vad AI-tjänster säger om er i dag, inräknad första månaden.",
       "Tydliga och enhetliga företagsuppgifter på sajten och i profiler.",
       "Omnämnanden i listor, kataloger och branschsajter, utan köpta länkar.",
       "AI-robotar insläppta och Bing uppdaterad.",
@@ -306,7 +304,7 @@ export const AI_SV_SERVICES = [
     faq: [
       { q: "Vad gör en GEO-byrå?", a: "Den hjälper företag att nämnas, citeras och rekommenderas i svar från AI-tjänster som ChatGPT, Gemini och Perplexity, genom arbete både på den egna sajten och på andra webbplatser." },
       { q: "Ersätter GEO vanlig SEO?", a: "Nej. AI-tjänster bygger på sidor som sökmotorer kan läsa och lita på, så GEO bygger på SEO." },
-      { q: "Vad kostar GEO?", a: `GEO ingår i våra SEO-paket, som kostar ${PRIS} efter sajtens storlek. AI-synlighetsanalysen kostar ${analysPris()}.` },
+      { q: "Vad kostar GEO?", a: `GEO ingår i våra SEO-paket, som kostar ${PRIS} efter sajtens storlek. AI-synlighetsanalysen ${INGAR}.` },
       ingenGaranti,
       { q: "Hur får vi ChatGPT att rekommendera oss?", a: "Se till att ChatGPT:s sökrobot (OAI-SearchBot) kommer åt sajten, beskriv era tjänster och fakta tydligt på era egna sidor, och se till att ni nämns i de listor, kataloger och recensionssajter som dyker upp för er bransch." },
       { q: "Hur lång tid tar GEO?", a: "Ändringar på er egen sajt kan plockas upp inom några veckor. Omnämnanden på andra sajter tar oftast några månader att bygga upp och att synas i AI-svar." },

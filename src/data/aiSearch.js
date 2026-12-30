@@ -5,9 +5,9 @@
 // UK pages use UK spelling (gb() below). Canada has no separate AEO page: AEO is a section on the Canadian hub.
 import { PLANS } from "./pricing.js";
 
-// Fixed price for the AI visibility audit. Asad sets this; until then the pages show a visible placeholder.
-export const AI_AUDIT_PRICE = null; // e.g. "$99"
-const auditPrice = () => (AI_AUDIT_PRICE ? `${AI_AUDIT_PRICE}, one-off` : "[fixed price to be set]");
+// The AI visibility audit has no separate price: it is included in the first month of every plan (Asad, 30 Dec 2026),
+// like the SEO audit on the pricing pages.
+const AUDIT_INCLUDED = "included in the first month of every plan, at no extra cost";
 
 const UPDATED = "30 December 2026";
 const UPDATED_ISO = "2026-12-30";
@@ -68,7 +68,7 @@ const keyFacts = (m, rows) => ({
 
 const commonFacts = (m) => [
   ["Which AI tools?", TOOLS],
-  ["First step", `AI visibility audit, ${auditPrice()}`],
+  ["First step", `AI visibility audit, ${AUDIT_INCLUDED}`],
   ["Monthly price", `${priceRange} a month, priced by the size of your website`],
   ["Quote", `Written quote in ${MK[m].cur} before any work starts`],
   ["Who does the work", "Asad Amin and Aqsa, the two owners of the agency"],
@@ -78,7 +78,7 @@ const commonFacts = (m) => [
 const auditSection = (m, focus) => ({
   h2: `What is in the AI visibility audit${focus ? ` for ${focus}` : ""}?`,
   body: [
-    `The AI visibility audit is the first step and has a fixed price: ${auditPrice()}. It shows where AI tools mention your business today, where they name your competitors instead, and what to fix first.`,
+    `The AI visibility audit is the first step and is ${AUDIT_INCLUDED}. It shows where AI tools mention your business today, where they name your competitors instead, and what to fix first.`,
   ],
   bullets: [
     "We agree a list of the questions your buyers ask before they choose a provider.",
@@ -113,8 +113,8 @@ const teamSection = (m) => ({
 const noGuaranteeFaq = { q: "Can you guarantee that ChatGPT or Google will mention my business?", a: "No. AI tools decide for themselves what to say, and their answers change from one day to the next. We improve the signals they rely on, measure the results every month and show you the numbers, but no honest agency can guarantee a mention or a citation." };
 
 const contactBlock = (m, topic) => ({
-  contactTitle: "Book your AI visibility audit",
-  contactLead: `Email us your website address and the services you want to be found for. We reply within one working day with the next steps and the audit price in ${MK[m].cur}.`,
+  contactTitle: "Get started with an AI visibility audit",
+  contactLead: `Email us your website address and the services you want to be found for. We reply within one working day with the next steps and a written quote in ${MK[m].cur}.`,
   mailSubject: `AI visibility audit: ${topic}${MK[m].country ? ` (${MK[m].country})` : ""}`,
 });
 
@@ -197,7 +197,7 @@ function hub(m) {
   const faq = [
     { q: "What is AI SEO?", a: DEF.aiseo },
     { q: "What is the difference between AEO and GEO?", a: "AEO aims to make your page the answer that gets quoted, for example in an AI Overview or a featured snippet. GEO aims to get your business named and recommended in answers written by AI tools such as ChatGPT and Perplexity. The work overlaps, so we do both in one plan." },
-    { q: "How much do AI SEO services cost?", a: `AI search work is part of our monthly SEO plans, which cost ${priceRange} a month by website size. The AI visibility audit is ${auditPrice()}.` },
+    { q: "How much do AI SEO services cost?", a: `AI search work is part of our monthly SEO plans, which cost ${priceRange} a month by website size. The AI visibility audit is ${AUDIT_INCLUDED}.` },
     noGuaranteeFaq,
     { q: "How long does AI SEO take?", a: "Changes to your own pages can show up once search engines have crawled them again, often within weeks. Mentions on other websites, which matter most for AI answers, usually take months. We report progress every month." },
     { q: "Do I need an llms.txt file?", a: "Google says llms.txt has no effect on Google Search or its AI features. It does no harm, but we do not sell it as a fix." },
@@ -208,10 +208,10 @@ function hub(m) {
     ...HUB_META[m],
     serviceType: "AI SEO",
     tagline: "Get your business named in AI answers, not only ranked in the blue links.",
-    intro: `${agency ? `We are an AI SEO agency for ${MK[m].where}. We help you` : `Our AI SEO services help ${MK[m].where}`} show up when buyers ask Google, ChatGPT, Gemini or Perplexity who to hire. Every plan includes SEO, AEO and GEO for ${priceRange} a month, and starts with a fixed-price AI visibility audit.`,
-    ctaLabel: "Book an AI visibility audit",
+    intro: `${agency ? `We are an AI SEO agency for ${MK[m].where}. We help you` : `Our AI SEO services help ${MK[m].where}`} show up when buyers ask Google, ChatGPT, Gemini or Perplexity who to hire. Every plan includes SEO, AEO and GEO for ${priceRange} a month, and starts with an AI visibility audit in the first month.`,
+    ctaLabel: "Start with an AI visibility audit",
     bullets: [
-      "A fixed-price AI visibility audit before any monthly work.",
+      "An AI visibility audit in the first month, included in the price.",
       "SEO, AEO and GEO in one plan, with published prices.",
       "Pages rewritten so AI tools can quote clear, current facts.",
       "Mentions on lists, directories and industry sites, without paid links.",
@@ -236,9 +236,9 @@ const STEPS = [
 
 // ---------- 2. AEO services ----------
 const AEO_META = {
-  root: { metaTitle: "Answer Engine Optimization Services (AEO) With Prices", metaDescription: `Answer engine optimization services: make your pages the answer in AI Overviews, featured snippets and AI chat. Fixed-price audit, plans from ${fromPrice} a month.`, h1: "Answer Engine Optimization Services" },
-  us: { metaTitle: "AEO Services: Answer Engine Optimization for US Businesses", metaDescription: `AEO services for US businesses: get your pages quoted in Google AI Overviews, featured snippets and ChatGPT. Fixed-price audit, plans from ${fromPrice} a month.`, h1: "AEO Services for US Businesses" },
-  gb: { metaTitle: "Answer Engine Optimisation Services (AEO) for UK Businesses", metaDescription: `Answer engine optimisation services for UK businesses: get quoted in AI Overviews, featured snippets and AI chat. Fixed-price audit, plans from ${fromPrice} a month.`, h1: "Answer Engine Optimization Services for UK Businesses" },
+  root: { metaTitle: "Answer Engine Optimization Services (AEO) With Prices", metaDescription: `Answer engine optimization services: make your pages the answer in AI Overviews, featured snippets and AI chat. Audit included, plans from ${fromPrice} a month.`, h1: "Answer Engine Optimization Services" },
+  us: { metaTitle: "AEO Services: Answer Engine Optimization for US Businesses", metaDescription: `AEO services for US businesses: get your pages quoted in Google AI Overviews, featured snippets and ChatGPT. Audit included, plans from ${fromPrice} a month.`, h1: "AEO Services for US Businesses" },
+  gb: { metaTitle: "Answer Engine Optimisation Services (AEO) for UK Businesses", metaDescription: `Answer engine optimisation services for UK businesses: get quoted in AI Overviews, featured snippets and AI chat. Audit included, plans from ${fromPrice} a month.`, h1: "Answer Engine Optimization Services for UK Businesses" },
 };
 
 function aeo(m) {
@@ -291,7 +291,7 @@ function aeo(m) {
     { q: "What is answer engine optimization (AEO)?", a: DEF.aeo },
     { q: "Is AEO different from SEO?", a: "AEO is part of SEO. SEO gets your page into the results; AEO shapes the page so that its answer is the one that gets quoted. The same technical basics apply to both." },
     { q: "Is AEO the same as GEO?", a: "They overlap. AEO focuses on your page being quoted as the answer. GEO focuses on your business being named and recommended in AI tools such as ChatGPT. We do both in one plan." },
-    { q: "How much do AEO services cost?", a: `AEO is part of our monthly SEO plans, which cost ${priceRange} a month by website size. The AI visibility audit is ${auditPrice()}.` },
+    { q: "How much do AEO services cost?", a: `AEO is part of our monthly SEO plans, which cost ${priceRange} a month by website size. The AI visibility audit is ${AUDIT_INCLUDED}.` },
     noGuaranteeFaq,
     { q: "Does FAQ schema still help?", a: "Google shows FAQ rich results only for a small number of sites, but the questions and answers on the page still help search engines and AI tools understand it. We add the schema only when it matches visible text." },
     { q: "How soon will my pages show up in AI answers?", a: "Rewritten pages can be picked up once they are crawled again, often within weeks. Some questions take longer, and some answers lean on other websites, which is why we also work on mentions." },
@@ -301,12 +301,12 @@ function aeo(m) {
     serviceType: "Answer engine optimization",
     tagline: "Make your page the answer that AI tools and Google quote.",
     intro: `${m === "us" ? "Our AEO services" : "Our answer engine optimization services"} help ${MK[m].where} become the answer when buyers ask Google, ChatGPT or Perplexity a question. We rewrite your key pages answer first, add clear facts and FAQs, and track which questions now quote you. AEO is included in every plan from ${priceRange} a month.`,
-    ctaLabel: "Book an AI visibility audit",
+    ctaLabel: "Start with an AI visibility audit",
     bullets: [
       "Pages that open with a direct answer AI tools can quote.",
       "Key facts and FAQs with schema that matches the page.",
       "Question research across Google and AI tools.",
-      "A fixed-price audit first, then plans with published prices.",
+      "An AI visibility audit in month one, then plans with published prices.",
       "No guarantees, just honest monthly tracking.",
     ],
     sections,
@@ -319,10 +319,10 @@ function aeo(m) {
 
 // ---------- 3. GEO services ----------
 const GEO_META = {
-  root: { metaTitle: "Generative Engine Optimization Services (GEO) With Prices", metaDescription: `Generative engine optimization services: get your business named in ChatGPT, Gemini, Perplexity and Google AI Mode. Fixed-price audit, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services" },
-  us: { metaTitle: "Generative Engine Optimization Services for US Businesses", metaDescription: `GEO services for US businesses: get named and recommended in ChatGPT, Gemini, Perplexity and Google AI Mode. Fixed-price audit, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for US Businesses" },
-  gb: { metaTitle: "Generative Engine Optimisation Agency UK: GEO With Prices", metaDescription: `Generative engine optimisation agency for UK businesses: get named in ChatGPT, Gemini, Perplexity and AI Mode. Fixed-price audit, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Agency for UK Businesses" },
-  ca: { metaTitle: "Generative Engine Optimization Services in Canada (GEO)", metaDescription: `GEO services for Canadian businesses: get named and recommended in ChatGPT, Gemini, Perplexity and Google AI Mode. Fixed-price audit, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for Canadian Businesses" },
+  root: { metaTitle: "Generative Engine Optimization Services (GEO) With Prices", metaDescription: `Generative engine optimization services: get your business named in ChatGPT, Gemini, Perplexity and Google AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services" },
+  us: { metaTitle: "Generative Engine Optimization Services for US Businesses", metaDescription: `GEO services for US businesses: get named and recommended in ChatGPT, Gemini, Perplexity and Google AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for US Businesses" },
+  gb: { metaTitle: "Generative Engine Optimisation Agency UK: GEO With Prices", metaDescription: `Generative engine optimisation agency for UK businesses: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Agency for UK Businesses" },
+  ca: { metaTitle: "Generative Engine Optimization Services in Canada (GEO)", metaDescription: `GEO services for Canadian businesses: get named and recommended in ChatGPT, Gemini, Perplexity and Google AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for Canadian Businesses" },
 };
 
 function geo(m) {
@@ -376,7 +376,7 @@ function geo(m) {
     { q: "What is generative engine optimization (GEO)?", a: DEF.geo },
     { q: "Is GEO the same as AEO?", a: "They overlap. GEO focuses on your business being named and recommended in AI tools such as ChatGPT and Perplexity. AEO focuses on your page being quoted as the answer, for example in an AI Overview. We do both in one plan." },
     { q: "Does GEO replace SEO?", a: "No. AI tools lean on pages that search engines can crawl and trust, so GEO builds on SEO. If your site is not indexed, it is very unlikely to be cited." },
-    { q: "How much do GEO services cost?", a: `GEO is part of our monthly SEO plans, which cost ${priceRange} a month by website size. The AI visibility audit is ${auditPrice()}.` },
+    { q: "How much do GEO services cost?", a: `GEO is part of our monthly SEO plans, which cost ${priceRange} a month by website size. The AI visibility audit is ${AUDIT_INCLUDED}.` },
     noGuaranteeFaq,
     { q: "How do I get my business recommended by ChatGPT?", a: "Make sure ChatGPT's search crawler (OAI-SearchBot) can reach your site, state your services and facts clearly on your own pages, and get mentioned on the lists, directories and review sites that come up for your field. That is the core of our GEO work." },
     { q: "How long does GEO take?", a: "Fixes on your own site can be picked up within weeks. Mentions on other websites usually take a few months to build and to show up in AI answers." },
@@ -386,9 +386,9 @@ function geo(m) {
     serviceType: "Generative engine optimization",
     tagline: "Get your business named and recommended when buyers ask AI tools.",
     intro: `${agency ? "We are a generative engine optimization agency for UK businesses." : `Our generative engine optimization services help ${MK[m].where} get named in ChatGPT, Gemini, Perplexity and Google AI Mode.`} We make your business facts clear on your own site, get you mentioned on the websites AI tools trust, and check every month who AI names for your buyers' questions. GEO is included in every plan from ${priceRange} a month.`,
-    ctaLabel: "Book an AI visibility audit",
+    ctaLabel: "Start with an AI visibility audit",
     bullets: [
-      "A fixed-price audit of what AI tools say about you today.",
+      "An audit of what AI tools say about you today, included in month one.",
       "Clear, consistent business facts on your site and profiles.",
       "Mentions on lists, directories and industry sites, without paid links.",
       "AI crawlers allowed and Bing kept up to date.",
@@ -435,14 +435,7 @@ function buildSchema(p, { absoluteUrl, SITE }) {
       offers: [
         {
           "@type": "Offer",
-          name: "AI visibility audit",
-          url: `${url}#contact`,
-          seller: org,
-          ...(AI_AUDIT_PRICE ? { price: AI_AUDIT_PRICE.replace(/[^0-9.]/g, ""), priceCurrency: "USD" } : {}),
-        },
-        {
-          "@type": "Offer",
-          name: "Monthly SEO, AEO and GEO plan",
+          name: "Monthly SEO, AEO and GEO plan (AI visibility audit included in the first month)",
           url: absoluteUrl(L(p.market).pricing),
           seller: org,
           priceSpecification: { "@type": "UnitPriceSpecification", priceCurrency: "USD", minPrice: PLANS[0].min, unitText: "MONTH" },
