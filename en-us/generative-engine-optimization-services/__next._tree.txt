@@ -1,0 +1,6 @@
+:HL["/portfolio-website/_next/static/chunks/31cgyzuoqlqxh.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"generative-engine-optimization-services","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"en-us","h":64,"c":"$Q2"}]]
+0:{"b":"hxkZfJKrJJOuKFkToq4_2","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
