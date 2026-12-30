@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { SITE } from "@/lib/site";
 
-// Gemensamt sidhuvud för alla länder: några länkar och kontaktknappen i toppen,
-// och en burgermeny på alla skärmar med resten av sidorna i grupper.
+// Gemensamt sidhuvud för alla länder: logga, kontaktknappen och burgermenyn i toppen.
+// Alla länkar (även de viktigaste i top) ligger i burgermenyn, på alla skärmar.
 export default function SiteHeader({ home, top, contact, groups, labels }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
@@ -30,13 +30,9 @@ export default function SiteHeader({ home, top, contact, groups, labels }) {
           {SITE.name}<span className="text-[#3FBF8F]">.</span>
         </Link>
 
-        <div className="flex items-center gap-3 md:gap-8">
-          <nav aria-label={labels.main} className="hidden items-center gap-8 md:flex">
-            {top.map((n) => (
-              <Link key={n.href} href={n.href} className={`text-[15px] font-medium hover:text-white ${isActive(n.href) ? "text-white" : "text-white/70"}`}>
-                {n.label}
-              </Link>
-            ))}
+        <div className="flex items-center gap-3 md:gap-4">
+          {/* Bara Contact us syns i toppen; alla textlänkar ligger i burgermenyn (Asad, 30 dec 2026). */}
+          <nav aria-label={labels.main} className="hidden items-center md:flex">
             <Link href={contact.href} className="btn !px-5 !py-2.5 bg-white text-brand hover:bg-brand-light">{contact.label}</Link>
           </nav>
           {(shown.length > 0 || top.length > 0) && (
@@ -59,12 +55,13 @@ export default function SiteHeader({ home, top, contact, groups, labels }) {
       {open && (
         <nav id="site-full-menu" aria-label={labels.full} className="max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-white/10 bg-[#081C2D]">
           <div className="container-site grid gap-8 py-8 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="md:hidden">
+            <div>
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">{labels.menu}</p>
               <ul className="mt-3 space-y-1">
-                {[...top, contact].map((n) => (
-                  <li key={n.href}><Link href={n.href} className={linkCls} onClick={close}>{n.label}</Link></li>
+                {top.map((n) => (
+                  <li key={n.href}><Link href={n.href} className={`${linkCls} ${isActive(n.href) ? "!text-white" : ""}`} onClick={close}>{n.label}</Link></li>
                 ))}
+                <li className="md:hidden"><Link href={contact.href} className={linkCls} onClick={close}>{contact.label}</Link></li>
               </ul>
             </div>
             {shown.map((g) => (
