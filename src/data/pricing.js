@@ -240,6 +240,10 @@ function build(path) {
         a: "Yes. Answer engine optimization (AEO) and generative engine optimization (GEO) are part of every plan, not an extra fee. They build on SEO and help Google AI Overviews, ChatGPT and Perplexity find, understand and mention your business.",
       },
       {
+        q: "Why does AI search matter for my business?",
+        a: "More buyers now ask AI tools such as ChatGPT and Google AI Overviews before they visit a website. A 2025 Ahrefs study of 75,000 brands found that how often a brand is mentioned across the web was the factor most closely linked to showing up in Google AI Overviews. That is why every plan keeps your business details the same on your website, Google Business Profile and directories.",
+      },
+      {
         q: "Why is each plan a price range and not a fixed number?",
         a: "Two websites of the same size can need very different amounts of work. The audit and your market decide where in the range your price lands, and your written quote gives one fixed monthly figure.",
       },
