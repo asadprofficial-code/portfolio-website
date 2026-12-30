@@ -18,7 +18,7 @@ export default function EnHeader() {
   const groups = [
     { title: "Services", items: [{ href: `${m.prefix}/services`, label: "All services" }, ...nav] },
     { title: "Pricing, guides and cities", items: (m.extra || []).filter((n) => n.label !== "Our work") },
-    { title: "Company", items: [{ href: `${m.prefix}/our-work`, label: "Our work" }, { href: `${m.prefix}/about`, label: "About us" }, { href: `${m.prefix}/contact`, label: "Contact us" }, { href: `${m.prefix}/privacy-policy`, label: "Privacy policy" }] },
+    { title: "Company", items: [{ href: `${m.prefix}/our-work`, label: "Our work" }, { href: `${m.prefix}/about`, label: "About us" }, { href: `${m.prefix}/team`, label: "Our team" }, { href: `${m.prefix}/contact`, label: "Contact us" }, { href: `${m.prefix}/privacy-policy`, label: "Privacy policy" }] },
   ];
   return (
     <SiteHeader

@@ -22,7 +22,7 @@ export default function EnFooter() {
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-white/50">Pages</p>
             <ul className="mt-4 space-y-2 text-sm text-white/75">
-              {[{ href: `${m.prefix}/services`, label: "All services" }, ...(m.nav || []), { href: `${m.prefix}/about`, label: "About us" }, { href: `${m.prefix}/contact`, label: "Contact us" }, { href: `${m.prefix}/privacy-policy`, label: "Privacy policy" }].map((n) => (
+              {[{ href: `${m.prefix}/services`, label: "All services" }, ...(m.nav || []), { href: `${m.prefix}/about`, label: "About us" }, { href: `${m.prefix}/team`, label: "Our team" }, { href: `${m.prefix}/contact`, label: "Contact us" }, { href: `${m.prefix}/privacy-policy`, label: "Privacy policy" }].map((n) => (
                 <li key={n.href}><Link className="hover:text-white" href={n.href}>{n.label}</Link></li>
               ))}
             </ul>

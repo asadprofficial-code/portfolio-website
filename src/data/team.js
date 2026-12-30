@@ -1,0 +1,155 @@
+// Team pages: /team (worldwide), /en-gb/team, /en-us/team and /en-ca/team (30 Dec 2026).
+// No Swedish team page: Asad asked for the English country versions only.
+// Only facts that are already on the site: names, roles, photos and what each person does
+// (About pages, Swedish Om oss and Kontakta oss). No years, credentials or client results.
+
+const LINKEDIN_ASAD = "https://www.linkedin.com/in/asad-amin-8544b2397/";
+
+// The same two people on every country version. key is used for the #anchor and the Person @id.
+const PEOPLE_EN = [
+  {
+    key: "asad-amin",
+    name: "Asad Amin",
+    role: "Founder, web design and content",
+    image: "/img/asad-amin.webp",
+    linkedin: LINKEDIN_ASAD,
+    text: "Builds websites and writes content made for Google and for customers. Your main contact from the first call to launch.",
+    doesTitle: "What Asad does for you",
+    does: [
+      "Builds new websites and online stores.",
+      "Writes page content made for Google and for customers.",
+      "Answers questions about price, agreements and working together.",
+      "Stays your main contact from the first call to launch.",
+    ],
+    knowsAbout: ["Web design", "Web development", "SEO content writing"],
+  },
+  {
+    key: "aqsa",
+    name: "Aqsa",
+    role: "Co-founder, SEO",
+    image: "/img/AQSA.webp",
+    text: "Leads SEO audits, technical SEO and site structure, so that websites are easy for Google to understand.",
+    doesTitle: "What Aqsa does for you",
+    does: [
+      "Leads SEO audits.",
+      "Handles technical SEO and site structure.",
+      "Runs ongoing SEO and local SEO.",
+    ],
+    knowsAbout: ["Search engine optimization (SEO)", "SEO audits", "Technical SEO", "Local SEO"],
+  },
+];
+
+const MARKETS = {
+  "/team": {
+    hreflang: "en",
+    ogLocale: "en_US",
+    home: "",
+    metaTitle: "Our Team: The People Behind Your SEO and Website",
+    metaDescription:
+      "Meet Asad Amin and Aqsa, the small SEO and web design team you work with directly: who does what, how we work and how to reach us.",
+    clients: "clients around the world",
+    seo: "/seo-services-for-small-business",
+    web: "/small-business-web-design",
+  },
+  "/en-gb/team": {
+    hreflang: "en-GB",
+    ogLocale: "en_GB",
+    home: "/en-gb",
+    metaTitle: "Our Team: SEO and Web Design for UK Businesses",
+    metaDescription:
+      "Meet Asad Amin and Aqsa, the small SEO and web design team UK businesses work with directly: who does what, how we work and how to reach us.",
+    clients: "clients across the UK and in Sweden",
+    seo: "/en-gb/seo-services-for-small-business",
+    web: "/en-gb/small-business-website-design",
+  },
+  "/en-us/team": {
+    hreflang: "en-US",
+    ogLocale: "en_US",
+    home: "/en-us",
+    metaTitle: "Our Team: SEO and Web Design for US Businesses",
+    metaDescription:
+      "Meet Asad Amin and Aqsa, the small SEO and web design team US businesses work with directly: who does what, how we work and how to reach us.",
+    clients: "clients across the United States and in Sweden",
+    seo: "/en-us/seo-services-for-small-business",
+    web: "/en-us/small-business-web-design-services",
+  },
+  "/en-ca/team": {
+    hreflang: "en-CA",
+    ogLocale: "en_CA",
+    home: "/en-ca",
+    metaTitle: "Our Team: SEO and Web Design for Canadian Businesses",
+    metaDescription:
+      "Meet Asad Amin and Aqsa, the small SEO and web design team Canadian businesses work with directly: who does what, how we work and how to reach us.",
+    clients: "clients across Canada and in Sweden",
+    seo: "/en-ca/seo-services-for-small-business",
+    web: "/en-ca/small-business-web-design",
+  },
+};
+
+function build(path) {
+  const m = MARKETS[path];
+  const h = m.home;
+  return {
+    path,
+    lang: "en",
+    hreflang: m.hreflang,
+    ogLocale: m.ogLocale,
+    metaTitle: m.metaTitle,
+    metaDescription: m.metaDescription,
+    heroImage: "/img/about-hero.webp",
+    h1: "Meet the Team Behind Your SEO and Website",
+    tagline: "A small team, and you talk directly with the people who do the work.",
+    intro: `Asad Amin builds your website and writes your content. Aqsa leads your SEO. We work remotely with ${m.clients}, and every meeting takes place by video call.`,
+    ctaLabel: "Contact the team",
+    teamTitle: "Who will you work with?",
+    people: PEOPLE_EN,
+    linkedinLabel: "LinkedIn",
+    sections: [
+      {
+        h2: "Who should you contact about what?",
+        body: [`One email reaches both of us. If you want to know who will handle your request:`],
+        bullets: [
+          `A new website, a redesign or an online store: Asad Amin. See [web design](${m.web}).`,
+          `An SEO audit, ongoing SEO or local SEO: Aqsa. See [SEO services](${m.seo}).`,
+          `Anything else, such as price, agreements or working together: Asad Amin. See our [pricing](${h}/pricing).`,
+        ],
+      },
+      {
+        h2: "How do we work with you?",
+        bullets: [
+          "Remotely, with meetings by video call.",
+          "A written quote in your currency before any work starts.",
+          "The same contact person from the first call to the monthly report.",
+          "Plans prioritized by impact, explained in plain English.",
+          "Replies within one business day.",
+        ],
+      },
+      {
+        h2: "Which platforms and languages do we work with?",
+        body: [
+          "We build and optimize websites on WordPress, Shopify, WooCommerce and Next.js.",
+          `We work in English and Swedish. See [our work](${h}/our-work) for projects we have worked on, or read more [about us](${h}/about).`,
+        ],
+      },
+    ],
+    faq: [
+      { q: "Who will I talk to?", a: "You talk directly with the people who do the work, not with a salesperson." },
+      { q: "Where are you based?", a: "We are an international team that works remotely. All meetings take place by video call." },
+      { q: "How quickly do you reply?", a: "Within one business day, usually with a suggested time for a short video call." },
+    ],
+    faqTitle: "Frequently asked questions",
+    contactTitle: "Talk to the team",
+    contactLead: "Email us about your website and what you want to achieve. We will reply within one business day.",
+    contactHref: `${h}/contact`,
+    contactLabel: "Contact us",
+    mailSubject: "Hello",
+    supportTitle: "Want to work with us?",
+  };
+}
+
+// UK English spelling for the /en-gb page.
+const gb = (p) => JSON.parse(JSON.stringify(p).replace(/optimiz/g, "optimis").replace(/prioritiz/g, "prioritis"));
+
+export const TEAM_PAGES = Object.keys(MARKETS).map((path) => (path === "/en-gb/team" ? gb(build(path)) : build(path)));
+
+export const getTeamPage = (path) => TEAM_PAGES.find((p) => p.path === path);

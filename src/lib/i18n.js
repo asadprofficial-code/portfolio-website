@@ -50,6 +50,7 @@ export const HREFLANG_GROUPS = [
   ["/seo-glossary", "/en-us/seo-glossary", "/en-gb/seo-glossary", "/en-ca/seo-glossary", "/sv-se/ordlista"],
   ["/our-work", "/en-us/our-work", "/en-gb/our-work", "/en-ca/our-work", "/sv-se/referenser"],
   ["/about", "/en-us/about", "/en-gb/about", "/en-ca/about", "/sv-se/om-oss"],
+  ["/team", "/en-us/team", "/en-gb/team", "/en-ca/team"],
   ["/contact", "/en-us/contact", "/en-gb/contact", "/en-ca/contact", "/sv-se/kontakta-oss"],
   ["/privacy-policy", "/en-us/privacy-policy", "/en-gb/privacy-policy", "/en-ca/privacy-policy", "/sv-se/integritetspolicy"],
   ["/guides/how-to-build-a-website-for-a-small-business", "/en-us/guides/how-to-build-a-website-for-a-small-business", "/en-gb/guides/how-to-create-a-business-website", "/en-ca/guides/how-to-build-a-website-for-a-small-business", "/sv-se/guide/bygga-hemsida-foretag"],

@@ -129,6 +129,7 @@ export default function EnServiceView({ p }) {
                   </div>
                 ))}
               </div>
+              {isAbout && <p className="mt-6"><Link href={`${home}/team`} className="font-semibold text-brand underline underline-offset-2">Meet the team: who does what and how to reach us →</Link></p>}
             </section>
           )}
           {!isService && p.steps?.length > 0 && (
