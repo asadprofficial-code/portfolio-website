@@ -103,7 +103,7 @@ const META = {
 };
 
 const DESC = {
-  asad: (m) => `Asad Amin, SEO, AEO and GEO specialist and founder of ASAD, helps ${MK[m].for} get found on Google and in AI search like ChatGPT. Plans from ${fromPrice} a month.`,
+  asad: (m) => `Asad Amin, SEO, AEO and GEO specialist and founder of ASAD, helps ${MK[m].for} get found on Google and in ChatGPT. Plans from ${fromPrice} a month.`,
   aqsa: (m) => `Aqsa, technical SEO, AEO and GEO specialist and co-founder of ASAD, leads SEO audits and technical SEO for ${MK[m].for}. Plans from ${fromPrice} a month.`,
 };
 
