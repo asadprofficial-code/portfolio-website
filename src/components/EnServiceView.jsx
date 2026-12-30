@@ -24,6 +24,7 @@ export function enMetadata(p) {
 
 // Engelsk tjänstesida: hero, punktlista, sektioner med frågor som rubriker, FAQ och kontakt.
 export function enSchema(p) {
+  const plans = (p.sections || []).flatMap((s) => s.plans || []);
   const main = p.schemaType
     ? { "@context": "https://schema.org", "@type": p.schemaType, name: p.h1, description: p.metaDescription, url: absoluteUrl(p.path), inLanguage: p.hreflang, about: { "@id": `${SITE.url}/#organization` } }
     : null;
@@ -38,6 +39,28 @@ export function enSchema(p) {
       inLanguage: p.hreflang,
       areaServed: p.country ? { "@type": "Country", name: p.country } : "Worldwide",
       provider: { "@id": `${SITE.url}/#organization` },
+    },
+    // Prisplaner (src/data/pricing.js) blir en OfferCatalog med pris per månad.
+    plans.length > 0 && {
+      "@context": "https://schema.org",
+      "@type": "OfferCatalog",
+      name: p.h1,
+      url: absoluteUrl(p.path),
+      itemListElement: plans.map((pl) => ({
+        "@type": "Offer",
+        name: `${pl.name} (${pl.size})`,
+        description: pl.fit,
+        url: absoluteUrl(p.path),
+        seller: { "@id": `${SITE.url}/#organization` },
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          priceCurrency: "USD",
+          minPrice: pl.min,
+          ...(pl.max > pl.min && !pl.price.includes("+") ? { maxPrice: pl.max } : {}),
+          unitText: "MONTH",
+        },
+        itemOffered: { "@type": "Service", name: "SEO", serviceType: "Search engine optimization", provider: { "@id": `${SITE.url}/#organization` } },
+      })),
     },
     p.faq?.length > 0 && {
       "@context": "https://schema.org",

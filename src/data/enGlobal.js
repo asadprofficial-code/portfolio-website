@@ -195,7 +195,7 @@ export const EN_GLOBAL = [
           "These pages answer the questions we hear most before a project starts:"
         ],
         "bullets": [
-          "[Pricing](/pricing): what changes the cost of SEO and a website, and how our written quotes work.",
+          "[Pricing](/pricing): monthly SEO plans by project size, with the SEO audit included.",
           "[SEO checklist](/guides/seo-checklist): the checks we run on every small business site.",
           "[Guide on how to build a website for a small business](/guides/how-to-build-a-website-for-a-small-business): the steps from first plan to launch.",
           "[SEO glossary](/seo-glossary): the terms in SEO reports, in plain English.",
@@ -1172,139 +1172,6 @@ export const EN_GLOBAL = [
     "contactTitle": "Book a free SaaS SEO call",
     "contactLead": "Email us your website and the competitors you want to beat. We will reply within one business day with the biggest opportunities we see and a time for a short call. It is free and there is no obligation.",
     "mailSubject": "Free SaaS SEO call"
-  },
-  {
-    "hreflang": "en",
-    "ogLocale": "en_US",
-    "country": null,
-    "path": "/pricing",
-    "schemaType": "WebPage",
-    "metaTitle": "SEO and Website Pricing: How Our Quotes Work Worldwide",
-    "metaDescription": "What SEO and a small business website cost: our pricing models, what changes the price and how written quotes in your currency work.",
-    "h1": "SEO and Website Pricing for Clients in Any Country",
-    "tagline": "How we price SEO and websites, and what makes a project cost more or less.",
-    "intro": "SEO cost and website pricing depend on how much work your business really needs. We do not publish a fixed price list, because a five-page site for a local contractor and a fifty-page site for a multi-location clinic are very different projects. Every client gets a free review and a written quote in your currency before any work starts. Here is how we price and what changes the cost.",
-    "heroImage": "/img/services-hero.webp",
-    "ctaLabel": "Get a free quote",
-    "sections": [
-      {
-        "h2": "How is SEO usually priced?",
-        "table": {
-          "head": [
-            "Pricing model",
-            "How it works",
-            "Best for"
-          ],
-          "rows": [
-            [
-              "Monthly retainer",
-              "A fixed monthly fee for an agreed scope",
-              "Ongoing SEO, where results build over months"
-            ],
-            [
-              "Project",
-              "A fixed price for a defined job",
-              "An SEO audit, a site migration or page rewrites"
-            ],
-            [
-              "Hourly",
-              "Billed by the hour",
-              "Consulting calls and small fixes"
-            ]
-          ]
-        },
-        "after": [
-          "Many small businesses start with an [SEO audit](/seo-audit-services) and move to a monthly plan once priorities are clear."
-        ]
-      },
-      {
-        "h2": "What affects the cost of SEO?",
-        "bullets": [
-          "How competitive your keywords and your local market are.",
-          "How many pages need to be written or rewritten.",
-          "The technical condition and platform of your website.",
-          "Whether you need SEO for one city or several locations.",
-          "How much reporting and communication you want."
-        ]
-      },
-      {
-        "h2": "How much does a website cost?",
-        "body": [
-          "A small business website's price depends mainly on the number of pages, the platform and how much content we write. A simple service site is a smaller job than an online store with products, payments and shipping options.",
-          "Our website quotes are fixed: we agree pages and features in writing, and the price only changes if you ask for something extra."
-        ]
-      },
-      {
-        "h2": "What costs come on top of the build?",
-        "table": {
-          "head": [
-            "Cost",
-            "Who pays",
-            "Notes"
-          ],
-          "rows": [
-            [
-              "Domain name",
-              "You, yearly",
-              "Registered in your name so you always own it"
-            ],
-            [
-              "Hosting",
-              "You, monthly or yearly",
-              "Included with Shopify; chosen with you for WordPress"
-            ],
-            [
-              "Premium plugins or apps",
-              "You, if needed",
-              "We only suggest paid add-ons when they are worth it"
-            ],
-            [
-              "Ongoing changes",
-              "Optional",
-              "Ask us when needed, or edit the site yourself"
-            ]
-          ]
-        }
-      },
-      {
-        "h2": "How do our quotes work?",
-        "ordered": true,
-        "body": [
-          "Every project starts the same way:"
-        ],
-        "bullets": [
-          "Email us your website or describe what you want built.",
-          "We review it for free and reply within one business day.",
-          "You get a written quote in your currency with tasks, timeline and price.",
-          "Work starts only after you approve it."
-        ]
-      }
-    ],
-    "faq": [
-      {
-        "q": "Why are there no fixed prices on this page?",
-        "a": "Because the right amount of work varies a lot. A written quote after a free review is fairer than a package that does not fit."
-      },
-      {
-        "q": "Are sales taxes included in your quotes?",
-        "a": "Each quote states clearly how taxes apply to your project."
-      },
-      {
-        "q": "Do I need a long contract for SEO?",
-        "a": "No. Monthly plans can be canceled at the end of any month."
-      },
-      {
-        "q": "Do I own my website and domain?",
-        "a": "Yes. The domain is in your name and the site is yours once paid for."
-      },
-      {
-        "q": "Can I start small?",
-        "a": "Yes. A one-off audit or a single service page is a good first step."
-      }
-    ],
-    "contactTitle": "Get a free quote",
-    "contactLead": "Email us your website or describe the site you need. We will reply within one business day with questions or a first estimate in your currency.",
-    "mailSubject": "Quote request"
   },
   {
     "hreflang": "en",

@@ -1,4 +1,4 @@
-// Samma sektionsformat som Techknights tjänstesidor: body, bullets (ordered), table, after.
+// Samma sektionsformat som Techknights tjänstesidor: body, bullets (ordered), plans (priskort), table, after.
 // Interna länkar i texten skrivs som [länktext](/sökväg) och blir en Next.js-länk.
 import Link from "next/link";
 
@@ -32,6 +32,25 @@ export default function RichSection({ sec }) {
             </li>
           ))}
         </List>
+      )}
+      {sec.plans?.length > 0 && (
+        <div className="mt-6 grid gap-5 sm:grid-cols-2">
+          {sec.plans.map((pl) => (
+            <div key={pl.name} className="flex flex-col rounded-3xl border border-line bg-white p-6 shadow-sm">
+              <h3 className="text-lg font-extrabold">{pl.name}</h3>
+              <p className="text-sm font-semibold text-brand">{pl.size}</p>
+              <p className="mt-4 text-3xl font-extrabold text-ink">{pl.price}</p>
+              <p className="text-sm text-ink-muted">per month</p>
+              <p className="mt-3 leading-relaxed text-ink-muted">{pl.fit}</p>
+              <ul className="mt-4 flex-1 space-y-2">
+                {pl.includes.map((it) => (
+                  <li key={it} className="flex gap-2 text-[15px] text-ink"><span className="font-bold text-brand">✓</span>{it}</li>
+                ))}
+              </ul>
+              {sec.planCta && <a href={sec.planCta.href} className="btn-primary mt-6 inline-block text-center">{sec.planCta.label}</a>}
+            </div>
+          ))}
+        </div>
       )}
       {sec.table && (
         <div className="mt-5 overflow-x-auto rounded-2xl border border-line">

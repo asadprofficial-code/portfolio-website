@@ -4,6 +4,7 @@ import { EN_FULL_CA } from "@/data/enFullCa";
 import { EN_GLOBAL } from "@/data/enGlobal";
 import { EN_ARTICLES } from "@/data/enArticles";
 import { isLive } from "@/lib/publish";
+import { PRICING_PAGES } from "@/data/pricing";
 // English money pages, one folder per country (/en-gb, /en-us, /en-ca), rendered by EnServiceView.
 // Each page targets one keyword from seo/portfolio/04-services-keyword-map-2026-12-24.md and is written
 // for its own market: UK English for /en-gb/, US English for /en-us/, Canadian English for /en-ca/.
@@ -1959,7 +1960,7 @@ export const EN_PAGES = [
           "See our [small business website design](/en-gb/small-business-website-design) page for platforms, the process and what a new site includes."
         ]
       },
-      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-gb/pricing): what changes the cost of SEO and a website, and how our written quotes work.", "[SEO checklist](/en-gb/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to create a business website](/en-gb/guides/how-to-create-a-business-website): the steps from first plan to launch.", "[SEO glossary](/en-gb/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-gb/our-work) and [about us](/en-gb/about): real projects and the team behind them."]},
+      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-gb/pricing): monthly SEO plans by project size, with the SEO audit included.", "[SEO checklist](/en-gb/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to create a business website](/en-gb/guides/how-to-create-a-business-website): the steps from first plan to launch.", "[SEO glossary](/en-gb/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-gb/our-work) and [about us](/en-gb/about): real projects and the team behind them."]},
       {
         "h2": "Where should you start?",
         "body": [
@@ -2093,7 +2094,7 @@ export const EN_PAGES = [
           "See our [small business web design services](/en-us/small-business-web-design-services) page for platforms, the process and what a new site includes."
         ]
       },
-      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-us/pricing): what changes the cost of SEO and a website, and how our written quotes work.", "[SEO checklist](/en-us/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to build a website for a small business](/en-us/guides/how-to-build-a-website-for-a-small-business): the steps from first plan to launch.", "[SEO glossary](/en-us/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-us/our-work) and [about us](/en-us/about): real projects and the team behind them."]},
+      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-us/pricing): monthly SEO plans by project size, with the SEO audit included.", "[SEO checklist](/en-us/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to build a website for a small business](/en-us/guides/how-to-build-a-website-for-a-small-business): the steps from first plan to launch.", "[SEO glossary](/en-us/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-us/our-work) and [about us](/en-us/about): real projects and the team behind them."]},
       {
         "h2": "Where should you start?",
         "body": [
@@ -2228,7 +2229,7 @@ export const EN_PAGES = [
           "See our [small business web design](/en-ca/small-business-web-design) page for platforms, the process and what a new site includes."
         ]
       },
-      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-ca/pricing): what changes the cost of SEO and a website, and how our written quotes work.", "[SEO checklist](/en-ca/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to build a website for a small business](/en-ca/guides/how-to-build-a-website-for-a-small-business): the steps from first plan to launch.", "[SEO glossary](/en-ca/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-ca/our-work) and [about us](/en-ca/about): real projects and the team behind them."]},
+      {"h2": "Where can you read more before you decide?", "body": ["These pages answer the questions we hear most before a project starts:"], "bullets": ["[Pricing](/en-ca/pricing): monthly SEO plans by project size, with the SEO audit included.", "[SEO checklist](/en-ca/guides/seo-checklist): the checks we run on every small business site.", "[Guide on how to build a website for a small business](/en-ca/guides/how-to-build-a-website-for-a-small-business): the steps from first plan to launch.", "[SEO glossary](/en-ca/seo-glossary): the terms in SEO reports, in plain English.", "[Our work](/en-ca/our-work) and [about us](/en-ca/about): real projects and the team behind them."]},
       {
         "h2": "Where should you start?",
         "body": [
@@ -2727,6 +2728,8 @@ EN_PAGES.push(...EN_FULL_GB, ...EN_FULL_US, ...EN_FULL_CA);
 
 // Worldwide pages in the root (29 Dec 2026).
 EN_PAGES.push(...EN_GLOBAL);
+// Pricing pages (root, UK, US, Canada) with own prices by project size: src/data/pricing.js
+EN_PAGES.push(...PRICING_PAGES);
 
 // Articles per country (29 Dec 2026).
 EN_PAGES.push(...EN_ARTICLES.filter(isLive));
