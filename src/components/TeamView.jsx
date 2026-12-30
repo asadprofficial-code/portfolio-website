@@ -62,31 +62,38 @@ export default function TeamView({ p }) {
 
       <section id="team" className="scroll-mt-20 bg-white py-20">
         <div className="container-site">
-          <h2 className="h2 text-center">{p.teamTitle}</h2>
-          <div className="mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-2">
+          <h2 className="text-center text-[40px] font-extrabold uppercase italic leading-none tracking-[-0.03em] text-[#081C2D] sm:text-[60px]">{p.teamTitle}</h2>
+          {p.teamLead && <p className="mx-auto mt-4 max-w-2xl text-center text-lg italic text-ink-muted">{p.teamLead}</p>}
+          <div className="mx-auto mt-14 grid max-w-4xl gap-x-8 gap-y-14 md:grid-cols-2">
             {p.people.map((t) => (
-              <article key={t.key} id={t.key} className="scroll-mt-24 rounded-3xl border border-line bg-[#F5F7FA] p-6 sm:p-8">
-                <div className="flex items-center gap-5">
-                  <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-full">
-                    <Img src={t.image} alt={t.name} fill sizes="112px" className="object-cover" />
-                  </div>
-                  <div>
-                    <h3 className="text-2xl font-extrabold">{t.name}</h3>
-                    <p className="mt-1 text-sm font-semibold text-brand">{t.role}</p>
-                    {t.linkedin && (
-                      <a href={t.linkedin} rel="noopener noreferrer" target="_blank" className="mt-2 inline-block text-sm font-bold text-brand underline underline-offset-2">
-                        {p.linkedinLabel}
-                      </a>
-                    )}
+              <article key={t.key} id={t.key} className="scroll-mt-24">
+                {/* Snedställt fotokort med grön accent och namnlist, i sajtens navy och gröna färger */}
+                <div className="relative px-2 pt-3">
+                  <div className="absolute left-[16%] top-0 h-24 w-2/5 -skew-x-[20deg] border-l-[6px] border-t-[6px] border-brand" aria-hidden />
+                  <div className="relative aspect-[4/5] overflow-hidden bg-[#081C2D] [clip-path:polygon(20%_0,100%_0,80%_100%,0_100%)]">
+                    <Img src={t.image} alt={`${t.name}, ${t.role}`} fill sizes="(min-width: 768px) 420px, 90vw" className="object-cover" />
                   </div>
                 </div>
-                <p className="mt-5 leading-relaxed text-ink-muted">{t.text}</p>
-                <p className="mt-6 text-sm font-bold uppercase tracking-[0.12em] text-ink">{t.doesTitle}</p>
-                <ul className="mt-3 space-y-2">
-                  {t.does.map((d) => (
-                    <li key={d} className="flex gap-3 text-ink-muted"><span className="font-bold text-brand">✓</span>{d}</li>
-                  ))}
-                </ul>
+                <div className="relative z-10 -mt-8 w-[80%] -skew-x-[20deg] border-l-[10px] border-brand bg-[#081C2D] px-6 py-3 shadow-lg">
+                  <div className="skew-x-[20deg]">
+                    <h3 className="text-xl font-extrabold uppercase text-white">{t.name}</h3>
+                    <p className="text-sm font-semibold italic text-[#7FD8B6]">{t.role}</p>
+                  </div>
+                </div>
+                <div className="mt-6 px-1">
+                  <p className="leading-relaxed text-ink-muted">{t.text}</p>
+                  <p className="mt-5 text-sm font-bold text-ink">{t.doesTitle}</p>
+                  <ul className="mt-2 space-y-2">
+                    {t.does.map((d) => (
+                      <li key={d} className="flex gap-3 text-ink-muted"><span className="font-bold text-brand">✓</span>{d}</li>
+                    ))}
+                  </ul>
+                  {t.linkedin && (
+                    <a href={t.linkedin} rel="noopener noreferrer" target="_blank" className="mt-4 inline-block text-sm font-bold text-brand underline underline-offset-2">
+                      {t.name} on {p.linkedinLabel}
+                    </a>
+                  )}
+                </div>
               </article>
             ))}
           </div>

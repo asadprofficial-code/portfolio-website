@@ -99,9 +99,10 @@ function build(path) {
     heroImage: "/img/about-hero.webp",
     h1: "Meet the Team Behind Your SEO and Website",
     tagline: "A small team, and you talk directly with the people who do the work.",
-    intro: `Asad Amin builds your website and writes your content. Aqsa leads your SEO. We work remotely with ${m.clients}, and every meeting takes place by video call.`,
+    intro: `We are a small SEO and web design team. We work remotely with ${m.clients}, and every meeting takes place by video call.`,
     ctaLabel: "Contact the team",
-    teamTitle: "Who will you work with?",
+    teamTitle: "Our team",
+    teamLead: "You talk directly with the people who do the work: Asad builds your website and writes your content, and Aqsa leads your SEO.",
     people: PEOPLE_EN,
     linkedinLabel: "LinkedIn",
     sections: [
