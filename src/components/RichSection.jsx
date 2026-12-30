@@ -40,14 +40,16 @@ export default function RichSection({ sec }) {
               <h3 className="text-lg font-extrabold">{pl.name}</h3>
               <p className="text-sm font-semibold text-brand">{pl.size}</p>
               <p className="mt-4 text-3xl font-extrabold text-ink">{pl.price}</p>
-              <p className="text-sm text-ink-muted">per month</p>
+              <p className="text-sm text-ink-muted">{sec.perLabel || "per month"}</p>
               <p className="mt-3 leading-relaxed text-ink-muted">{pl.fit}</p>
               <ul className="mt-4 flex-1 space-y-2">
                 {pl.includes.map((it) => (
                   <li key={it} className="flex gap-2 text-[15px] text-ink"><span className="font-bold text-brand">✓</span>{it}</li>
                 ))}
               </ul>
-              {sec.planCta && <a href={sec.planCta.href} className="btn-primary mt-6 inline-block text-center">{sec.planCta.label}</a>}
+              {sec.planCta && (sec.planCta.href.startsWith("/")
+                ? <Link href={sec.planCta.href} className="btn-primary mt-6 inline-block text-center">{sec.planCta.label}</Link>
+                : <a href={sec.planCta.href} className="btn-primary mt-6 inline-block text-center">{sec.planCta.label}</a>)}
             </div>
           ))}
         </div>

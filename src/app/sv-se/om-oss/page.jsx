@@ -126,7 +126,7 @@ export default function OmOssPage() {
         muted
       />
 
-      <section className="bg-white py-24">
+      <section id="team" className="scroll-mt-20 bg-white py-24">
         <div className="container-site">
           <SectionHead eyebrow="Teamet" title="Vilka står bakom arbetet?" center />
           <div className="mx-auto mt-10 grid max-w-4xl gap-6 md:grid-cols-2">

@@ -100,7 +100,7 @@ export default function EnServiceView({ p }) {
           )}
           {p.sections.map((sec) => <RichSection key={sec.h2} sec={sec} />)}
           {p.team?.length > 0 && (
-            <section className="mt-14">
+            <section id="team" className="mt-14 scroll-mt-24">
               <h2 className="h2">{p.teamTitle}</h2>
               <div className="mt-6 grid gap-6 sm:grid-cols-2">
                 {p.team.map((t) => (

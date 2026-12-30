@@ -193,6 +193,12 @@ function build(path) {
         ],
       },
       {
+        h2: "Who will do the work?",
+        body: [
+          `You work directly with the people who do the work: Asad Amin, our founder, who builds websites and writes content, and Aqsa, our co-founder, who leads SEO audits and technical SEO. [Meet the team](${h}/about#team).`,
+        ],
+      },
+      {
         h2: "How do I get started?",
         ordered: true,
         bullets: [

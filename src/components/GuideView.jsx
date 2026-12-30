@@ -45,6 +45,24 @@ export default function GuideView({ g, path, crumbs }) {
       mainEntity: g.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
     });
   }
+  const plans = g.sections.flatMap((s) => s.plans || []);
+  if (plans.length) {
+    schema.push({
+      "@context": "https://schema.org",
+      "@type": "OfferCatalog",
+      name: g.h1,
+      url: absoluteUrl(path),
+      itemListElement: plans.map((pl) => ({
+        "@type": "Offer",
+        name: `${pl.name} (${pl.size})`,
+        description: pl.fit,
+        url: absoluteUrl(path),
+        seller: { "@id": `${SITE.url}/#organization` },
+        priceSpecification: { "@type": "UnitPriceSpecification", priceCurrency: "USD", minPrice: pl.min, ...(pl.price.includes("+") ? {} : { maxPrice: pl.max }), unitText: "MONTH" },
+        itemOffered: { "@type": "Service", name: "SEO", serviceType: "Sökmotoroptimering", provider: { "@id": `${SITE.url}/#organization` } },
+      })),
+    });
+  }
   if (g.terms) {
     schema.push({
       "@context": "https://schema.org",
