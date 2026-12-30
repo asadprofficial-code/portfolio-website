@@ -5,6 +5,7 @@ import { EN_GLOBAL } from "@/data/enGlobal";
 import { EN_ARTICLES } from "@/data/enArticles";
 import { isLive } from "@/lib/publish";
 import { PRICING_PAGES } from "@/data/pricing";
+import { AI_PAGES } from "@/data/aiSearch";
 // English money pages, one folder per country (/en-gb, /en-us, /en-ca), rendered by EnServiceView.
 // Each page targets one keyword from seo/portfolio/04-services-keyword-map-2026-12-24.md and is written
 // for its own market: UK English for /en-gb/, US English for /en-us/, Canadian English for /en-ca/.
@@ -2730,6 +2731,8 @@ EN_PAGES.push(...EN_FULL_GB, ...EN_FULL_US, ...EN_FULL_CA);
 EN_PAGES.push(...EN_GLOBAL);
 // Pricing pages (root, UK, US, Canada) with own prices by project size: src/data/pricing.js
 EN_PAGES.push(...PRICING_PAGES);
+// AI search service pages: AI SEO hub, AEO and GEO (DRAFT 30 Dec 2026, publish one at a time): src/data/aiSearch.js
+EN_PAGES.push(...AI_PAGES);
 
 // Articles per country (29 Dec 2026).
 EN_PAGES.push(...EN_ARTICLES.filter(isLive));

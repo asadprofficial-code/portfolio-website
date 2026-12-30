@@ -1,6 +1,7 @@
 import { absoluteUrl } from "@/lib/site";
 import { ARTICLE_MENU } from "@/data/articleMenu";
 import { isLive } from "@/lib/publish";
+import { AI_HREFLANG_GROUPS } from "@/data/aiSearch";
 
 // Språk och marknader. Roten är en engelsk sajt för hela världen; Sverige, UK, USA och Kanada har egna mappar.
 // Lägg till en marknad här så får sidorna rätt lang, hreflang och plats i landsväljaren.
@@ -58,6 +59,8 @@ export const HREFLANG_GROUPS = [
   ["/saas-seo-consultant", "/en-us/saas-seo-consultant", "/en-gb/saas-seo-agency", "/en-ca/saas-seo-consultant"],
   ["/technical-seo-services", "/en-us/technical-seo-services", "/en-gb/technical-seo-services", "/en-ca/technical-seo-agency"],
   ["/local-seo-services", "/en-gb/local-seo-services", "/en-ca/local-seo-company"],
+  // AI SEO hub, AEO and GEO pages (src/data/aiSearch.js), with the Swedish versions.
+  ...AI_HREFLANG_GROUPS,
 ];
 
 // hreflang för en sida (svensk eller engelsk): sig själv, plus sidorna med samma syfte på andra marknader.

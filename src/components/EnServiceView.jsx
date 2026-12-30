@@ -73,7 +73,8 @@ export function enSchema(p) {
 
 export default function EnServiceView({ p }) {
   // Om oss, Kontakt och liknande använder samma vy men annan schematyp och valfria delar.
-  const schema = enSchema(p);
+  // A page can bring its own schema (AI search pages: WebPage, Service with offers, FAQPage, BreadcrumbList joined by @id).
+  const schema = p.buildSchema ? p.buildSchema(p, { absoluteUrl, SITE }) : enSchema(p);
   // Samma mönster som de svenska sidorna: tjänstesidor får hela uppsättningen sektioner,
   // guider, priser och ordlista får kort hero och CTA-band, som den svenska GuideView.
   const isService = !p.schemaType;

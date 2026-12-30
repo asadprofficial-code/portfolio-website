@@ -1,3 +1,4 @@
+import { AI_SV_SERVICES } from "@/data/aiSearchSv";
 // Tjänstesidor – samma uppbyggnad som Techknights SEO- och webbsidor (H2-sektioner, listor, tabeller, FAQ),
 // men egen text, egen målgrupp (småföretag i hela Sverige) och inga Stockholmssökord.
 // Sektionsfält: h2, body (sträng eller lista), bullets, ordered, table {head, rows}, after.
@@ -717,6 +718,9 @@ export const SERVICES = [
     ],
   },
 ];
+
+// AI SEO, AEO och GEO (UTKAST 30 dec 2026): src/data/aiSearchSv.js
+SERVICES.push(...AI_SV_SERVICES);
 
 export function getService(slug) {
   return SERVICES.find((s) => s.slug === slug);
