@@ -50,6 +50,7 @@ const MARKETS = {
     metaDescription:
       "Meet Asad Amin and Aqsa, the owners of our SEO, AEO and GEO agency: who does what for your Google and AI search visibility, and how to reach us.",
     clients: "clients around the world",
+    date: "December 30, 2026",
     seo: "/seo-services-for-small-business",
     web: "/small-business-web-design",
   },
@@ -61,6 +62,7 @@ const MARKETS = {
     metaDescription:
       "Meet Asad Amin and Aqsa, the owners of the SEO, AEO and GEO agency UK businesses work with: who does what and how to reach us.",
     clients: "clients across the UK and in Sweden",
+    date: "30 December 2026",
     seo: "/en-gb/seo-services-for-small-business",
     web: "/en-gb/small-business-website-design",
   },
@@ -72,6 +74,7 @@ const MARKETS = {
     metaDescription:
       "Meet Asad Amin and Aqsa, the owners of the SEO, AEO and GEO agency US businesses work with: who does what and how to reach us.",
     clients: "clients across the United States and in Sweden",
+    date: "December 30, 2026",
     seo: "/en-us/seo-services-for-small-business",
     web: "/en-us/small-business-web-design-services",
   },
@@ -83,6 +86,7 @@ const MARKETS = {
     metaDescription:
       "Meet Asad Amin and Aqsa, the owners of the SEO, AEO and GEO agency Canadian businesses work with: who does what and how to reach us.",
     clients: "clients across Canada and in Sweden",
+    date: "December 30, 2026",
     seo: "/en-ca/seo-services-for-small-business",
     web: "/en-ca/small-business-web-design",
   },
@@ -110,6 +114,16 @@ function build(path) {
     emptyName: "Team member",
     emptyRole: "Details coming soon",
     people: PEOPLE_EN,
+    facts: [
+      ["Owners", "Asad Amin (founder) and Aqsa (co-founder)"],
+      ["Services", "SEO, AEO, GEO and web design"],
+      ["Platforms", "WordPress, Shopify, WooCommerce and Next.js"],
+      ["Languages", "English and Swedish"],
+      ["How we work", "Remotely, with meetings by video call"],
+      ["Reply time", "Within one business day"],
+    ],
+    updated: m.date,
+    dateModified: "2026-12-30",
     linkedinLabel: "LinkedIn",
     sections: [
       {

@@ -5,6 +5,7 @@ import RichSection from "@/components/RichSection";
 import FaqList from "@/components/FaqList";
 import SupportBand from "@/components/sections/SupportBand";
 import Img from "@/components/Img";
+import KeyFacts from "@/components/KeyFacts";
 
 // Teamsida (src/data/team.js): en kort hero, ett kort per person, sektioner, FAQ och kontakt.
 export function teamMetadata(p) {
@@ -41,6 +42,7 @@ export function teamSchema(p) {
       url: absoluteUrl(p.path),
       inLanguage: p.hreflang,
       about: { "@id": `${SITE.url}/#organization` },
+      ...(p.dateModified ? { dateModified: p.dateModified } : {}),
       mainEntity: { "@type": "ItemList", itemListElement: people.map((x, i) => ({ "@type": "ListItem", position: i + 1, item: { "@id": x["@id"] } })) },
     },
     // Ägarna som grundare av organisationen (samma @id som i layoutens Organization).
@@ -121,6 +123,7 @@ export default function TeamView({ p }) {
 
       <section className="bg-white pb-16">
         <div className="container-site mx-auto max-w-3xl">
+          <KeyFacts label="Key facts" facts={p.facts} updatedLabel="Last updated" updated={p.updated} dateTime={p.dateModified} />
           {p.sections.map((sec) => <RichSection key={sec.h2} sec={sec} />)}
           <FaqList items={p.faq} title={p.faqTitle} />
         </div>

@@ -21,8 +21,18 @@ export const PRISER = {
   tagline: "Månadspaket från $150, efter hur stor er sajt är. SEO-analysen och AI-sök (AEO och GEO) ingår alltid.",
   published: "2026-12-23",
   updated: "2026-12-30",
+  updatedLabel: "30 december 2026",
   heroImage: "/img/services-hero.webp",
   ctaTitle: "Vill ni ha en offert?",
+  facts: [
+    ["Pris per månad", "$150 till $1 200+ (USD), efter sajtens storlek"],
+    ["SEO-analys", "Ingår första månaden, utan extra avgift"],
+    ["AI-sök (AEO och GEO)", "Ingår i alla paket"],
+    ["Engångsjobb", "Fast pris per jobb"],
+    ["Betalning", "Månadsvis i förskott; engångsjobb 50 % före och 50 % vid leverans"],
+    ["Offert", "Skriftlig, innan arbetet börjar"],
+    ["Svarstid", "Inom en arbetsdag"],
+  ],
   answer:
     "Löpande SEO hos oss kostar från $150 till $1 200+ i månaden, beroende på hur stor sajten är. Varje paket omfattar SEO för Google och optimering för AI-sök (AEO och GEO) i verktyg som Googles AI-översikter och ChatGPT. Paketet börjar med en fullständig SEO-analys första månaden, utan extra kostnad, och fortsätter med rättningar, innehåll och en månadsrapport. Engångsjobb, som en ny sida eller en ny hemsida, får ett fast pris per projekt.",
   sections: [

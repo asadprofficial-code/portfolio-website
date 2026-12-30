@@ -79,6 +79,7 @@ const MARKETS = {
       "SEO pricing by project size: monthly plans from $150 to $1,200+, with the SEO audit, AI search (AEO and GEO), content and reports included.",
     h1: "SEO Pricing by Project Size",
     currency: "your currency",
+    date: "December 30, 2026",
   },
   "/en-gb/pricing": {
     hreflang: "en-GB",
@@ -90,6 +91,7 @@ const MARKETS = {
       "SEO pricing for UK businesses: monthly plans from $150 to $1,200+ by site size, with the SEO audit, AI search (AEO and GEO) and reports included.",
     h1: "SEO Pricing for UK Businesses",
     currency: "GBP",
+    date: "30 December 2026",
   },
   "/en-us/pricing": {
     hreflang: "en-US",
@@ -101,6 +103,7 @@ const MARKETS = {
       "SEO pricing for US businesses: monthly plans from $150 to $1,200+ by site size, with the SEO audit, AI search (AEO and GEO) and reports included.",
     h1: "SEO Pricing for US Businesses",
     currency: "USD",
+    date: "December 30, 2026",
   },
   "/en-ca/pricing": {
     hreflang: "en-CA",
@@ -112,6 +115,7 @@ const MARKETS = {
       "SEO pricing for Canadian businesses: monthly plans from $150 to $1,200+ by site size, with the SEO audit, AI search (AEO and GEO) and reports included.",
     h1: "SEO Pricing for Canadian Businesses",
     currency: "CAD",
+    date: "December 30, 2026",
   },
 };
 
@@ -139,9 +143,21 @@ function build(path) {
     h1: m.h1,
     tagline: "Monthly SEO plans from $150, priced by the size of your website. The SEO audit and AI search (AEO and GEO) are always included.",
     intro:
-      `Our monthly SEO plans cost $150 to $1,200+, depending on how many pages your website has. Each plan covers SEO for Google and AI search optimization (AEO and GEO) for tools like Google AI Overviews and ChatGPT. A ten-page website for a local business needs far less work than a store or directory with hundreds of pages, so the fee follows the number of pages and how much needs fixing. Every plan starts with a full SEO audit in the first month, followed by the fixes it finds and a monthly report. Prices on this page are in US dollars, and you get a written quote in ${m.currency} before any work starts.`,
+      `We price SEO by the size of your project. A ten-page website for a local business needs far less work than a store or directory with hundreds of pages, so the monthly fee follows the number of pages and how much needs fixing. Every plan starts with a full SEO audit in the first month, followed by the fixes it finds and a monthly report. Prices on this page are in US dollars, and you get a written quote in ${m.currency} before any work starts.`,
     heroImage: "/img/services-hero.webp",
     ctaLabel: "Get your SEO quote",
+    answer: "SEO with us costs $150 to $1,200+ per month, based on how many pages your website has. Every plan includes a full SEO audit in the first month and AI search optimization (AEO and GEO), so your business can show up on Google and in tools like Google AI Overviews and ChatGPT.",
+    facts: [
+      ["Monthly price", "$150 to $1,200+ (USD), by website size"],
+      ["SEO audit", "Included in the first month, no extra fee"],
+      ["AI search (AEO and GEO)", "Included in every plan"],
+      ["One-off work", "Fixed price per job"],
+      ["Payment", "Monthly in advance; one-off work 50% before and 50% on delivery"],
+      ["Quote", `Written, in ${m.currency}, before any work starts`],
+      ["Reply time", "Within one business day"],
+    ],
+    updated: m.date,
+    dateModified: "2026-12-30",
     sections: [
       {
         h2: "How much does SEO cost per month?",

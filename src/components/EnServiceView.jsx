@@ -10,6 +10,7 @@ import Steps from "@/components/sections/Steps";
 import ProjectsDark from "@/components/sections/ProjectsDark";
 import SupportBand from "@/components/sections/SupportBand";
 import CtaBand from "@/components/CtaBand";
+import KeyFacts from "@/components/KeyFacts";
 import { getEnPage } from "@/data/en";
 import { marketFromPath } from "@/lib/i18n";
 
@@ -26,7 +27,7 @@ export function enMetadata(p) {
 export function enSchema(p) {
   const plans = (p.sections || []).flatMap((s) => s.plans || []);
   const main = p.schemaType
-    ? { "@context": "https://schema.org", "@type": p.schemaType, name: p.h1, description: p.metaDescription, url: absoluteUrl(p.path), inLanguage: p.hreflang, about: { "@id": `${SITE.url}/#organization` } }
+    ? { "@context": "https://schema.org", "@type": p.schemaType, name: p.h1, description: p.metaDescription, url: absoluteUrl(p.path), inLanguage: p.hreflang, about: { "@id": `${SITE.url}/#organization` }, ...(p.dateModified ? { dateModified: p.dateModified } : {}) }
     : null;
   return [
     main || {
@@ -108,6 +109,7 @@ export default function EnServiceView({ p }) {
               </div>
             </div>
           )}
+          <KeyFacts label="In short" answer={p.answer} facts={p.facts} updatedLabel="Last updated" updated={p.updated} dateTime={p.dateModified} />
           {p.bullets?.length > 0 && (
             <ul className="space-y-3 rounded-3xl bg-[#F5F7FA] p-6 sm:p-8">
               {p.bullets.map((b) => (
