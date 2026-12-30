@@ -42,7 +42,8 @@ const gb = (v) => (typeof v === "string" ? gbText(v) : Array.isArray(v) ? v.map(
 const L = (m) => {
   const p = MK[m].prefix;
   return {
-    pricing: `${p}/pricing`, team: `${p}/about#team`, // switch to `${p}/team` once the team pages are live contact: `${p}/contact`, seo: `${p}/seo-services-for-small-business`,
+    // team: switch to `${p}/team` once the team pages are live.
+    pricing: `${p}/pricing`, team: `${p}/about#team`, contact: `${p}/contact`, seo: `${p}/seo-services-for-small-business`,
     audit: `${p}/seo-audit-services`, technical: m === "ca" ? "/en-ca/technical-seo-agency" : `${p}/technical-seo-services`,
     hub: AI_PATHS.hub[m], aeo: AI_PATHS.aeo[m], geo: AI_PATHS.geo[m],
   };
