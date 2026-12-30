@@ -42,7 +42,7 @@ const gb = (v) => (typeof v === "string" ? gbText(v) : Array.isArray(v) ? v.map(
 const L = (m) => {
   const p = MK[m].prefix;
   return {
-    pricing: `${p}/pricing`, team: `${p}/team`, contact: `${p}/contact`, seo: `${p}/seo-services-for-small-business`,
+    pricing: `${p}/pricing`, team: `${p}/about#team`, // switch to `${p}/team` once the team pages are live contact: `${p}/contact`, seo: `${p}/seo-services-for-small-business`,
     audit: `${p}/seo-audit-services`, technical: m === "ca" ? "/en-ca/technical-seo-agency" : `${p}/technical-seo-services`,
     hub: AI_PATHS.hub[m], aeo: AI_PATHS.aeo[m], geo: AI_PATHS.geo[m],
   };
@@ -237,8 +237,8 @@ const STEPS = [
 // ---------- 2. AEO services ----------
 const AEO_META = {
   root: { metaTitle: "Answer Engine Optimization Services (AEO) With Prices", metaDescription: `Answer engine optimization services: make your pages the answer in AI Overviews, featured snippets and AI chat. Audit included, plans from ${fromPrice} a month.`, h1: "Answer Engine Optimization Services" },
-  us: { metaTitle: "AEO Services: Answer Engine Optimization for US Businesses", metaDescription: `AEO services for US businesses: get your pages quoted in Google AI Overviews, featured snippets and ChatGPT. Audit included, plans from ${fromPrice} a month.`, h1: "AEO Services for US Businesses" },
-  gb: { metaTitle: "Answer Engine Optimisation Services (AEO) for UK Businesses", metaDescription: `Answer engine optimisation services for UK businesses: get quoted in AI Overviews, featured snippets and AI chat. Audit included, plans from ${fromPrice} a month.`, h1: "Answer Engine Optimization Services for UK Businesses" },
+  us: { metaTitle: "AEO Services: Answer Engine Optimization in the US", metaDescription: `AEO services for US businesses: get your pages quoted in Google AI Overviews, featured snippets and ChatGPT. Audit included, plans from ${fromPrice} a month.`, h1: "AEO Services for US Businesses" },
+  gb: { metaTitle: "Answer Engine Optimisation Services UK (AEO)", metaDescription: `Answer engine optimisation services for UK businesses: get quoted in AI Overviews, featured snippets and AI chat. Audit included, plans from ${fromPrice} a month.`, h1: "Answer Engine Optimization Services for UK Businesses" },
 };
 
 function aeo(m) {
@@ -319,10 +319,10 @@ function aeo(m) {
 
 // ---------- 3. GEO services ----------
 const GEO_META = {
-  root: { metaTitle: "Generative Engine Optimization Services (GEO) With Prices", metaDescription: `Generative engine optimization services: get your business named in ChatGPT, Gemini, Perplexity and Google AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services" },
-  us: { metaTitle: "Generative Engine Optimization Services for US Businesses", metaDescription: `Generative engine optimization services for US businesses: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for US Businesses" },
-  gb: { metaTitle: "Generative Engine Optimisation Agency UK: GEO With Prices", metaDescription: `Generative engine optimisation agency for UK businesses: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Agency for UK Businesses" },
-  ca: { metaTitle: "Generative Engine Optimization Services in Canada (GEO)", metaDescription: `Generative engine optimization services in Canada: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for Canadian Businesses" },
+  root: { metaTitle: "Generative Engine Optimization Services With Prices", metaDescription: `Generative engine optimization services: get your business named in ChatGPT, Gemini, Perplexity and Google AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services" },
+  us: { metaTitle: "Generative Engine Optimization Services in the US", metaDescription: `Generative engine optimization services for US businesses: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for US Businesses" },
+  gb: { metaTitle: "Generative Engine Optimisation Agency UK (GEO)", metaDescription: `Generative engine optimisation agency for UK businesses: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Agency for UK Businesses" },
+  ca: { metaTitle: "Generative Engine Optimization Services Canada", metaDescription: `Generative engine optimization services in Canada: get named in ChatGPT, Gemini, Perplexity and AI Mode. Audit included, plans from ${fromPrice} a month.`, h1: "Generative Engine Optimization Services for Canadian Businesses" },
 };
 
 function geo(m) {
