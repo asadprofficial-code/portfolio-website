@@ -50,6 +50,8 @@ const organizationSchema = [
       { "@type": "Country", name: "United States" },
       { "@type": "Country", name: "Sweden" },
     ],
+    // The two owners. Their Person entities live on the profile pages (src/data/people.js) with the same @id.
+    founder: [{ "@id": `${SITE.url}/#person-asad-amin` }, { "@id": `${SITE.url}/#person-aqsa` }],
     knowsLanguage: ["en", "sv"],
     knowsAbout: ["Search engine optimization (SEO)", "Answer engine optimization (AEO)", "Generative engine optimization (GEO)", "Local SEO", "Technical SEO", "Web development"],
   },

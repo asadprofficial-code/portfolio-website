@@ -6,6 +6,7 @@ import { EN_ARTICLES } from "@/data/enArticles";
 import { isLive } from "@/lib/publish";
 import { PRICING_PAGES } from "@/data/pricing";
 import { AI_PAGES } from "@/data/aiSearch";
+import { PERSON_PAGES } from "@/data/people";
 // English money pages, one folder per country (/en-gb, /en-us, /en-ca), rendered by EnServiceView.
 // Each page targets one keyword from seo/portfolio/04-services-keyword-map-2026-12-24.md and is written
 // for its own market: UK English for /en-gb/, US English for /en-us/, Canadian English for /en-ca/.
@@ -1175,12 +1176,14 @@ export const EN_PAGES = [
     "team": [
       {
         "name": "Asad Amin",
+        "href": "/en-gb/asad-amin",
         "role": "Founder, web design and content",
         "image": "/img/asad-amin.webp",
         "text": "Builds websites and writes content made for Google and for customers. Your main contact from the first call to launch."
       },
       {
         "name": "Aqsa",
+        "href": "/en-gb/aqsa",
         "role": "Co-founder, SEO",
         "image": "/img/AQSA.webp",
         "text": "Leads SEO audits, technical SEO and site structure, so that websites are easy for Google to understand."
@@ -1320,12 +1323,14 @@ export const EN_PAGES = [
     "team": [
       {
         "name": "Asad Amin",
+        "href": "/en-us/asad-amin",
         "role": "Founder, web design and content",
         "image": "/img/asad-amin.webp",
         "text": "Builds websites and writes content made for Google and for customers. Your main contact from the first call to launch."
       },
       {
         "name": "Aqsa",
+        "href": "/en-us/aqsa",
         "role": "Co-founder, SEO",
         "image": "/img/AQSA.webp",
         "text": "Leads SEO audits, technical SEO and site structure, so that websites are easy for Google to understand."
@@ -1465,12 +1470,14 @@ export const EN_PAGES = [
     "team": [
       {
         "name": "Asad Amin",
+        "href": "/en-ca/asad-amin",
         "role": "Founder, web design and content",
         "image": "/img/asad-amin.webp",
         "text": "Builds websites and writes content made for Google and for customers. Your main contact from the first call to launch."
       },
       {
         "name": "Aqsa",
+        "href": "/en-ca/aqsa",
         "role": "Co-founder, SEO",
         "image": "/img/AQSA.webp",
         "text": "Leads SEO audits, technical SEO and site structure, so that websites are easy for Google to understand."
@@ -2733,6 +2740,8 @@ EN_PAGES.push(...EN_GLOBAL);
 EN_PAGES.push(...PRICING_PAGES);
 // AI search service pages: AI SEO hub, AEO and GEO (DRAFT 30 Dec 2026, publish one at a time): src/data/aiSearch.js
 EN_PAGES.push(...AI_PAGES);
+// Personal profile pages for Asad Amin and Aqsa (DRAFT 30 Dec 2026, no Swedish version): src/data/people.js
+EN_PAGES.push(...PERSON_PAGES);
 
 // Articles per country (29 Dec 2026).
 EN_PAGES.push(...EN_ARTICLES.filter(isLive));

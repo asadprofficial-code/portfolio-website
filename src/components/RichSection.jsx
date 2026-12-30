@@ -3,10 +3,13 @@
 import Link from "next/link";
 
 export function Rich({ text }) {
-  const parts = String(text).split(/(\[[^\]]+\]\(\/[^)]*\))/g);
+  const parts = String(text).split(/(\[[^\]]+\]\((?:\/|https:\/\/)[^)]*\))/g);
   return parts.map((p, i) => {
-    const m = p.match(/^\[([^\]]+)\]\((\/[^)]*)\)$/);
-    return m ? <Link key={i} href={m[2]} className="font-semibold text-brand underline underline-offset-2">{m[1]}</Link> : p;
+    const m = p.match(/^\[([^\]]+)\]\(((?:\/|https:\/\/)[^)]*)\)$/);
+    if (!m) return p;
+    // External links (profile pages): a plain <a>, opened in a new tab.
+    if (m[2].startsWith("https://")) return <a key={i} href={m[2]} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand underline underline-offset-2">{m[1]}</a>;
+    return <Link key={i} href={m[2]} className="font-semibold text-brand underline underline-offset-2">{m[1]}</Link>;
   });
 }
 

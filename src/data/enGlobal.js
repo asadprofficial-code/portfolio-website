@@ -1380,12 +1380,14 @@ export const EN_GLOBAL = [
     "team": [
       {
         "name": "Asad Amin",
+        "href": "/asad-amin",
         "role": "Founder, web design and content",
         "image": "/img/asad-amin.webp",
         "text": "Builds websites and writes content made for Google and for customers. Your main contact from the first call to launch."
       },
       {
         "name": "Aqsa",
+        "href": "/aqsa",
         "role": "Co-founder, SEO",
         "image": "/img/AQSA.webp",
         "text": "Leads SEO audits, technical SEO and site structure, so that websites are easy for Google to understand."

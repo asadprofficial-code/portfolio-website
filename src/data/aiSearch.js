@@ -107,7 +107,7 @@ const pricingSection = (m) => ({
 const teamSection = (m) => ({
   h2: "Who will do the work?",
   body: [
-    `Asad Amin and Aqsa, the two owners of the agency, do the work themselves. There are no account managers in between, and you talk to the people who change your pages. Read more about [our team](${L(m).team}). ${MK[m].reach}`,
+    `[Asad Amin](${MK[m].prefix}/asad-amin) and [Aqsa](${MK[m].prefix}/aqsa), the two owners of the agency, do the work themselves. There are no account managers in between, and you talk to the people who change your pages. Read more about [our team](${L(m).team}). ${MK[m].reach}`,
   ],
 });
 

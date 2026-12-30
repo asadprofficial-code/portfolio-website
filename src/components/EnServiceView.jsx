@@ -92,6 +92,22 @@ export default function EnServiceView({ p }) {
         primary={{ href: "#contact", label: p.ctaLabel }} secondary={p.steps?.length ? { href: "#how-it-works", label: "How it works" } : undefined} />
       <section className="bg-white py-16">
         <div className="container-site mx-auto max-w-3xl">
+          {p.profile && (
+            <div className="flex flex-col gap-5 rounded-3xl bg-[#F5F7FA] p-6 sm:flex-row sm:items-center sm:p-8">
+              <Img src={p.profile.image} alt={p.profile.name} width={128} height={128} className="h-32 w-32 shrink-0 rounded-full object-cover" />
+              <div>
+                <p className="text-2xl font-extrabold text-ink">{p.profile.name}</p>
+                <p className="mt-1 font-semibold text-brand">{p.profile.role}</p>
+                {p.profile.links?.length > 0 && (
+                  <p className="mt-3 flex flex-wrap gap-4 text-sm font-bold">
+                    {p.profile.links.map(([n, u]) => (
+                      <a key={u} href={u} target="_blank" rel="me noopener noreferrer" className="text-brand underline underline-offset-2">{n}</a>
+                    ))}
+                  </p>
+                )}
+              </div>
+            </div>
+          )}
           {p.bullets?.length > 0 && (
             <ul className="space-y-3 rounded-3xl bg-[#F5F7FA] p-6 sm:p-8">
               {p.bullets.map((b) => (
@@ -107,7 +123,7 @@ export default function EnServiceView({ p }) {
                 {p.team.map((t) => (
                   <div key={t.name} className="rounded-3xl bg-[#F5F7FA] p-6">
                     <Img src={t.image} alt={t.name} width={96} height={96} className="h-24 w-24 rounded-full object-cover" />
-                    <p className="mt-4 text-lg font-bold">{t.name}</p>
+                    <p className="mt-4 text-lg font-bold">{t.href ? <Link href={t.href} className="hover:text-brand hover:underline">{t.name}</Link> : t.name}</p>
                     <p className="text-sm font-semibold text-brand">{t.role}</p>
                     <p className="mt-2 leading-relaxed text-ink-muted">{t.text}</p>
                   </div>

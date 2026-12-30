@@ -199,7 +199,7 @@ function build(path) {
       {
         h2: "Who will do the work?",
         body: [
-          `You work directly with the people who do the work: Asad Amin, our founder, who builds websites and writes content, and Aqsa, our co-founder, who leads SEO audits and technical SEO. [Meet the team](${h}/about#team).`,
+          `You work directly with the people who do the work: [Asad Amin](${h}/asad-amin), our founder, who builds websites and writes content, and [Aqsa](${h}/aqsa), our co-founder, who leads SEO audits and technical SEO. [Meet the team](${h}/about#team).`,
         ],
       },
       {

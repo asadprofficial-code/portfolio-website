@@ -63,6 +63,9 @@ export const HREFLANG_GROUPS = [
   ["/ai-seo-services", "/en-us/ai-seo-services", "/en-gb/ai-seo-agency", "/en-ca/ai-seo-agency", "/sv-se/tjanster/ai-seo"],
   ["/answer-engine-optimization-services", "/en-us/aeo-services", "/en-gb/answer-engine-optimisation-services", "/sv-se/tjanster/aeo"],
   ["/generative-engine-optimization-services", "/en-us/generative-engine-optimization-services", "/en-gb/generative-engine-optimisation-agency", "/en-ca/generative-engine-optimization-services", "/sv-se/tjanster/geo"],
+  // Profile pages for the two owners (src/data/people.js, PERSON_PATHS). No Swedish versions, by design.
+  ["/asad-amin", "/en-us/asad-amin", "/en-gb/asad-amin", "/en-ca/asad-amin"],
+  ["/aqsa", "/en-us/aqsa", "/en-gb/aqsa", "/en-ca/aqsa"],
 ];
 
 // hreflang för en sida (svensk eller engelsk): sig själv, plus sidorna med samma syfte på andra marknader.
