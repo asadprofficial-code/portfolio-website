@@ -54,6 +54,8 @@ export function teamSchema(p) {
 }
 
 export default function TeamView({ p }) {
+  // Fyll raden med tomma platser upp till p.slots (Asad vill ha fyra kort i en rad).
+  const cards = [...p.people, ...Array.from({ length: Math.max(0, (p.slots || 0) - p.people.length) }, () => ({ empty: true }))];
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(teamSchema(p)) }} />
@@ -62,39 +64,54 @@ export default function TeamView({ p }) {
 
       <section id="team" className="scroll-mt-20 bg-white py-20">
         <div className="container-site">
-          <h2 className="text-center text-[40px] font-extrabold uppercase italic leading-none tracking-[-0.03em] text-[#081C2D] sm:text-[60px]">{p.teamTitle}</h2>
-          {p.teamLead && <p className="mx-auto mt-4 max-w-2xl text-center text-lg italic text-ink-muted">{p.teamLead}</p>}
-          <div className="mx-auto mt-14 grid max-w-4xl gap-x-8 gap-y-14 md:grid-cols-2">
-            {p.people.map((t) => (
-              <article key={t.key} id={t.key} className="scroll-mt-24">
-                {/* Snedställt fotokort med grön accent och namnlist, i sajtens navy och gröna färger */}
-                <div className="relative px-2 pt-3">
-                  <div className="absolute left-[16%] top-0 h-24 w-2/5 -skew-x-[20deg] border-l-[6px] border-t-[6px] border-brand" aria-hidden />
-                  <div className="relative aspect-[4/5] overflow-hidden bg-[#081C2D] [clip-path:polygon(20%_0,100%_0,80%_100%,0_100%)]">
-                    <Img src={t.image} alt={`${t.name}, ${t.role}`} fill sizes="(min-width: 768px) 420px, 90vw" className="object-cover" />
+          <h2 className="h2 text-center">{p.teamTitle}</h2>
+          {p.teamLead && <p className="lead mx-auto mt-4 max-w-2xl text-center">{p.teamLead}</p>}
+          {/* Fyra kort i en rad: ägarna först. Ett kort utan namn (empty) är en tom plats tills uppgifterna finns. */}
+          <div className="mx-auto mt-12 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {cards.map((t, i) =>
+              t.empty ? (
+                <div key={`empty-${i}`} className="flex flex-col rounded-3xl border-2 border-dashed border-line bg-white p-3" aria-hidden>
+                  <div className="flex aspect-square items-center justify-center rounded-2xl bg-[#F5F7FA]">
+                    <svg viewBox="0 0 24 24" width="72" height="72" className="text-[#9AA3A8]" fill="currentColor"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z" /></svg>
                   </div>
+                  <p className="mt-4 text-center text-lg font-bold text-ink-muted">{p.emptyName}</p>
+                  <p className="mb-3 text-center text-sm text-ink-muted">{p.emptyRole}</p>
                 </div>
-                <div className="relative z-10 -mt-8 w-[80%] -skew-x-[20deg] border-l-[10px] border-brand bg-[#081C2D] px-6 py-3 shadow-lg">
-                  <div className="skew-x-[20deg]">
-                    <h3 className="text-xl font-extrabold uppercase text-white">{t.name}</h3>
-                    <p className="text-sm font-semibold italic text-[#7FD8B6]">{t.role}</p>
+              ) : (
+                <article key={t.key} id={t.key} className="flex scroll-mt-24 flex-col rounded-3xl bg-[#081C2D] p-3 text-white shadow-lg">
+                  <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#0F2A40]">
+                    <Img src={t.image} alt={`${t.name}, ${t.role}`} fill sizes="(min-width: 1024px) 270px, (min-width: 640px) 45vw, 90vw" className="object-cover" />
+                    {t.owner && <span className="absolute left-3 top-3 rounded-full bg-brand px-3 py-1 text-xs font-bold text-white">{p.ownerLabel}</span>}
                   </div>
-                </div>
-                <div className="mt-6 px-1">
-                  <p className="leading-relaxed text-ink-muted">{t.text}</p>
-                  <p className="mt-5 text-sm font-bold text-ink">{t.doesTitle}</p>
-                  <ul className="mt-2 space-y-2">
-                    {t.does.map((d) => (
-                      <li key={d} className="flex gap-3 text-ink-muted"><span className="font-bold text-brand">✓</span>{d}</li>
-                    ))}
-                  </ul>
-                  {t.linkedin && (
-                    <a href={t.linkedin} rel="noopener noreferrer" target="_blank" className="mt-4 inline-block text-sm font-bold text-brand underline underline-offset-2">
-                      {t.name} on {p.linkedinLabel}
+                  <h3 className="mt-4 text-center text-lg font-bold">{t.name}</h3>
+                  <p className="text-center text-sm text-[#7FD8B6]">{t.role}</p>
+                  <div className="mb-2 mt-4 flex min-h-9 justify-center gap-2">
+                    {t.linkedin && (
+                      <a href={t.linkedin} rel="noopener noreferrer" target="_blank" aria-label={`${t.name} on ${p.linkedinLabel}`}
+                        className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[13px] font-extrabold text-[#081C2D] hover:bg-[#7FD8B6]">in</a>
+                    )}
+                    <a href={`mailto:${SITE.email}`} aria-label={`Email ${t.name}`}
+                      className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#081C2D] hover:bg-[#7FD8B6]">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
                     </a>
-                  )}
-                </div>
-              </article>
+                  </div>
+                </article>
+              )
+            )}
+          </div>
+
+          {/* Vad varje person gör för kunden */}
+          <div className="mx-auto mt-14 grid max-w-5xl gap-6 md:grid-cols-2">
+            {p.people.map((t) => (
+              <div key={t.key} className="rounded-3xl bg-[#F5F7FA] p-6 sm:p-8">
+                <p className="text-lg font-bold">{t.doesTitle}</p>
+                <p className="mt-2 leading-relaxed text-ink-muted">{t.text}</p>
+                <ul className="mt-4 space-y-2">
+                  {t.does.map((d) => (
+                    <li key={d} className="flex gap-3 text-ink-muted"><span className="font-bold text-brand">✓</span>{d}</li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </div>
         </div>

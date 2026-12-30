@@ -13,6 +13,7 @@ const PEOPLE_EN = [
     role: "Founder, web design and content",
     image: "/img/asad-amin.webp",
     linkedin: LINKEDIN_ASAD,
+    owner: true,
     text: "Builds websites and writes content made for Google and for customers. Your main contact from the first call to launch.",
     doesTitle: "What Asad does for you",
     does: [
@@ -28,6 +29,7 @@ const PEOPLE_EN = [
     name: "Aqsa",
     role: "Co-founder, SEO",
     image: "/img/AQSA.webp",
+    owner: true,
     text: "Leads SEO audits, technical SEO and site structure, so that websites are easy for Google to understand.",
     doesTitle: "What Aqsa does for you",
     does: [
@@ -101,8 +103,12 @@ function build(path) {
     tagline: "A small team, and you talk directly with the people who do the work.",
     intro: `We are a small SEO and web design team. We work remotely with ${m.clients}, and every meeting takes place by video call.`,
     ctaLabel: "Contact the team",
-    teamTitle: "Our team",
-    teamLead: "You talk directly with the people who do the work: Asad builds your website and writes your content, and Aqsa leads your SEO.",
+    teamTitle: "Meet our team",
+    teamLead: "Asad Amin and Aqsa own and run the agency together. You talk directly with the people who do the work.",
+    slots: 4,
+    ownerLabel: "Owner",
+    emptyName: "Team member",
+    emptyRole: "Details coming soon",
     people: PEOPLE_EN,
     linkedinLabel: "LinkedIn",
     sections: [
