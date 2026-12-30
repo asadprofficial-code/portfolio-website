@@ -139,6 +139,17 @@ export default function EnServiceView({ p }) {
               <RichSection sec={{ h2: p.stepsTitle, ordered: true, bullets: p.steps }} />
             </div>
           )}
+          {p.schemaType === "Article" && (
+            <aside className="mt-14 rounded-3xl bg-[#F5F7FA] p-6 sm:p-8">
+              <p className="text-sm font-bold uppercase tracking-wide text-brand">Who is behind this guide?</p>
+              <p className="mt-3 leading-relaxed text-ink">
+                This guide is published by {SITE.name}, the SEO, AEO and GEO agency owned and run by{" "}
+                <Link href={`${home}/asad-amin`} className="font-semibold text-brand underline underline-offset-2">Asad Amin</Link> and{" "}
+                <Link href={`${home}/aqsa`} className="font-semibold text-brand underline underline-offset-2">Aqsa</Link>.{" "}
+                <Link href={`${home}/team`} className="font-semibold text-brand underline underline-offset-2">Meet the team</Link>.
+              </p>
+            </aside>
+          )}
           <FaqList items={p.faq} title="Frequently asked questions" />
         </div>
       </section>

@@ -11,6 +11,7 @@ import TechTabs from "@/components/sections/TechTabs";
 import RichSection from "@/components/RichSection";
 import FaqList from "@/components/FaqList";
 import { enSchema } from "@/components/EnServiceView";
+import { getTeamPage } from "@/data/team";
 
 // Engelsk startsida med samma mönster som den svenska: hero med bild, verktygsrad, fyra kort,
 // sex bildkort, SEO-text, stora tjänstekort, projekt med filter, tekniker, FAQ och kontakt.
@@ -51,6 +52,7 @@ export default function EnHomeView({ p }) {
   ];
   const cards = services.slice(0, 6).map((n) => ({ t: n.label, d: n.page.tagline, img: n.page.heroImage, href: n.href }));
   const schema = enSchema(p);
+  const team = getTeamPage(`${home}/team`);
 
   return (
     <>
@@ -147,6 +149,30 @@ export default function EnHomeView({ p }) {
           <TechTabs groups={TECH} label="Technology areas" />
         </div>
       </section>
+
+      {team && (
+        <section id="team" className="scroll-mt-20 bg-white py-24">
+          <div className="container-site">
+            <h2 className="h2 text-center">Who will you work with?</h2>
+            <p className="lead mx-auto mt-4 max-w-2xl text-center">ASAD is owned and run by Asad Amin and Aqsa. You talk directly with the two of us, from the first call to the monthly report.</p>
+            <div className="mx-auto mt-10 grid max-w-3xl gap-6 sm:grid-cols-2">
+              {team.people.map((t) => (
+                <Link key={t.key} href={`${home}/${t.key}`} className="flex items-center gap-4 rounded-3xl bg-[#081C2D] p-4 text-white transition-colors hover:bg-[#0F2A40]">
+                  <span className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl">
+                    <Img src={t.image} alt={`${t.name}, ${t.role}`} fill sizes="80px" className="object-cover" />
+                  </span>
+                  <span>
+                    <span className="block text-lg font-bold">{t.name}</span>
+                    <span className="block text-sm text-[#7FD8B6]">{t.role}</span>
+                    <span className="mt-1 block text-sm font-bold text-white/80">View profile →</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+            <p className="mt-8 text-center"><Link href={`${home}/team`} className="font-semibold text-brand underline underline-offset-2">Meet the team: who does what →</Link></p>
+          </div>
+        </section>
+      )}
 
       <section className="bg-[#F5F7FA] py-24">
         <div className="container-site mx-auto max-w-3xl">
