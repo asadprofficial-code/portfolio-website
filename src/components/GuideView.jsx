@@ -59,7 +59,7 @@ export default function GuideView({ g, path, crumbs }) {
         url: absoluteUrl(path),
         seller: { "@id": `${SITE.url}/#organization` },
         priceSpecification: { "@type": "UnitPriceSpecification", priceCurrency: "USD", minPrice: pl.min, ...(pl.price.includes("+") ? {} : { maxPrice: pl.max }), unitText: "MONTH" },
-        itemOffered: { "@type": "Service", name: "SEO", serviceType: "Sökmotoroptimering", provider: { "@id": `${SITE.url}/#organization` } },
+        itemOffered: { "@type": "Service", name: "SEO, AEO och GEO", serviceType: "Sökmotoroptimering (SEO) och optimering för AI-sök (AEO och GEO)", provider: { "@id": `${SITE.url}/#organization` } },
       })),
     });
   }

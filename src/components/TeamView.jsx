@@ -43,6 +43,8 @@ export function teamSchema(p) {
       about: { "@id": `${SITE.url}/#organization` },
       mainEntity: { "@type": "ItemList", itemListElement: people.map((x, i) => ({ "@type": "ListItem", position: i + 1, item: { "@id": x["@id"] } })) },
     },
+    // Ägarna som grundare av organisationen (samma @id som i layoutens Organization).
+    { "@context": "https://schema.org", "@type": "Organization", "@id": `${SITE.url}/#organization`, founder: people.map((x) => ({ "@id": x["@id"] })), member: people.map((x) => ({ "@id": x["@id"] })) },
     ...people.map((x) => ({ "@context": "https://schema.org", ...x })),
     p.faq?.length > 0 && {
       "@context": "https://schema.org",

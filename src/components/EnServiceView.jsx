@@ -59,7 +59,7 @@ export function enSchema(p) {
           ...(pl.max > pl.min && !pl.price.includes("+") ? { maxPrice: pl.max } : {}),
           unitText: "MONTH",
         },
-        itemOffered: { "@type": "Service", name: "SEO", serviceType: "Search engine optimization", provider: { "@id": `${SITE.url}/#organization` } },
+        itemOffered: { "@type": "Service", name: "SEO, AEO and GEO", serviceType: "Search engine optimization (SEO), answer engine optimization (AEO) and generative engine optimization (GEO)", provider: { "@id": `${SITE.url}/#organization` } },
       })),
     },
     p.faq?.length > 0 && {

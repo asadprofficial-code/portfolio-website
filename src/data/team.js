@@ -22,7 +22,7 @@ const PEOPLE_EN = [
       "Answers questions about price, agreements and working together.",
       "Stays your main contact from the first call to launch.",
     ],
-    knowsAbout: ["Web design", "Web development", "SEO content writing"],
+    knowsAbout: ["Web design", "Web development", "SEO content writing", "Search engine optimization (SEO)", "Answer engine optimization (AEO)", "Generative engine optimization (GEO)"],
   },
   {
     key: "aqsa",
@@ -46,9 +46,9 @@ const MARKETS = {
     hreflang: "en",
     ogLocale: "en_US",
     home: "",
-    metaTitle: "Our Team: The People Behind Your SEO and Website",
+    metaTitle: "Our Team: The SEO, AEO and GEO Team Behind Your Site",
     metaDescription:
-      "Meet Asad Amin and Aqsa, the small SEO and web design team you work with directly: who does what, how we work and how to reach us.",
+      "Meet Asad Amin and Aqsa, the owners of our SEO, AEO and GEO agency: who does what for your Google and AI search visibility, and how to reach us.",
     clients: "clients around the world",
     seo: "/seo-services-for-small-business",
     web: "/small-business-web-design",
@@ -57,9 +57,9 @@ const MARKETS = {
     hreflang: "en-GB",
     ogLocale: "en_GB",
     home: "/en-gb",
-    metaTitle: "Our Team: SEO and Web Design for UK Businesses",
+    metaTitle: "Our Team: SEO, AEO and GEO for UK Businesses",
     metaDescription:
-      "Meet Asad Amin and Aqsa, the small SEO and web design team UK businesses work with directly: who does what, how we work and how to reach us.",
+      "Meet Asad Amin and Aqsa, the owners of the SEO, AEO and GEO agency UK businesses work with: who does what and how to reach us.",
     clients: "clients across the UK and in Sweden",
     seo: "/en-gb/seo-services-for-small-business",
     web: "/en-gb/small-business-website-design",
@@ -68,9 +68,9 @@ const MARKETS = {
     hreflang: "en-US",
     ogLocale: "en_US",
     home: "/en-us",
-    metaTitle: "Our Team: SEO and Web Design for US Businesses",
+    metaTitle: "Our Team: SEO, AEO and GEO for US Businesses",
     metaDescription:
-      "Meet Asad Amin and Aqsa, the small SEO and web design team US businesses work with directly: who does what, how we work and how to reach us.",
+      "Meet Asad Amin and Aqsa, the owners of the SEO, AEO and GEO agency US businesses work with: who does what and how to reach us.",
     clients: "clients across the United States and in Sweden",
     seo: "/en-us/seo-services-for-small-business",
     web: "/en-us/small-business-web-design-services",
@@ -79,9 +79,9 @@ const MARKETS = {
     hreflang: "en-CA",
     ogLocale: "en_CA",
     home: "/en-ca",
-    metaTitle: "Our Team: SEO and Web Design for Canadian Businesses",
+    metaTitle: "Our Team: SEO, AEO and GEO for Canadian Businesses",
     metaDescription:
-      "Meet Asad Amin and Aqsa, the small SEO and web design team Canadian businesses work with directly: who does what, how we work and how to reach us.",
+      "Meet Asad Amin and Aqsa, the owners of the SEO, AEO and GEO agency Canadian businesses work with: who does what and how to reach us.",
     clients: "clients across Canada and in Sweden",
     seo: "/en-ca/seo-services-for-small-business",
     web: "/en-ca/small-business-web-design",
@@ -99,9 +99,9 @@ function build(path) {
     metaTitle: m.metaTitle,
     metaDescription: m.metaDescription,
     heroImage: "/img/about-hero.webp",
-    h1: "Meet the Team Behind Your SEO and Website",
-    tagline: "A small team, and you talk directly with the people who do the work.",
-    intro: `We are a small SEO and web design team. We work remotely with ${m.clients}, and every meeting takes place by video call.`,
+    h1: "Meet the Team Behind Your SEO, AEO and GEO",
+    tagline: "Two owners, one small agency: SEO for Google and AI search for tools like ChatGPT.",
+    intro: `We are a small SEO agency owned and run by Asad Amin and Aqsa. We help businesses get found on Google and in AI search such as Google AI Overviews and ChatGPT, and we build the websites behind it. We work remotely with ${m.clients}, and every meeting takes place by video call.`,
     ctaLabel: "Contact the team",
     teamTitle: "Meet our team",
     teamLead: "Asad Amin and Aqsa own and run the agency together. You talk directly with the people who do the work.",
@@ -112,6 +112,18 @@ function build(path) {
     people: PEOPLE_EN,
     linkedinLabel: "LinkedIn",
     sections: [
+      {
+        h2: "What does our team do for your SEO and AI search?",
+        body: [
+          "We help your business show up when customers search on Google and when they ask AI tools such as Google AI Overviews, ChatGPT and Perplexity. Answer engine optimization (AEO) and generative engine optimization (GEO) build on SEO, so they are part of every plan rather than a separate product.",
+        ],
+        bullets: [
+          `SEO: [SEO audits](${h}/seo-audit-services), technical SEO, on-page fixes and content.`,
+          "AEO: answer-first pages and FAQs that AI tools can read and quote.",
+          "GEO: clear facts, schema and the same business details everywhere, so AI assistants describe your business correctly.",
+          `Web design: [websites](${m.web}) built to rank, on WordPress, Shopify, WooCommerce and Next.js.`,
+        ],
+      },
       {
         h2: "Who should you contact about what?",
         body: [`One email reaches both of us. If you want to know who will handle your request:`],
@@ -141,6 +153,8 @@ function build(path) {
     ],
     faq: [
       { q: "Who will I talk to?", a: "You talk directly with the people who do the work, not with a salesperson." },
+      { q: "Do you help businesses show up in AI search like ChatGPT?", a: "Yes. AEO and GEO are part of every SEO plan. We write answer-first pages and FAQs, add schema and keep your business details consistent, then check how AI tools describe your business." },
+      { q: "Can you guarantee that ChatGPT will recommend us?", a: "No. Nobody controls what AI tools say. We make your site clear, accurate and easy to quote, and we check regularly how AI tools describe you." },
       { q: "Where are you based?", a: "We are an international team that works remotely. All meetings take place by video call." },
       { q: "How quickly do you reply?", a: "Within one business day, usually with a suggested time for a short video call." },
     ],

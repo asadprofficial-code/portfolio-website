@@ -76,7 +76,7 @@ const MARKETS = {
     home: "",
     metaTitle: "SEO Pricing: Monthly SEO Plans by Project Size",
     metaDescription:
-      "SEO pricing by project size: monthly plans from $150 to $1,200+, with the SEO audit, technical fixes, content and reports included. Clear payment terms.",
+      "SEO pricing by project size: monthly plans from $150 to $1,200+, with the SEO audit, AI search (AEO and GEO), content and reports included.",
     h1: "SEO Pricing by Project Size",
     currency: "your currency",
   },
@@ -87,7 +87,7 @@ const MARKETS = {
     home: "/en-gb",
     metaTitle: "SEO Pricing UK: Monthly SEO Plans by Project Size",
     metaDescription:
-      "SEO pricing for UK businesses: monthly plans from $150 to $1,200+ by website size, with the SEO audit, technical fixes, content and reports included.",
+      "SEO pricing for UK businesses: monthly plans from $150 to $1,200+ by site size, with the SEO audit, AI search (AEO and GEO) and reports included.",
     h1: "SEO Pricing for UK Businesses",
     currency: "GBP",
   },
@@ -98,7 +98,7 @@ const MARKETS = {
     home: "/en-us",
     metaTitle: "SEO Pricing in the US: Monthly SEO Plans by Site Size",
     metaDescription:
-      "SEO pricing for US businesses: monthly plans from $150 to $1,200+ by website size, with the SEO audit, technical fixes, content and reports included.",
+      "SEO pricing for US businesses: monthly plans from $150 to $1,200+ by site size, with the SEO audit, AI search (AEO and GEO) and reports included.",
     h1: "SEO Pricing for US Businesses",
     currency: "USD",
   },
@@ -109,7 +109,7 @@ const MARKETS = {
     home: "/en-ca",
     metaTitle: "SEO Pricing in Canada: Monthly SEO Plans by Site Size",
     metaDescription:
-      "SEO pricing for Canadian businesses: monthly plans from $150 to $1,200+ by website size, with the SEO audit, technical fixes, content and reports included.",
+      "SEO pricing for Canadian businesses: monthly plans from $150 to $1,200+ by site size, with the SEO audit, AI search (AEO and GEO) and reports included.",
     h1: "SEO Pricing for Canadian Businesses",
     currency: "CAD",
   },
@@ -137,9 +137,9 @@ function build(path) {
     metaTitle: m.metaTitle,
     metaDescription: m.metaDescription,
     h1: m.h1,
-    tagline: "Monthly SEO plans from $150, priced by the size of your website. The SEO audit is always included.",
+    tagline: "Monthly SEO plans from $150, priced by the size of your website. The SEO audit and AI search (AEO and GEO) are always included.",
     intro:
-      `We price SEO by the size of your project. A ten-page website for a local business needs far less work than a store or directory with hundreds of pages, so the monthly fee follows the number of pages and how much needs fixing. Every plan starts with a full SEO audit in the first month, followed by the fixes it finds and a monthly report. Prices on this page are in US dollars, and you get a written quote in ${m.currency} before any work starts.`,
+      `Our monthly SEO plans cost $150 to $1,200+, depending on how many pages your website has. Each plan covers SEO for Google and AI search optimization (AEO and GEO) for tools like Google AI Overviews and ChatGPT. A ten-page website for a local business needs far less work than a store or directory with hundreds of pages, so the fee follows the number of pages and how much needs fixing. Every plan starts with a full SEO audit in the first month, followed by the fixes it finds and a monthly report. Prices on this page are in US dollars, and you get a written quote in ${m.currency} before any work starts.`,
     heroImage: "/img/services-hero.webp",
     ctaLabel: "Get your SEO quote",
     sections: [
@@ -154,6 +154,7 @@ function build(path) {
       },
       {
         h2: "What is included in every SEO plan?",
+        body: ["Every plan includes SEO and AI search work in one monthly fee:"],
         bullets: [
           `A full [SEO audit](${h}/seo-audit-services) in the first month, at no extra cost.`,
           `[Technical SEO](${h}/${path === "/en-ca/pricing" ? "technical-seo-agency" : "technical-seo-services"}) fixes: indexing, speed, redirects, schema and broken links.`,
@@ -161,7 +162,7 @@ function build(path) {
           `[Content](${h}/seo-content-writing-services): new pages or rewrites for the keywords that bring you customers.`,
           `Google Business Profile work for businesses that serve local customers.`,
           `AI search: [AEO and GEO](${AI_HUB[path]}) so Google AI Overviews and ChatGPT can quote and name you, with an AI visibility audit in the first month.`,
-          "A monthly report in plain English: what we did, what changed and what comes next.",
+          "A monthly report in plain English: what we did, what changed, how AI tools describe your business and what comes next.",
         ],
       },
       {
@@ -219,6 +220,10 @@ function build(path) {
         a: "Yes. Every plan includes a full SEO audit in the first month. There is no separate audit fee.",
       },
       {
+        q: "Is AI search optimization (AEO and GEO) included in the price?",
+        a: "Yes. Answer engine optimization (AEO) and generative engine optimization (GEO) are part of every plan, not an extra fee. They build on SEO and help Google AI Overviews, ChatGPT and Perplexity find, understand and mention your business.",
+      },
+      {
         q: "Why is each plan a price range and not a fixed number?",
         a: "Two websites of the same size can need very different amounts of work. The audit and your market decide where in the range your price lands, and your written quote gives one fixed monthly figure.",
       },
@@ -235,8 +240,8 @@ function build(path) {
         a: "Our fee covers our work. Your domain, hosting and any paid plugins or apps are separate and stay in your name.",
       },
       {
-        q: "Do you guarantee first place on Google?",
-        a: "No. Nobody can promise a position on Google. Each month we show you what we did and what changed in your traffic and enquiries.",
+        q: "Do you guarantee first place on Google or a mention in ChatGPT?",
+        a: "No. Nobody can promise a position on Google or a mention in an AI answer. Each month we show you what we did, what changed in your traffic and enquiries, and how AI tools describe your business.",
       },
     ],
     contactTitle: "Get your SEO quote",

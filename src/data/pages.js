@@ -16,15 +16,15 @@ export const PRISER = {
   name: "Priser",
   metaTitle: "SEO-priser: månadspaket efter sajtens storlek",
   metaDescription:
-    "Våra SEO-priser efter projektets storlek: från $150 till $1 200+ i månaden, med SEO-analys, tekniska rättningar, innehåll och rapporter inräknade.",
+    "Våra SEO-priser efter sajtens storlek: från $150 till $1 200+ i månaden, med SEO-analys, AI-sök (AEO och GEO), innehåll och rapporter inräknade.",
   h1: "SEO-priser efter projektets storlek",
-  tagline: "Månadspaket från $150, efter hur stor er sajt är. SEO-analysen ingår alltid.",
+  tagline: "Månadspaket från $150, efter hur stor er sajt är. SEO-analysen och AI-sök (AEO och GEO) ingår alltid.",
   published: "2026-12-23",
   updated: "2026-12-30",
   heroImage: "/img/services-hero.webp",
   ctaTitle: "Vill ni ha en offert?",
   answer:
-    "Löpande SEO hos oss kostar från $150 till $1 200+ i månaden, beroende på hur stor sajten är. Varje paket börjar med en fullständig SEO-analys första månaden, utan extra kostnad, och fortsätter med rättningar, innehåll och en månadsrapport. Engångsjobb, som en ny sida eller en ny hemsida, får ett fast pris per projekt.",
+    "Löpande SEO hos oss kostar från $150 till $1 200+ i månaden, beroende på hur stor sajten är. Varje paket omfattar SEO för Google och optimering för AI-sök (AEO och GEO) i verktyg som Googles AI-översikter och ChatGPT. Paketet börjar med en fullständig SEO-analys första månaden, utan extra kostnad, och fortsätter med rättningar, innehåll och en månadsrapport. Engångsjobb, som en ny sida eller en ny hemsida, får ett fast pris per projekt.",
   sections: [
     {
       h2: "Vad kostar SEO i månaden?",
@@ -36,13 +36,15 @@ export const PRISER = {
     },
     {
       h2: "Vad ingår i alla SEO-paket?",
+      body: ["Varje paket innehåller både SEO och arbete för AI-sök till en månadsavgift:"],
       bullets: [
         "En fullständig [SEO-analys](/sv-se/tjanster/seo-analys) första månaden, utan extra kostnad.",
         "Tekniska rättningar: indexering, laddtid, omdirigeringar, strukturerad data och trasiga länkar.",
         "On-page-SEO: titlar, metabeskrivningar, rubriker och interna länkar.",
         "Innehåll: nya sidor eller omskrivna texter för de sökord som ger er kunder.",
+        "Optimering för AI-sök (AEO och GEO): sidor som svarar direkt på frågor, FAQ och strukturerad data, så att Googles AI-översikter, ChatGPT och Perplexity kan förstå och citera ert företag.",
         "Google Företagsprofil för företag med lokala kunder.",
-        "En månadsrapport på enkel svenska: vad vi gjorde, vad som hände och vad som kommer härnäst.",
+        "En månadsrapport på enkel svenska: vad vi gjorde, vad som hände, hur AI-verktyg beskriver ert företag och vad som kommer härnäst.",
       ],
     },
     {
@@ -107,10 +109,12 @@ export const PRISER = {
   ],
   faq: [
     { q: "Ingår SEO-analysen i priset?", a: "Ja. Varje paket börjar med en fullständig SEO-analys första månaden. Den har ingen separat avgift." },
+    { q: "Ingår optimering för AI-sök (AEO och GEO) i priset?", a: "Ja. AEO (answer engine optimization) och GEO (generative engine optimization) ingår i varje paket utan extra avgift. Arbetet bygger på SEO och hjälper Googles AI-översikter, ChatGPT och Perplexity att hitta, förstå och nämna ert företag." },
     { q: "Varför är varje paket ett prisspann och inte ett fast pris?", a: "Två sajter av samma storlek kan behöva helt olika mycket arbete. Analysen och er marknad avgör var i spannet ni hamnar, och offerten ger ett fast pris per månad." },
     { q: "Kan vi köpa ett engångsjobb utan månadspaket?", a: "Ja. En enskild sida, en omskrivning eller en flytt av sajten får ett fast pris och betalas med 50 % i förskott och 50 % vid leverans." },
     { q: "Hur lång tid tar det innan SEO ger resultat?", a: "De flesta sajter ser de första förändringarna inom några månader, och tydlig tillväxt tar oftast tre till sex månader. I hårda branscher tar det längre tid." },
     { q: "Är den första SEO-checken gratis?", a: "Ja. Den gratis SEO-checken kostar ingenting och ni binder er inte till något." },
+    { q: "Kan ni garantera en förstaplats på Google eller att ChatGPT nämner oss?", a: "Nej. Ingen kan lova en placering på Google eller en plats i ett AI-svar. Varje månad visar vi vad vi har gjort, vad som har hänt med trafik och förfrågningar och hur AI-verktyg beskriver er." },
     { q: "Finns det bindningstid?", a: "Det står i offerten. Vi rekommenderar inte långa bindningstider innan ni har sett vad arbetet ger." },
   ],
 };
