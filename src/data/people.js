@@ -87,20 +87,49 @@ export const PERSON_PATHS = Object.fromEntries(
 export const PERSON_HREFLANG_GROUPS = Object.values(PERSON_PATHS).map((p) => [p.root, p.us, p.gb, p.ca]);
 
 // ---------- page texts ----------
+// Titles and H1s from the Semrush check of 30 Dec 2026 (07, section 6): "seo consultant" is the biggest and easiest
+// term in every market, "seo expert" second; Aqsa's best fit is "technical seo consultant". "for Canada", not "in Canada":
+// neither owner is based there. No "top/best/No. 1" until there is proof to back it (reviews, results, awards).
 const META = {
   asad: {
-    root: { metaTitle: "Asad Amin: SEO, AEO and GEO Specialist", h1: "Asad Amin, SEO, AEO and GEO Specialist" },
-    us: { metaTitle: "Asad Amin: SEO Expert for US Businesses", h1: "Asad Amin, SEO, AEO and GEO Specialist for US Businesses" },
-    gb: { metaTitle: "Asad Amin: SEO Expert for UK Businesses", h1: "Asad Amin, SEO, AEO and GEO Specialist for UK Businesses" },
-    ca: { metaTitle: "Asad Amin: SEO Expert for Canadian Businesses", h1: "Asad Amin, SEO, AEO and GEO Specialist for Canadian Businesses" },
+    root: { metaTitle: "Asad Amin: SEO Expert and Consultant, AEO and GEO", h1: "Asad Amin, SEO Expert and Consultant" },
+    us: { metaTitle: "Asad Amin: SEO Expert and Consultant for the US", h1: "Asad Amin, SEO Expert and Consultant for US Businesses" },
+    gb: { metaTitle: "Asad Amin: SEO Expert and Consultant for the UK", h1: "Asad Amin, SEO Expert and Consultant for UK Businesses" },
+    ca: { metaTitle: "Asad Amin: SEO Expert and Consultant for Canada", h1: "Asad Amin, SEO Expert and Consultant for Canadian Businesses" },
   },
   aqsa: {
-    root: { metaTitle: "Aqsa: Technical SEO, AEO and GEO Specialist", h1: "Aqsa, Technical SEO, AEO and GEO Specialist" },
-    us: { metaTitle: "Aqsa: Technical SEO Expert for US Businesses", h1: "Aqsa, Technical SEO, AEO and GEO Specialist for US Businesses" },
-    gb: { metaTitle: "Aqsa: Technical SEO Expert for UK Businesses", h1: "Aqsa, Technical SEO, AEO and GEO Specialist for UK Businesses" },
-    ca: { metaTitle: "Aqsa: Technical SEO Expert for Canadian Businesses", h1: "Aqsa, Technical SEO, AEO and GEO Specialist for Canadian Businesses" },
+    root: { metaTitle: "Aqsa: Technical SEO Consultant and Specialist", h1: "Aqsa, Technical SEO Consultant and Specialist" },
+    us: { metaTitle: "Aqsa: Technical SEO Consultant for US Businesses", h1: "Aqsa, Technical SEO Consultant for US Businesses" },
+    gb: { metaTitle: "Aqsa: Technical SEO Consultant for UK Businesses", h1: "Aqsa, Technical SEO Consultant for UK Businesses" },
+    ca: { metaTitle: "Aqsa: Technical SEO Consultant for Canada", h1: "Aqsa, Technical SEO Consultant for Canadian Businesses" },
   },
 };
+
+// One natural line per market with the search terms people type (volumes in 07, section 6).
+const KW_LINE = {
+  asad: {
+    root: "Whether you are looking for an SEO expert, an SEO specialist or an SEO consultant, the work is the same: a plan built on your data, the changes made on your site, and a report every month.",
+    us: "Looking to hire an SEO expert or a freelance SEO consultant in the US? As a two-person agency, ASAD gives you the same direct contact as a freelancer, with two specialists on your project.",
+    gb: "Looking for an SEO expert in the UK or a freelance SEO consultant? As a two-person agency, ASAD gives you the same direct contact as a freelancer, with two specialists on your project.",
+    ca: "Looking for an SEO expert in Canada? Asad works remotely with Canadian businesses, so you get a dedicated SEO consultant without paying for a downtown office.",
+  },
+  aqsa: {
+    root: "Some clients look for a technical SEO consultant, others for a technical SEO specialist or expert. The work is the same: find what stops Google and AI tools from reading your site, and fix it.",
+    us: "Looking for a technical SEO consultant or a technical SEO specialist in the US? Aqsa works remotely with US businesses and makes the fixes, not only the report.",
+    gb: "Looking for a technical SEO consultant or a technical SEO specialist in the UK? Aqsa works remotely with UK businesses and makes the fixes, not only the report.",
+    ca: "Looking for a technical SEO consultant in Canada? Aqsa works remotely with Canadian businesses and makes the fixes, not only the report.",
+  },
+};
+
+// Extra FAQ per person: answers the "what is the difference" questions buyers ask.
+const EXTRA_FAQ = {
+  asad: { q: "What is the difference between an SEO expert, an SEO specialist and an SEO consultant?", a: "The names overlap. A consultant usually plans and advises, a specialist usually carries out the work, and expert is a general word for both. Asad does both: the plan, and the changes on your website." },
+  aqsa: { q: "What does a technical SEO consultant do?", a: "A technical SEO consultant finds and fixes what stops search engines and AI tools from crawling, indexing and understanding a website: broken links, slow pages, wrong redirects, duplicate pages, missing schema and a weak site structure." },
+};
+
+// Proof that would allow stronger wording (reviews, results, awards). Empty until Asad sends real, checkable items.
+// Each item: { text: "...", source: "..." }. When this has items, a "Results and reviews" section shows on the page.
+const PROOF = { asad: [], aqsa: [] };
 
 const DESC = {
   asad: (m) => `Asad Amin, SEO, AEO and GEO specialist and founder of ASAD, helps ${MK[m].for} get found on Google and in ChatGPT. Plans from ${fromPrice} a month.`,
@@ -164,6 +193,7 @@ function page(key, m) {
         `${who.bio} ${who.bio2}`,
         `${who.first} and ${link(other.name, otherPath)} do the client work themselves, so there are no account managers in between. ${MK[m].reach.replace(/^Works/, `Together they work`)}`,
       ],
+      after: [KW_LINE[key][m]],
     },
     servicesSection(key, m),
     {
@@ -188,6 +218,9 @@ function page(key, m) {
       after: [`What you get instead is a clear plan, steady work and honest monthly reports. You can see the kind of projects the team works on in ${link("our work", l.work)}.`],
     },
   ];
+  if (PROOF[key].length) {
+    sections.splice(3, 0, { h2: `What results has ${who.first} delivered?`, bullets: PROOF[key].map((x) => `${x.text} (${x.source})`) });
+  }
   if (who.profiles.length) {
     sections.push({
       h2: `Where else can you find ${who.name}?`,
@@ -200,6 +233,7 @@ function page(key, m) {
     { q: `Can I hire ${who.name} for SEO${MK[m].country ? ` in ${m === "us" ? "the US" : m === "gb" ? "the UK" : "Canada"}` : ""}?`, a: `Yes. ${MK[m].reach} Email ${SITE.email} with your website address to start.` },
     { q: `How much does it cost to work with ${who.name}?`, a: `Monthly SEO plans cost ${priceRange} a month, priced by the size of your website. AEO and GEO work is included, and you get a written quote in ${MK[m].cur} before any work starts.` },
     { q: `Can ${who.name} guarantee first place on Google or a mention in ChatGPT?`, a: "No. Nobody controls Google's rankings or what AI tools say. What you get is a clear plan, steady work and honest monthly reports." },
+    EXTRA_FAQ[key],
     { q: `Does ${who.name} work alone?`, a: `No. ${who.first} runs the agency with ${other.name}, the ${other.role.toLowerCase()}, and both of them work on client projects.` },
   ];
   return {
