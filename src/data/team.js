@@ -17,7 +17,7 @@ const PEOPLE_EN = [
     doesTitle: "What Asad does for you",
     does: [
       "Builds new websites and online stores.",
-      "Writes page content made for Google and for customers.",
+      "Writes the content for your website pages.",
       "Answers questions about price, agreements and working together.",
       "Stays your main contact from the first call to launch.",
     ],
