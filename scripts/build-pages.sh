@@ -20,14 +20,14 @@ export NEXT_PUBLIC_FORM_ENDPOINT="${NEXT_PUBLIC_FORM_ENDPOINT:-https://formsubmi
 touch "$ROOT/out/.nojekyll"          # annars ignorerar GitHub Pages mappen _next
 # Gamla .html-adresser → nya sidor (meta refresh + canonical)
 declare -A OLD=(
-  [services.html]=sv-se/tjanster/ [shopify-development.html]=sv-se/tjanster/webbdesign/
+  [shopify-development.html]=sv-se/tjanster/webbdesign/
   [web-development.html]=sv-se/tjanster/webbdesign/ [seo.html]=sv-se/tjanster/seo/
   [social-media-marketing.html]=sv-se/tjanster/ [content-writing.html]=sv-se/tjanster/seo/
   [ecommerce-optimization.html]=sv-se/tjanster/webbdesign/ [portfolio.html]=sv-se/referenser/
   [tjanster/shopify-utveckling/index.html]=sv-se/tjanster/webbdesign/ [tjanster/webbutveckling/index.html]=sv-se/tjanster/webbdesign/
   [tjanster/e-handelsoptimering/index.html]=sv-se/tjanster/webbdesign/ [tjanster/innehall/index.html]=sv-se/tjanster/seo/
   [tjanster/sociala-medier/index.html]=sv-se/tjanster/ [tjanster/e-handel/index.html]=sv-se/tjanster/webbdesign/
-  [about.html]=sv-se/om-oss/ [blog.html]=sv-se/
+  [blog.html]=sv-se/
 )
 redirect() { # $1 = fil under out, $2 = mål (utan basadress), $3 = lang
   local to="$NEXT_PUBLIC_SITE_URL/$2"
@@ -39,7 +39,7 @@ redirect() { # $1 = fil under out, $2 = mål (utan basadress), $3 = lang
   rel="${f%index.html}"; [ -e "$ROOT/out/$f" ] || redirect "$f" "sv-se/$rel" sv
 done
 for f in "${!OLD[@]}"; do redirect "$f" "${OLD[$f]}" sv; done
-# team.html ledde förut till sv-se/om-oss. Den togs bort 30 dec 2026: GitHub Pages visade team.html i stället för den engelska teamsidan /team/.
+# team.html, about.html och services.html ledde förut till svenska sidor. De togs bort 30 dec 2026: GitHub Pages visade dem i stället för de engelska sidorna /team/, /about/ och /services/.
 # Rätt lang-attribut i den statiska HTML:en: roten är engelska, övriga mappar sitt eget språk
 for pair in "sv-se:sv" "en-gb:en-GB" "en-us:en-US" "en-ca:en-CA"; do
   dir="${pair%%:*}"; lang="${pair##*:}"
