@@ -109,10 +109,7 @@ function build(path) {
     ctaLabel: "Contact the team",
     teamTitle: "Meet our team",
     teamLead: "Asad Amin and Aqsa own and run the agency together. You talk directly with the people who do the work.",
-    slots: 4,
     ownerLabel: "Owner",
-    emptyName: "Team member",
-    emptyRole: "Details coming soon",
     people: PEOPLE_EN,
     facts: [
       ["Owners", "Asad Amin (founder) and Aqsa (co-founder)"],

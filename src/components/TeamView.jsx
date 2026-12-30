@@ -58,7 +58,7 @@ export function teamSchema(p) {
 }
 
 export default function TeamView({ p }) {
-  // Fyll raden med tomma platser upp till p.slots (Asad vill ha fyra kort i en rad).
+  // Ett kort per person (p.slots kan fylla raden med tomma platser, används inte just nu).
   const cards = [...p.people, ...Array.from({ length: Math.max(0, (p.slots || 0) - p.people.length) }, () => ({ empty: true }))];
   return (
     <>
@@ -71,7 +71,7 @@ export default function TeamView({ p }) {
           <h2 className="h2 text-center">{p.teamTitle}</h2>
           {p.teamLead && <p className="lead mx-auto mt-4 max-w-2xl text-center">{p.teamLead}</p>}
           {/* Fyra kort i en rad: ägarna först. Ett kort utan namn (empty) är en tom plats tills uppgifterna finns. */}
-          <div className="mx-auto mt-12 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className={`mx-auto mt-12 grid gap-6 sm:grid-cols-2 ${cards.length > 2 ? "max-w-6xl lg:grid-cols-4" : "max-w-3xl"}`}>
             {cards.map((t, i) =>
               t.empty ? (
                 <div key={`empty-${i}`} className="flex flex-col rounded-3xl border-2 border-dashed border-line bg-white p-3" aria-hidden>
