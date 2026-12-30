@@ -27,7 +27,7 @@ declare -A OLD=(
   [tjanster/shopify-utveckling/index.html]=sv-se/tjanster/webbdesign/ [tjanster/webbutveckling/index.html]=sv-se/tjanster/webbdesign/
   [tjanster/e-handelsoptimering/index.html]=sv-se/tjanster/webbdesign/ [tjanster/innehall/index.html]=sv-se/tjanster/seo/
   [tjanster/sociala-medier/index.html]=sv-se/tjanster/ [tjanster/e-handel/index.html]=sv-se/tjanster/webbdesign/
-  [about.html]=sv-se/om-oss/ [team.html]=sv-se/om-oss/ [blog.html]=sv-se/
+  [about.html]=sv-se/om-oss/ [blog.html]=sv-se/
 )
 redirect() { # $1 = fil under out, $2 = mål (utan basadress), $3 = lang
   local to="$NEXT_PUBLIC_SITE_URL/$2"
@@ -39,6 +39,7 @@ redirect() { # $1 = fil under out, $2 = mål (utan basadress), $3 = lang
   rel="${f%index.html}"; [ -e "$ROOT/out/$f" ] || redirect "$f" "sv-se/$rel" sv
 done
 for f in "${!OLD[@]}"; do redirect "$f" "${OLD[$f]}" sv; done
+# team.html ledde förut till sv-se/om-oss. Den togs bort 30 dec 2026: GitHub Pages visade team.html i stället för den engelska teamsidan /team/.
 # Rätt lang-attribut i den statiska HTML:en: roten är engelska, övriga mappar sitt eget språk
 for pair in "sv-se:sv" "en-gb:en-GB" "en-us:en-US" "en-ca:en-CA"; do
   dir="${pair%%:*}"; lang="${pair##*:}"
