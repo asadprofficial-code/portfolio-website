@@ -1,7 +1,7 @@
-:HL["/portfolio-website/_next/static/chunks/31cgyzuoqlqxh.css","style"]
+:HL["/portfolio-website/_next/static/chunks/3gsr1jdqnpkuz.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"how-to-build-a-website-for-a-small-business","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"guides","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"en-us","h":64,"c":"$Q2"}]]
-0:{"b":"hxkZfJKrJJOuKFkToq4_2","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"4BIsJU4YxlaOaWX6jhhrp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
